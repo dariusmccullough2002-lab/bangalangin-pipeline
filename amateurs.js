@@ -1143,8 +1143,8 @@ export function pipelineJ15GradesCard(player){
   if((player?.classYear!==2027&&!/^2027\b/.test(player?.classLabel??''))||player?.officialOrganization)return prospectGrades(player);
   if(player.editorialToolView){
    const v=player.editorialToolView;
-   const rows=Object.entries(v.present).map(([label,grade])=>`<div class="pipeline-grade-row ${grade==null?'is-missing':''}"><span class="pipeline-grade-label">${esc(label)}</span><div class="pipeline-grade-track" aria-hidden="true"><i class="pipeline-grade-fill" style="width:${grade==null?0:Math.max(0,Math.min(100,(parseFloat(grade)-20)/60*100))}%"></i></div><b class="pipeline-grade-value">${grade==null?'—':esc(grade)}</b></div>`).join('');
-   return `<section class="pipeline-grade-card pipeline-grade-card--compact" aria-label="Pipeline editorial J15 estimates"><div class="pipeline-grade-grid">${rows}</div></section><details class="pipeline-grade-basis"><summary>Grade basis & future possibilities</summary><p>${esc(v.note)}</p><p class="muted">${esc(v.source)} · ${esc(v.asOf)}</p><dl>${Object.entries(v.futurePotential).map(([label,value])=>`<dt>${esc(label)} · future potential</dt><dd>${esc(value)}</dd>`).join('')}</dl></details>`;
+   const rows=Object.entries(v.present).map(([label,grade])=>`<div class="pipeline-grade-row ${grade==null?'is-missing':''}"><span class="pipeline-grade-label">${esc(label)}</span><div class="pipeline-grade-track" aria-hidden="true"><i class="pipeline-grade-fill pipeline-grade-fill--${tone(grade==null?null:parseFloat(grade))}" style="width:${pct(grade==null?null:parseFloat(grade))}%"></i></div><b class="pipeline-grade-value">${grade==null?'—':esc(grade)}</b></div>`).join('');
+   return `<section class="pipeline-grade-card pipeline-grade-card--compact" aria-label="Pipeline scouting estimates"><div class="pipeline-grade-grid">${rows}</div></section><details class="pipeline-grade-basis"><summary>Grade basis & future possibilities</summary><p>${esc(v.note)}</p><p class="muted">${esc(v.source)} · ${esc(v.asOf)}</p><dl>${Object.entries(v.futurePotential).map(([label,value])=>`<dt>${esc(label)} · future potential</dt><dd>${esc(value)}</dd>`).join('')}</dl></details>`;
   }
   const row=j15PipelineGrades[player?.id];
   if((row?.type??player?.type)==='P'){
@@ -1266,7 +1266,7 @@ export function internationalUpdateHtml(p,data){
 }
 export function amateurPitchingReviewHtml(p){
  if(!p.editorialToolView)return '';
- return `<section><h3>Pitch arsenal & development</h3><div class="tablewrap"><table><thead><tr><th>Pitch</th><th>Velocity evidence</th><th>Development context</th></tr></thead><tbody>${p.pitchArsenal.map(r=>`<tr><td>${esc(r.pitch)}</td><td>${esc(r.velocity)}</td><td>${esc(r.assessment)}</td></tr>`).join('')}</tbody></table></div><details><summary>Possible development paths</summary>${Object.entries(p.qualitativeOutcomes??{}).map(([key,text])=>`<p><b>${esc({highEnd:'High-end',medianSuccessful:'Successful starter',relief:'Relief',downside:'Downside'}[key]??key)}:</b> ${esc(text)}</p>`).join('')}</details></section>`;
+ return `<section><details><summary>Possible development paths</summary>${Object.entries(p.qualitativeOutcomes??{}).map(([key,text])=>`<p><b>${esc({highEnd:'High-end',medianSuccessful:'Successful starter',relief:'Relief',downside:'Downside'}[key]??key)}:</b> ${esc(text)}</p>`).join('')}</details></section>`;
 }
 export function baScoutingUpdateHtml(p){
  const u=p.baScoutingUpdate;if(!u)return '';
