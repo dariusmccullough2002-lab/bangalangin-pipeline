@@ -1093,6 +1093,13 @@
       "url": null,
       "date": "2026-11-25",
       "context": "Authoritative independent talent/dynasty comparison supplied by the project owner; BA bonus ranks remain separate. Qualitative tiers are not numerical scouting grades. Evidence confidence does not mean probability of MLB success."
+    },
+    {
+      "id": "ba-scouting-handoff-20261130",
+      "name": "Ben Badler / Baseball America — November 25 bonus-board scouting update (supplied handoff)",
+      "url": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+      "date": "2026-11-25",
+      "context": "Scouting and dated biographical context imported November 30 from the user-supplied research handoff. BA bonus order is separate from Pipeline talent ranks; no rankings or numerical scouting grades changed."
     }
   ],
   "players": [
@@ -1127,7 +1134,8 @@
         "sena-ba-podcast",
         "rd-u18-oct20-2026",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "profileContext": "Updated October 6, 2026. Scouting synthesis from supplied neutral notes; conditional projections are Pipeline analysis. Newly checked reporting and access limitations are distinguished below.",
       "research": {
@@ -1285,6 +1293,27 @@
         "sourceLabel": "Supplied report — Baseball America",
         "verification": "Reported evidence supplied in the research file; not a verified professional-season aggregate.",
         "note": "This sample is kept separate from other competitions and season totals."
+      },
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "BA identifies Sena as its leading overall talent as well as the projected bonus leader. His switch-hitting profile combines selective at-bats, barrel control, all-fields contact and power already showing in games. The report projects plus-or-better raw power, plus running, a plus-plus arm and a credible shortstop future, with instincts and efficient defensive actions strengthening the two-way case.",
+        "developmentRisk": "Physical growth, professional pitch recognition and sustained game impact still need testing. BA’s Top 100 discussion is an evaluator’s projection, not an existing Top 100 placement.",
+        "reportedBio": {
+          "BA Bonus Rank": "1",
+          "Position": "SS",
+          "Country": "Dominican Republic",
+          "DOB": "November 2, 2009",
+          "B/T": "B/R",
+          "Height": "5'11\"",
+          "Weight": "185 lbs",
+          "Expected Organization": "Atlanta Braves",
+          "Projected Bonus": "$5 million+ / expected Braves franchise record"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
       }
     },
     {
@@ -1315,7 +1344,8 @@
         "prior-research",
         "grullon-early-look",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "profileContext": "Updated October 6, 2026. Scouting synthesis from supplied neutral notes; conditional projections are Pipeline analysis. Newly checked reporting and access limitations are distinguished below.",
       "research": {
@@ -1449,7 +1479,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Grullon is an outfielder with a long Dominican youth-team track record. The report emphasizes a smooth left-handed swing, low chase, barrel accuracy and productive at-bats against pitchers of either hand. Added strength and loft have expanded his power projection; BA discusses a possible 25-plus-homer ceiling at maturity. An above-average arm could fit right field.",
+        "developmentRisk": "He may start in center, but a corner is the likelier long-term outcome. Average running and the need to translate projected power against professional pitching remain relevant.",
+        "reportedBio": {
+          "BA Bonus Rank": "2",
+          "Position": "OF",
+          "Country": "Dominican Republic",
+          "DOB": "April 30, 2010",
+          "B/T": "L/L",
+          "Height": "6'2\"",
+          "Weight": "185 lbs",
+          "Expected Organization": "Texas Rangers",
+          "Bonus Tier": "$3 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "mairon-de-la-rosa",
@@ -1481,7 +1532,8 @@
         "seattle-report",
         "seattle-doyle-comparison",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "profileContext": "Updated October 6, 2026. Scouting synthesis from supplied neutral notes; conditional projections are Pipeline analysis. Newly checked reporting and access limitations are distinguished below.",
       "research": {
@@ -1623,7 +1675,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "The report describes an explosive, projectable switch-hitting shortstop with plus-plus speed, rapid acceleration and substantial range. Some evaluators place him second among the class’s shortstops behind Sena. Seattle is the expected destination after earlier Yankees links. His brother Maikol signed with Arizona in 2025; younger brother Daniel is a 2029 shortstop watch.",
+        "developmentRisk": "The athletic ceiling is clearer than the offensive floor. Professional contact, decisions and strength development will determine how much of the tool package becomes game value.",
+        "reportedBio": {
+          "BA Bonus Rank": "4",
+          "Position": "SS",
+          "Country": "Dominican Republic",
+          "DOB": "September 16, 2009",
+          "B/T": "B/R",
+          "Height": "6'2\"",
+          "Weight": "170 lbs",
+          "Expected Organization": "Seattle Mariners",
+          "Bonus Tier": "$3 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "jose-tarifa",
@@ -1643,7 +1716,8 @@
       "sourceIds": [
         "ba-november-6-2027",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "scoutingParagraphs": [
         "Reported hitting and approach — Baseball America's November 6 feature describes repeated competitive-game success, a direct left-handed swing and quality at-bats using the whole field. Added strength has improved his bat speed and impact, with plus or better raw-power potential supported by a promising hitting foundation.",
@@ -1807,7 +1881,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "The report highlights mature Venezuelan game at-bats, a compact all-fields swing and improved strength, bat speed and power. BA suggests he could be Washington’s best talent in this group despite a smaller projected bonus than another Nationals target. A strong arm and throws from varied angles support left-side defensive value.",
+        "developmentRisk": "Plus-or-better raw-power potential is a projection. Shortstop is not assured, with third base a possible fallback. The reported October 1, 2009 birth date makes him 17 after October 1, 2026; age-16 observations describe an earlier period.",
+        "reportedBio": {
+          "BA Bonus Rank": "19",
+          "Position": "SS",
+          "Country": "Venezuela",
+          "DOB": "October 1, 2009",
+          "B/T": "L/R",
+          "Height": "6'0\"",
+          "Weight": "190 lbs",
+          "Expected Organization": "Washington Nationals",
+          "Bonus Tier": "$1.5 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "pipelineRank": 5,
@@ -1873,7 +1968,8 @@
         "oda-scout-kuratate-2026",
         "oda-romero-20261106",
         "oda-fangraphs-first-round-20261106",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "scoutingParagraphs": [
         "Identity and comparison group — An 18-year-old right-hander from Yokohama High School, born June 3, 2008. The official U18 roster lists 186 cm, 81 kg and R/R. Evaluate him against teenage prep pitchers, using age-adjusted stuff, command, starter pathway and attrition. He is not an established Japanese professional.",
@@ -2181,6 +2277,17 @@
             "note": "This sample is kept separate from other competitions and season totals."
           }
         ]
+      },
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "According to the supplied BA handoff, Oda is absent from the bonus board because he lacks an MLB agreement and his 2027 international signing route remains uncertain. That omission is not a talent ranking below the 50 listed players. He was drafted by Yomiuri but has not signed there and has held MLB meetings.",
+        "developmentRisk": "A U.S. college route is discussed as a possibility if direct MLB signing does not occur. Labor and acquisition-system uncertainty remain relevant. Preserve his existing special eligibility distinction without assigning a confirmed MLB destination.",
+        "reportedBio": {},
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
       }
     },
     {
@@ -2371,7 +2478,8 @@
         "version-final-gutierrez",
         "gutierrez-perfect-game-bio",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "scoutingParagraphs": [
         "Reported hitting and approach — Baseball America's November 6 feature describes a compact, efficient left-handed swing, strike-zone judgment and frequent line drives. Present production is more gap-oriented than home-run-oriented, with a mature approach providing the foundation.",
@@ -2549,6 +2657,27 @@
         "sourceLabel": "Baseball America — Nov. 6 international scouting feature",
         "verification": "Evidence confidence: Medium.",
         "note": "Age-advanced Venezuelan competition. Small sample; useful age-adjusted evidence, not professional production."
+      },
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Gutierrez reportedly hit .313/.429/.484 in 64 at-bats in Venezuela’s 2026 Liga Mayor de Béisbol Profesional, facing former minor leaguers substantially older than him at age 16. His compact swing, decisions and contact support a hit-and-OBP profile. Above-average running, reads, range and arm strength give him a center-field path.",
+        "developmentRisk": "The sample is small. Current power is mostly to the gaps, and limited physical projection means additional extra-base impact needs to develop without assuming a major power jump.",
+        "reportedBio": {
+          "BA Bonus Rank": "17",
+          "Position": "OF",
+          "Country": "Venezuela",
+          "DOB": "October 13, 2009",
+          "B/T": "L/L",
+          "Height": "5'11\"",
+          "Weight": "180 lbs",
+          "Expected Organization": "New York Mets",
+          "Bonus Tier": "$1.5 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
       }
     },
     {
@@ -2579,7 +2708,8 @@
         "ba-watch",
         "prior-research",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "profileContext": "Updated October 6, 2026. Scouting synthesis from supplied neutral notes; conditional projections are Pipeline analysis. Newly checked reporting and access limitations are distinguished below.",
       "research": {
@@ -2728,6 +2858,27 @@
         "sourceLabel": "Supplied report — Baseball America",
         "verification": "Reported evidence supplied in the research file; not a verified professional-season aggregate.",
         "note": "Measurements are not game results."
+      },
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Arteaga’s catching case rests on receiving polish, a quick release and a plus-plus arm, with reported throws reaching 88 mph. Selectivity and contact complement present home-run ability; the report discusses a potential 20-plus-homer outcome. He has returned to switch-hitting after working exclusively left-handed during parts of the evaluation process.",
+        "developmentRisk": "His strong frame offers less remaining physical projection than some peers. Defensive promise and amateur power are not guarantees of a major-league catching role or offensive production.",
+        "reportedBio": {
+          "BA Bonus Rank": "3",
+          "Position": "C",
+          "Country": "Venezuela",
+          "DOB": "September 9, 2009",
+          "B/T": "B/R",
+          "Height": "5'11\"",
+          "Weight": "190 lbs",
+          "Expected Organization": "Tampa Bay Rays",
+          "Bonus Tier": "$3 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
       }
     },
     {
@@ -2924,7 +3075,8 @@
         "prior-research",
         "quintero-ba-index-20261028",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "profileContext": "Updated October 6, 2026. Scouting synthesis from supplied neutral notes; conditional projections are Pipeline analysis. Newly checked reporting and access limitations are distinguished below.",
       "research": {
@@ -3058,7 +3210,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Quintero combines a lean 6-foot-3 frame with encouraging barrel feel, patience and line-drive contact toward left-center. Strength growth could produce above-average-or-better raw power. His development included Carlos Guillen’s program alongside Luis Hernández. Smooth actions and an above-average arm give him value on the left side of the infield.",
+        "developmentRisk": "Remaining at shortstop depends on range and quickness as he grows. Third base offers a plausible defensive fallback rather than a guaranteed positional outcome.",
+        "reportedBio": {
+          "BA Bonus Rank": "10",
+          "Position": "SS",
+          "Country": "Venezuela",
+          "DOB": "February 13, 2010",
+          "B/T": "R/R",
+          "Height": "6'3\"",
+          "Weight": "185 lbs",
+          "Expected Organization": "San Diego Padres",
+          "Bonus Tier": "$2 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "eddy-hernandez",
@@ -3087,7 +3260,8 @@
         "ba-watch",
         "prior-research",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "profileContext": "Updated October 6, 2026. Scouting synthesis from supplied neutral notes; conditional projections are Pipeline analysis. Newly checked reporting and access limitations are distinguished below.",
       "research": {
@@ -3218,7 +3392,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Hernandez’s carrying attraction is pull-side impact: fast hands, explosive bat speed and a frame that could support plus-to-plus-plus raw power. Evaluators also cite above-average speed and arm strength. Reports differ on the bat: some see discipline and existing game power supporting translation, while others question pitch recognition.",
+        "developmentRisk": "Keep the disagreement visible. High raw-power potential does not resolve strikeout risk or establish a dependable professional hit tool.",
+        "reportedBio": {
+          "BA Bonus Rank": "6",
+          "Position": "SS",
+          "Country": "Dominican Republic",
+          "DOB": "October 7, 2009",
+          "B/T": "R/R",
+          "Height": "6'1\"",
+          "Weight": "170 lbs",
+          "Expected Organization": "Houston Astros",
+          "Bonus Tier": "$3 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "joh-sung-chul",
@@ -4364,7 +4559,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -4459,7 +4655,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Garcia’s reported August 31, 2010 birth date puts him at the young edge of the class; the handoff describes him as its youngest player. Agile catching actions, flexibility, soft hands, quick feet and a plus arm are the defensive strengths. His easy right-handed swing and zone awareness support middle-field line drives and gap power.",
+        "developmentRisk": "The report places him one day inside the 2027 age cutoff. Youth and defensive polish are context, not proof of offensive maturity or a guaranteed professional catching outcome.",
+        "reportedBio": {
+          "BA Bonus Rank": "26",
+          "Position": "C",
+          "Country": "Venezuela",
+          "DOB": "August 31, 2010",
+          "B/T": "R/R",
+          "Height": "6'0\"",
+          "Weight": "170 lbs",
+          "Expected Organization": "San Francisco Giants",
+          "Bonus Tier": "$1 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "yasleyker-parra",
@@ -4802,7 +5019,8 @@
         "prospect-select-alvarez",
         "wbsc-alvarez-u15",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "scoutingParagraphs": [
         "Reported hitting and approach — Baseball America's November 6 feature describes left-handed barrel control, good bat speed for a compact frame and frequent contact. Occasional pull-side home-run power is present, but contact currently carries the offensive profile.",
@@ -4929,7 +5147,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Alvarez pairs plus-plus speed with quick center-field reads, a plus arm and potential plus defense. Bat control, contact and surprising bat speed offer an offensive foundation, with occasional pull-side home-run ability. His father, Dario Alvarez, pitched in MLB.",
+        "developmentRisk": "Limited physical projection points toward a hit-over-power profile. Speed and defensive potential should not be treated as verified future stolen-base or offensive totals.",
+        "reportedBio": {
+          "BA Bonus Rank": "21",
+          "Position": "OF",
+          "Country": "Dominican Republic",
+          "DOB": "September 8, 2009",
+          "B/T": "L/L",
+          "Height": "5'10\"",
+          "Weight": "170 lbs",
+          "Expected Organization": "Kansas City Royals",
+          "Bonus Tier": "$1.5 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "anthony-calderon",
@@ -5485,7 +5724,8 @@
         "ba-november-6-2027",
         "marmolejos-author-age-20261123",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "scoutingParagraphs": [
         "Reported hitting and approach — Baseball America's November 6 feature highlights pitch recognition, strike-zone control, a smooth repeatable left-handed swing and consistent barrel contact. Bat speed and adjustments during at-bats give him an advanced hitting foundation, while his frame offers room for strength and greater power.",
@@ -5636,7 +5876,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Marmolejos’s fluid left-handed swing, spin recognition, strike-zone awareness and contact provide an encouraging offensive foundation. The report sees high-OBP potential and room for more impact as he adds strength. Above-average running, instincts and a potentially improving arm give him a chance to remain in center.",
+        "developmentRisk": "Future power remains projection. Monitor how added size affects range and whether contact and decisions hold against professional pitching. The reported November 20, 2009 birth date makes him 17 from November 20, 2026.",
+        "reportedBio": {
+          "BA Bonus Rank": "29",
+          "Position": "OF",
+          "Country": "Dominican Republic",
+          "DOB": "November 20, 2009",
+          "B/T": "L/L",
+          "Height": "6'1\"",
+          "Weight": "175 lbs",
+          "Expected Organization": "Los Angeles Angels",
+          "Bonus Tier": "$1 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "pipelineRank": 27,
@@ -5680,7 +5941,8 @@
         "perez-si",
         "perez-romero",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "scoutingParagraphs": [
         "Identity and class: February 15 reporting identifies Pérez Acuña as a Venezuelan catcher eligible for the January 2027 international class. A precise birth date, current measurements and batting hand have not been independently established.",
@@ -5799,7 +6061,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Now linked to the Yankees after earlier Pittsburgh expectations, Perez offers athletic catching actions, flexibility, blocking, quick feet and a plus arm. His compact swing and bat speed produce present pull-side power, with a potential 20-plus-homer ceiling in the supplied report.",
+        "developmentRisk": "Scouts disagree on the hit tool. The optimistic view emphasizes quality at-bats and hard contact, but that remains an evaluation rather than an established professional batting record.",
+        "reportedBio": {
+          "BA Bonus Rank": "16",
+          "Position": "C",
+          "Country": "Venezuela",
+          "DOB": "March 5, 2010",
+          "B/T": "R/R",
+          "Height": "6'1\"",
+          "Weight": "190 lbs",
+          "Expected Organization": "New York Yankees",
+          "Bonus Tier": "$1.5 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "euniel-de-la-cruz",
@@ -5829,7 +6112,8 @@
         "prior-research",
         "cruz-oct-report",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "profileContext": "Updated October 6, 2026. Scouting synthesis from supplied neutral notes; conditional projections are Pipeline analysis. Newly checked reporting and access limitations are distinguished below.",
       "research": {
@@ -5963,7 +6247,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "De La Cruz brings present strength, fast bat speed and substantial raw power, with a potential plus-power future. Improved defense has earned him a longer shortstop evaluation; good hands and an above-average arm support that opportunity.",
+        "developmentRisk": "An aggressive approach and larger swing movements create timing risk against advanced pitching. Average speed and further growth could push him to third base, making the hit/power balance especially important.",
+        "reportedBio": {
+          "BA Bonus Rank": "9",
+          "Position": "SS",
+          "Country": "Dominican Republic",
+          "DOB": "September 16, 2009",
+          "B/T": "R/R",
+          "Height": "6'0\"",
+          "Weight": "190 lbs",
+          "Expected Organization": "New York Mets",
+          "Bonus Tier": "$2 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "wilson-reyes",
@@ -6011,7 +6316,8 @@
         "ba-november-6-2027",
         "diario-libre-reyes-u18",
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "profileContext": "November 7 profile expansion using the supplied November 6 Baseball America scouting report. Dynasty scenarios and the ten-player order are independent Pipeline evaluations; agreements remain unofficial.",
       "research": {
@@ -6139,7 +6445,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Reyes reportedly led the Dominican team in walks and finished second in the October 2026 U18 Pan-American tournament. That is an ordinal result, not a verified walk total. Tracking, patience, decisions and line-drive contact are the offensive strengths; sound hands, timing and fundamentals support a middle-infield future.",
+        "developmentRisk": "Present impact is primarily doubles-oriented. Strength growth matters, while average running and a fringe-average arm leave both shortstop and second base possible.",
+        "reportedBio": {
+          "BA Bonus Rank": "18",
+          "Position": "SS",
+          "Country": "Dominican Republic",
+          "DOB": "October 16, 2009",
+          "B/T": "L/R",
+          "Height": "5'11\"",
+          "Weight": "165 lbs",
+          "Expected Organization": "Colorado Rockies",
+          "Bonus Tier": "$1.5 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "kosei-hiroike",
@@ -6728,7 +7055,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -6823,7 +7151,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Rodriguez’s smooth left-handed swing and projectable frame offer room for more power. Fluid shortstop actions, reliability and a plus arm support the defensive profile. He was born and raised in Florida before moving to the Dominican Republic and has a dual-citizenship background. The White Sox are the reported expected organization.",
+        "developmentRisk": "Acquisition route / eligibility unresolved: BA reports uncertainty over international-amateur access versus the MLB Draft. An expected destination does not establish signing rights, an official transaction or confirmed 2027 FYPD eligibility.",
+        "reportedBio": {
+          "BA Bonus Rank": "22",
+          "Position": "SS",
+          "Country/Background": "Born and raised in Florida; later moved to Dominican Republic; dual citizenship",
+          "DOB": "September 24, 2009",
+          "B/T": "L/R",
+          "Height": "6'2\"",
+          "Weight": "175 lbs",
+          "Expected Organization": "Chicago White Sox",
+          "Bonus Tier": "$1.5 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "salamon-millan",
@@ -7403,7 +7752,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -7498,7 +7848,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Rodriguez offers a mature approach, quick compact swing and whole-field contact, supported by bat speed and pull-side home-run ability. The report discusses a potential 15–20-homer outcome. Plus running and an average arm with room to improve give him a center-field chance.",
+        "developmentRisk": "Those home-run figures describe a projection, not recorded production. Track professional impact and whether speed and defensive reads support an everyday center-field role.",
+        "reportedBio": {
+          "BA Bonus Rank": "37",
+          "Position": "OF",
+          "Country": "Venezuela",
+          "DOB": "October 25, 2009",
+          "B/T": "R/R",
+          "Height": "5'11\"",
+          "Weight": "185 lbs",
+          "Expected Organization": "Los Angeles Angels",
+          "Bonus Tier": "$1 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "marlon-polanco",
@@ -7633,7 +8004,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -7728,7 +8100,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Pineda’s loose left-handed swing and projectable frame make the bat the central attraction. Added strength is beginning to improve impact, while a plus arm could support right field. He currently plays center and runs around average.",
+        "developmentRisk": "Breaking-ball recognition and selectivity require refinement. Much of the future power is still physical projection, and a move to a corner would increase the offensive demands.",
+        "reportedBio": {
+          "BA Bonus Rank": "15",
+          "Position": "OF",
+          "Country": "Dominican Republic",
+          "DOB": "October 13, 2009",
+          "B/T": "L/R",
+          "Height": "6'3\"",
+          "Weight": "175 lbs",
+          "Expected Organization": "Washington Nationals",
+          "Bonus Tier": "$1.5 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "moises-alcalde",
@@ -8112,7 +8505,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -8207,7 +8601,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Hernandez shows barrel accuracy, all-fields contact, solid bat speed and current pull-side home-run ability. Strength projection could bring average-or-better power. Good hands and an above-average arm support an initial shortstop evaluation.",
+        "developmentRisk": "Physical maturation could move him to third base. The offensive ceiling depends on adding impact while maintaining the contact foundation against better pitching.",
+        "reportedBio": {
+          "BA Bonus Rank": "39",
+          "Position": "SS",
+          "Country": "Venezuela",
+          "DOB": "February 28, 2010",
+          "B/T": "R/R",
+          "Height": "6'1\"",
+          "Weight": "180 lbs",
+          "Expected Organization": "Los Angeles Angels",
+          "Bonus Tier": "$1 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "boni-guzman",
@@ -8227,7 +8642,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -8322,7 +8738,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Guzman’s quiet right-handed setup, direct swing and quick hands support contact. He shows some pull-side home-run ability, but the report leans toward a hit-first profile with limited remaining physical projection. Soft hands, footwork, crisp exchanges and adequate arm strength support shortstop chances.",
+        "developmentRisk": "Fringe-average speed limits the athletic margin. Track whether game impact grows sufficiently without losing the contact foundation.",
+        "reportedBio": {
+          "BA Bonus Rank": "20",
+          "Position": "SS",
+          "Country": "Dominican Republic",
+          "DOB": "September 25, 2009",
+          "B/T": "R/R",
+          "Height": "5'10\"",
+          "Weight": "175 lbs",
+          "Expected Organization": "San Francisco Giants",
+          "Bonus Tier": "$1.5 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "angel-rojas",
@@ -8342,7 +8779,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -8437,7 +8875,28 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Rojas’s game record, timing and contact quality underpin a more complete offensive package than size alone suggests. The report projects possible above-average power. Instincts, reliable hands, body control and an average arm give him a shortstop path despite below-average running.",
+        "developmentRisk": "Professional pitch quality will test the contact and impact. Limited speed leaves less range margin, so defensive positioning and actions matter to the eventual position.",
+        "reportedBio": {
+          "BA Bonus Rank": "34",
+          "Position": "SS",
+          "Country": "Venezuela",
+          "DOB": "April 18, 2010",
+          "B/T": "R/R",
+          "Height": "5'10\"",
+          "Weight": "170 lbs",
+          "Expected Organization": "Milwaukee Brewers",
+          "Bonus Tier": "$1 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      }
     },
     {
       "id": "breidy-campusano",
@@ -9360,7 +9819,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -9450,6 +9910,27 @@
         "omittedFromSupplied58": true,
         "summary": "A large-framed right-hander with reported 93–97 mph velocity, a 100 mph peak and sinking action. A slider/changeup mix gives him a starter path, but repeating the delivery and locating secondaries remain central development needs. The stuff merits a substantive placement rather than an automatic omission penalty.",
         "reason": "Reviewed on scouting merits, rather than automatically placed below the supplied research."
+      },
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "King’s reported 6-foot-6, 255-pound frame supports an unusually physical teenage pitching profile. His fastball is reported at 93–97 mph with a 100 mph peak, sink and arm-side run. He also uses a slider and changeup; the slider is more established but inconsistent and could become the leading secondary.",
+        "developmentRisk": "Repeating a delivery at this size and throwing enough quality strikes are central risks. Present velocity does not settle command, starter probability or teenage-pitcher durability. BA’s pitching bonus position is not a numerical pitch grade.",
+        "reportedBio": {
+          "BA Bonus Rank": "38",
+          "Position": "RHP",
+          "Country": "Dominican Republic",
+          "DOB": "September 25, 2009",
+          "B/T": "R/R",
+          "Height": "6'6\"",
+          "Weight": "255 lbs",
+          "Expected Organization": "San Diego Padres",
+          "Bonus Tier": "$1 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
       }
     },
     {
@@ -10522,7 +11003,8 @@
       "actualFypdPick": null,
       "sourceIds": [
         "ba-bonus-2027-20261125",
-        "independent-j15-research-20261125"
+        "independent-j15-research-20261125",
+        "ba-scouting-handoff-20261130"
       ],
       "riskLevel": "Very high",
       "ranking": {
@@ -10643,6 +11125,27 @@
         "sourceLabel": "Supplied report — Baseball America",
         "verification": "Reported evidence supplied in the research file; not a verified professional-season aggregate.",
         "note": "This sample is kept separate from other competitions and season totals."
+      },
+      "baScoutingUpdate": {
+        "publishedAt": "2026-11-25",
+        "addedAt": "2026-11-30",
+        "sourceId": "ba-scouting-handoff-20261130",
+        "sourceUrl": "https://www.baseballamerica.com/stories/2027-mlb-international-prospects-top-50-bonus-board/",
+        "attribution": "Ben Badler / Baseball America · supplied research handoff",
+        "summary": "Muñiz reportedly hit .321/.471/.434 in 70 plate appearances in Cuba’s 2025 16U league and also caught in the U15 Americas qualifier. The report credits discipline, emerging game power, blocking, an above-average arm and catcher intangibles.",
+        "developmentRisk": "Receiving remains a development area and some evaluators see swing-and-miss risk. His young age supports patience, but a power-over-hit outcome remains possible; the youth sample is not a professional baseline.",
+        "reportedBio": {
+          "BA Bonus Rank": "30",
+          "Position": "C",
+          "Country": "Cuba",
+          "DOB": "August 25, 2010",
+          "B/T": "R/R",
+          "Height": "6'2\"",
+          "Weight": "185 lbs",
+          "Expected Organization": "Chicago Cubs",
+          "Bonus Tier": "$1 million+"
+        },
+        "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
       }
     },
     {
