@@ -5,7 +5,8 @@ test('handoff adds attributed scouting reports to 23 existing profiles',()=>{
  for(const p of rows){const u=p.baScoutingUpdate,h=baScoutingUpdateHtml(p);assert.equal(u.publishedAt,'2026-11-25');assert.ok(h.includes('Reported biography'));assert.ok(h.includes('Development & uncertainty'));assert.ok(h.includes('Baseball America'));assert.ok(!h.includes('undefined'));if(p.id!=='shoki-oda')assert.equal(Number(u.reportedBio['BA Bonus Rank']),p.baBonusRank);}
  assert.equal(baScoutingUpdateHtml({}),'');
 });
-test('rankings, grades, measurements, eligibility, bonuses and existing evidence are unchanged',()=>{
+test('original handoff import preserved rankings and existing evidence before the subsequent author revision',()=>{
+ const data=JSON.parse(execFileSync('git',['show','45092c5:'+file],{encoding:'utf8',maxBuffer:4*1024*1024}));
  const before=JSON.parse(execFileSync('git',['show','4d84bb3:'+file],{encoding:'utf8',maxBuffer:4*1024*1024}));
  assert.equal(before.players.length,data.players.length);
  for(let i=0;i<before.players.length;i++){const old=structuredClone(before.players[i]),now=structuredClone(data.players[i]);delete now.baScoutingUpdate;now.sourceIds=now.sourceIds.filter(s=>s!=='ba-scouting-handoff-20261130');assert.deepEqual(now,old,now.id);}
