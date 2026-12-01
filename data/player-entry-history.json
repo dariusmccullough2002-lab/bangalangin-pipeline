@@ -18131,6 +18131,25 @@
           "url": "https://news.livedoor.com/article/detail/32820087/"
         }
       ]
+    },
+    "international-player/jen-yu-liu": {
+      "name": "Jen-Yu Liu",
+      "mlbamId": null,
+      "checked": "2026-12-01",
+      "sources": [
+        {
+          "label": "Francys Romero / Beisbol FR — reported Pirates agreement; bonus amount undisclosed",
+          "url": "https://www.beisbolfr.com/p/source-pirates-and-taiwanese-lhp"
+        }
+      ],
+      "kind": "reported",
+      "summary": "Reported agreement with Pittsburgh — signing pending",
+      "detail": "2027 international window expected; official opening and transaction date not established. Bonus amount not disclosed.",
+      "method": "Reported international agreement",
+      "team": "Pittsburgh Pirates",
+      "agreementDate": "2026-12-01",
+      "bonusStatus": "Amount not disclosed",
+      "country": "Taiwan"
     }
   },
   "bonusMethod": "Draft amounts use the official signingBonus field, never slot value. Other amounts are attributed MLB Pipeline reports with player-specific evidence; multi-player paragraphs were resolved individually. Missing bonuses remain unverified; missing is not zero. Unsigned agreement expectations are not paid bonuses."
