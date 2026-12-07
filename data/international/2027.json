@@ -1188,6 +1188,66 @@
       "date": "2025-09-05",
       "retrievedDate": "2026-12-01",
       "context": "Dated amateur reporting or tournament record; not professional production or confirmation of an official MLB signing."
+    },
+    {
+      "id": "status-official-raider-sanchez-trutie",
+      "name": "Official MLB/MiLB transaction record",
+      "label": "Official MLB/MiLB transaction record",
+      "url": "https://www.milb.com/player/845255",
+      "date": "2026-11-19",
+      "sourceDate": "2026-11-19",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-official-kosei-hiroike",
+      "name": "Official MLB/MiLB transaction record",
+      "label": "Official MLB/MiLB transaction record",
+      "url": "https://www.milb.com/player/845265",
+      "date": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-official-harris-miller-jackson",
+      "name": "Official MLB/MiLB transaction record",
+      "label": "Official MLB/MiLB transaction record",
+      "url": "https://www.milb.com/player/845278",
+      "date": "2026-12-02",
+      "sourceDate": "2026-12-02",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-official-omar-guerra",
+      "name": "Official MLB/MiLB transaction record",
+      "label": "Official MLB/MiLB transaction record",
+      "url": "https://www.milb.com/player/845218",
+      "date": "2026-10-31",
+      "sourceDate": "2026-10-31",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-official-edenis-cruz",
+      "name": "Official MLB/MiLB transaction record",
+      "label": "Official MLB/MiLB transaction record",
+      "url": "https://www.milb.com/player/845273",
+      "date": "2026-11-21",
+      "sourceDate": "2026-11-21",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-official-raymer-moreno",
+      "name": "Official MLB/MiLB transaction record",
+      "label": "Official MLB/MiLB transaction record",
+      "url": "https://www.milb.com/player/845234",
+      "date": "2026-11-05",
+      "sourceDate": "2026-11-05",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
     }
   ],
   "players": [
@@ -1426,6 +1486,16 @@
           "Projected Bonus": "$5 million+ / expected Braves franchise record"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -1633,6 +1703,16 @@
           "Bonus Tier": "$3 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -1851,6 +1931,16 @@
           "Bonus Tier": "$3 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -2076,6 +2166,16 @@
           "Bonus Tier": "$1.5 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -2317,6 +2417,16 @@
           "Bonus Tier": "$1.5 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -2538,6 +2648,16 @@
           "Bonus Tier": "$3 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -2963,6 +3083,16 @@
         "developmentRisk": "A U.S. college route is discussed as a possibility if direct MLB signing does not occur. Labor and acquisition-system uncertainty remain relevant. Preserve his existing special eligibility distinction without assigning a confirmed MLB destination.",
         "reportedBio": {},
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -3152,7 +3282,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "dylan-rodriguez",
@@ -3317,7 +3457,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "nicolas-quintero",
@@ -3504,6 +3654,16 @@
           "Bonus Tier": "$2 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -3706,6 +3866,16 @@
           "Bonus Tier": "$3 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -3884,7 +4054,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "fernando-marmolejos",
@@ -4097,6 +4277,16 @@
           "Bonus Tier": "$1 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -4299,6 +4489,16 @@
         "sourceLabel": "World Baseball Network / Pinstripes Nation reporting",
         "verification": "Evidence confidence: Medium.",
         "note": "Korean high-school sample. Competitive evidence is more substantial than a workout-only report, but 79 PA remains a small amateur sample."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -4429,7 +4629,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "jen-yu-liu",
@@ -4832,6 +5042,16 @@
           }
         ],
         "additionalEvidenceLabel": "Competition sample"
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -4969,7 +5189,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "jeiler-blanco",
@@ -5165,7 +5395,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "michael-prado",
@@ -5307,7 +5547,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "snaiker-garcia",
@@ -5468,6 +5718,16 @@
           "Bonus Tier": "$1 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -5481,8 +5741,8 @@
       "pipelineRank": 21,
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "STL",
-      "officialOrganization": null,
-      "signingStatus": "Reported agreement — completion not independently verified",
+      "officialOrganization": "STL",
+      "signingStatus": "Official signing — 2026-11-19",
       "reportedBonusExpectation": "$650,000 (reported agreement)",
       "age": 20,
       "country": "Cuba",
@@ -5492,29 +5752,32 @@
         "raider-wbn-20260903",
         "raider-oct31-status",
         "romero-raider-20261119",
-        "fantrax-catalog-20261122"
+        "fantrax-catalog-20261122",
+        "status-official-raider-sanchez-trutie"
       ],
       "scoutingParagraphs": [
-        "Francys Romero reported a St. Louis Cardinals agreement on November 19 for $650,000 in the current international period. Contract completion and execution date have not been independently established. This is a 2025–2026-period profile, not a 2027 J15 signing.",
+        "Francys Romero reported a St. Louis Cardinals agreement on November 19 for $650,000 in the current international period. The official transaction records his signing on November 19, 2026. This is a 2025–2026-period profile, not a 2027 J15 signing.",
         "Romero’s current report attributes 60 power on the 20–80 scale to Sánchez. That is a reported carrying tool, not a new Pipeline grade. Older international experience is useful context, but it does not establish contact quality against professional velocity.",
         "Pipeline view: the fantasy attraction is damage potential. The decisive missing evidence is whether he contacts enough competitive pitches, manages the zone and produces game power without excessive misses. Pull-side distribution, exit-velocity data, chase rate and defensive projection are not yet verified.",
-        "Raider Sánchez Trutie is a 20-year-old Cuban outfielder and MLB-declared free agent who has become one of the most heavily scouted unsigned players in the current international market. World Baseball Network reported 27 MLB organizations at his first open workout, after Francys Romero had already described interest from more than 15 clubs.",
+        "Raider Sánchez Trutie is a 20-year-old Cuban outfielder and MLB-declared free agent who has become one of the most heavily scouted players before signing in the current international market. World Baseball Network reported 27 MLB organizations at his first open workout, after Francys Romero had already described interest from more than 15 clubs.",
         "The carrying tool is power. Public scouting attributed to evaluators places Sánchez’s raw power at 60–65 on the 20–80 scale, and Romero reported 400-foot home runs in live batting practice. September reporting also linked the Yankees, Rangers, Cardinals, Blue Jays and Padres to his market. He represented Cuba’s U23 team in 2025.",
-        "Pipeline view: that is enough carrying-tool evidence to rank him aggressively despite his age. The unknowns are substantial — contact quality, swing decisions, speed, defense and an actual signing destination — so he stays behind the more complete top-of-class profiles."
+        "Pipeline view: that is enough carrying-tool evidence to rank him aggressively despite his age. The unknowns are substantial — contact quality, swing decisions, speed, defense and professional performance — so he stays behind the more complete top-of-class profiles."
       ],
-      "profileContext": "Existing Pipeline #15 retained as a prior editorial placement, not a promotion for signing bonus or workout interest. November update adds a reported destination; hit-tool uncertainty remains substantial.",
+      "profileContext": "Existing talent placement retained. Official St. Louis signing is now verified; hit-tool uncertainty remains substantial.",
       "research": {
         "asOf": "2026-11-22",
         "coverage": "Dated original reporting, independent identity/performance checks and public Fantrax catalog audit",
         "verifiedContext": "High-upside power bat; elevated hit-tool uncertainty",
-        "limitations": "Official club contract execution and prior FYPD eligibility: Not yet verified. Reported observations remain distinct from primary records. No invented grades or statistical projections.",
+        "limitations": "Official signing completion verified; prior FYPD eligibility remains unverified. Reported observations remain distinct from primary records. No invented grades or statistical projections.",
         "sourceIds": [
           "raider-beisbolfr-20260730",
           "raider-wbn-20260903",
           "raider-oct31-status",
           "romero-raider-20261119",
-          "fantrax-catalog-20261122"
-        ]
+          "fantrax-catalog-20261122",
+          "status-official-raider-sanchez-trutie"
+        ],
+        "signingStatusReviewedAsOf": "2026-12-06"
       },
       "riskLevel": "Very high",
       "ranking": {
@@ -5544,7 +5807,7 @@
       },
       "bats": "R",
       "throws": "R",
-      "mlbamId": null,
+      "mlbamId": 845255,
       "consensusRank": null,
       "actualFypdPick": null,
       "signingBonus": null,
@@ -5608,16 +5871,16 @@
       },
       "lastVerifiedDate": "2026-11-22",
       "signingEvidence": {
-        "status": "reported-agreement",
-        "reportedDate": "2026-11-19",
-        "actualSigningDate": null,
-        "independentClubConfirmation": false,
+        "status": "official-signed",
+        "asOf": "2026-12-06",
+        "signingDate": "2026-11-19",
         "sourceIds": [
-          "romero-raider-20261119"
-        ]
+          "status-official-raider-sanchez-trutie"
+        ],
+        "sourceUrl": "https://www.milb.com/player/845255"
       },
       "novemberUpdate": {
-        "asOf": "2026-11-22",
+        "asOf": "2026-12-06",
         "classification": "High-upside power bat; elevated hit-tool uncertainty",
         "strengths": [
           "Reported carrying power",
@@ -5651,20 +5914,21 @@
           "downside": "Contact weaknesses prevent game-power translation and he does not establish an MLB role."
         },
         "timeline": {
-          "nextStep": "Verify contract completion and the first 2027 assignment; then evaluate meaningful professional PA before estimating a level path.",
+          "nextStep": "Confirm the first professional assignment and evaluate role, workload and pitch effectiveness.",
           "mlbEta": "Not yet verified — no defensible MLB arrival date from available evidence",
           "context": "First professional assignment and role remain unconfirmed. These are qualitative scouting scenarios, not model-generated statistical projections."
         },
         "eligibility": {
           "signingPeriod": "2025–2026 international period; not the 2027 J15 class",
-          "actualSigningDate": "Not yet verified",
+          "actualSigningDate": "2026-11-19",
           "previousFypdEligibility": "Not yet verified — no authoritative prior-draft eligibility record available",
           "fantraxCatalogStatus": "No matching entry in the successfully retrieved public MLB catalog",
           "leagueAvailability": "Not yet verified — catalog absence does not establish league availability",
           "simulatorStatus": "Excluded from active 2027 FYPD pool pending eligibility confirmation",
           "checkedAsOf": "2026-11-22",
           "sourceIds": [
-            "fantrax-catalog-20261122"
+            "fantrax-catalog-20261122",
+            "status-official-raider-sanchez-trutie"
           ]
         },
         "researchPriorities": [
@@ -5760,7 +6024,19 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "signingDate": "2026-11-19",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Official completion confirmed",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.milb.com/player/845255"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "wilson-reyes",
@@ -5988,6 +6264,16 @@
           "Bonus Tier": "$1.5 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -6200,6 +6486,16 @@
           "Bonus Tier": "$1.5 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -6385,7 +6681,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "eudi-yuten",
@@ -6593,7 +6899,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "euniel-de-la-cruz",
@@ -6807,6 +7123,16 @@
           "Bonus Tier": "$2 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -6994,7 +7320,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "snafe-alvarez",
@@ -7191,6 +7527,16 @@
           "Bonus Tier": "$1.5 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -7359,7 +7705,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Reported signing / agreement retained; primary completion not located",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "cristian-oscar-lias-bieneme",
@@ -7603,6 +7959,16 @@
         "sourceLabel": "¡ahora! interview; Francys Romero / Beisbol FR",
         "verification": "Evidence confidence: Medium-Low.",
         "note": "Historical Cuban U15 results. The reported .357 average does not exactly reconcile with 30 H in 85 AB, so preserve the line as reported rather than recalculating or 'correcting' it."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -7629,9 +7995,9 @@
       "pipelineRank": 31,
       "tier": "Developmental pitching sleeper · high risk",
       "expectedOrganization": "NYY",
-      "officialOrganization": null,
-      "mlbamId": null,
-      "signingStatus": "Agreement Reached — Physical Pending",
+      "officialOrganization": "NYY",
+      "mlbamId": 845265,
+      "signingStatus": "Official signing — 2026-11-30",
       "reportedBonusExpectation": "Not yet disclosed",
       "signingBonus": null,
       "sourceRanks": {},
@@ -7646,7 +8012,8 @@
         "hiroike-sponichi-physical",
         "hiroike-sponichi-exemption",
         "hiroike-nikkan-interest",
-        "hiroike-sportsnavi-peak"
+        "hiroike-sportsnavi-peak",
+        "status-official-kosei-hiroike"
       ],
       "toolGrades": null,
       "projections": null,
@@ -7669,18 +8036,16 @@
         "note": "Official DOB takes precedence over conflicting secondary listing."
       },
       "signingEvidence": {
-        "status": "agreement-physical-pending",
-        "reportedDate": "2026-11-22",
-        "actualSigningDate": null,
-        "independentClubConfirmation": false,
+        "status": "official-signed",
+        "asOf": "2026-12-06",
+        "signingDate": "2026-11-30",
         "sourceIds": [
-          "hiroike-sanspo-agreement",
-          "hiroike-sponichi-physical",
-          "hiroike-sponichi-exemption"
-        ]
+          "status-official-kosei-hiroike"
+        ],
+        "sourceUrl": "https://www.milb.com/player/845265"
       },
       "scoutingParagraphs": [
-        "Hiroike is a 22-year-old Keio University right-hander entering through the international amateur route, rather than as an established NPB professional or teenage J15 signing. Sanspo reported an agreement in principle with the Yankees on November 22, earlier than the initial November 23 summary. Completion and bonus remain unconfirmed; a November 29 trip for a physical was reported.",
+        "Hiroike is a 22-year-old Keio University right-hander entering through the international amateur route, rather than as an established NPB professional or teenage J15 signing. Sanspo reported an agreement in principle with the Yankees on November 22, earlier than the initial November 23 summary. The Yankees officially announced completion on November 30; bonus reporting remains separate.",
         "His final Tokyo Big6 season produced 51 strikeouts in 44 innings with a 2.66 ERA. The fall included five starts and 32 strikeouts against 104 batters (30.8%). That is an encouraging starter audition, but only 25 fall innings: command, recovery and effectiveness deeper into games remain open questions.",
         "In his November 5 Keio Sports Press interview, Hiroike described redesigning his slider and evaluating pitch movement and missed bats. He reported about 15 cm more horizontal and vertical movement, with a roughly 5–6% increase in his whiff-rate measure; the denominator and percent-versus-percentage-point interpretation cannot be independently checked. He also cited a 148.8 km/h (92.5 mph) fall fastball average. These are player-reported tracking summaries, not publicly audited measurements.",
         "Pipeline view: the improving fastball/slider combination and documented collegiate bat-missing earn a meaningful place on this board. His age, limited workload, prolonged forearm-injury recovery and unresolved third pitch leave substantial relief and injury risk. The Yankees destination is development context, not an automatic valuation premium."
@@ -7709,8 +8074,8 @@
       "research": {
         "asOf": "2026-11-24",
         "coverage": "Official collegiate identity/statistics, Japanese original reporting and first-person pitch-development interviews",
-        "verifiedContext": "Japanese collegiate amateur; 29 league appearances / 80⅔ IP career, 44 IP / 51 K in 2026. Agreement in principle; physical pending.",
-        "limitations": "No official Yankees completed transaction, bonus, independently audited tracking, medical clearance, verified Fantrax listing or prior FYPD eligibility. Bullpen peak is not game sitting velocity.",
+        "verifiedContext": "Japanese collegiate amateur; 29 league appearances / 80⅔ IP career, 44 IP / 51 K in 2026. Official Yankees signing completed November 30, 2026.",
+        "limitations": "Official Yankees transaction verified; no independently verified bonus, independently audited tracking, medical clearance, verified Fantrax listing or prior FYPD eligibility. Bullpen peak is not game sitting velocity.",
         "sourceIds": [
           "hiroike-keio-bio",
           "hiroike-big6-career",
@@ -7721,11 +8086,13 @@
           "hiroike-sponichi-physical",
           "hiroike-sponichi-exemption",
           "hiroike-nikkan-interest",
-          "hiroike-sportsnavi-peak"
-        ]
+          "hiroike-sportsnavi-peak",
+          "status-official-kosei-hiroike"
+        ],
+        "signingStatusReviewedAsOf": "2026-12-06"
       },
       "novemberUpdate": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-06",
         "classification": "Developmental pitching sleeper · starter probability uncertain · low public exposure",
         "strengths": [
           "Improved fall strikeout production in verified league records",
@@ -7808,20 +8175,21 @@
           "downside": "Upper-minors role or no established MLB career if injuries, command or arsenal development stall. Upper minors is not a guaranteed floor."
         },
         "timeline": {
-          "nextStep": "Confirm physical and contract, then first professional assignment and role. Monitor full-outing velocity, recovery, strikes and third-pitch effectiveness.",
+          "nextStep": "Confirm the first professional assignment and evaluate role, workload and pitch effectiveness.",
           "mlbEta": "2029–2030 — preliminary internal scenario only; high uncertainty",
           "context": "Assignment, health and role can materially change this timeline; not a published ETA or statistical projection."
         },
         "eligibility": {
           "signingPeriod": "Late-2026 Japanese collegiate international amateur route; reported early-signing exemption, not a teenage 2027 J15 signee",
-          "actualSigningDate": "Not yet verified — agreement in principle only",
+          "actualSigningDate": "2026-11-30",
           "previousFypdEligibility": "Not yet verified — prior league draft and eligibility ruling still required",
           "fantraxCatalogStatus": "Not yet verified",
           "leagueAvailability": "No match in November 23 roster snapshot; live Fantrax availability not yet verified",
           "simulatorStatus": "Included provisionally for 2027 planning; conditional candidates setting controls inclusion",
           "checkedAsOf": "2026-11-24",
           "sourceIds": [
-            "hiroike-sponichi-exemption"
+            "hiroike-sponichi-exemption",
+            "status-official-kosei-hiroike"
           ]
         },
         "researchPriorities": [
@@ -8009,6 +8377,18 @@
         "sourceLabel": "Tokyo Big6 official career record",
         "verification": "Evidence confidence: High.",
         "note": "Official Japanese collegiate league statistics. Tokyo Big6 league games only; exhibition and national-tournament innings are outside this scope."
+      },
+      "signingDate": "2026-11-30",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Official completion confirmed",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.milb.com/player/845265"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -8186,7 +8566,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "markus-rodriguez",
@@ -8330,6 +8720,16 @@
           "Bonus Tier": "$1.5 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -8486,6 +8886,16 @@
           "Bonus Tier": "$1 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -8623,7 +9033,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "tatsuya-nogami",
@@ -8777,7 +9197,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "harris-miller-jackson",
@@ -8790,8 +9220,8 @@
       "pipelineRank": 37,
       "tier": "Wide-range developmental pitching upside · provisional",
       "expectedOrganization": "TOR",
-      "officialOrganization": null,
-      "signingStatus": "Agreement being finalized — completion not independently verified",
+      "officialOrganization": "TOR",
+      "signingStatus": "Official signing — 2026-12-02",
       "reportedBonusExpectation": "Approximately $400,000 (reported)",
       "age": 19,
       "country": "Taiwan",
@@ -8801,10 +9231,11 @@
         "wbsc-harris-20261113",
         "cpbl-harris-bio",
         "harris-bjn-20261121",
-        "fantrax-catalog-20261122"
+        "fantrax-catalog-20261122",
+        "status-official-harris-miller-jackson"
       ],
       "scoutingParagraphs": [
-        "Harris Miller Jackson, also listed as 雷皓博, is a 19-year-old Taiwanese right-hander. Romero reported on November 21 that Toronto was finalizing an agreement for about $400,000 in the 2025–2026 period; a club-confirmed completed contract has not been independently verified.",
+        "Harris Miller Jackson, also listed as 雷皓博, is a 19-year-old Taiwanese right-hander. Romero reported on November 21 that Toronto was finalizing an agreement for about $400,000 in the 2025–2026 period; the official transaction records completion on December 2 under Jackson Miller (MLBAM 845278).",
         "The reported fastball range is 93–97 mph, with favorable observations about command and breaking pitches. A range is not a verified sitting average. Named secondary offerings, movement measurements, release characteristics and full-outing velocity retention remain unverified.",
         "Pipeline view: velocity and international work make him a priority pitching follow-up, but eight reported tournament strikeouts alongside five walks are not evidence of dominant professional swing-and-miss or established plus command. Starting requires a deeper usable arsenal, strike quality and repeatable workload; relief remains a meaningful alternative."
       ],
@@ -8813,14 +9244,16 @@
         "asOf": "2026-11-22",
         "coverage": "Dated original reporting, independent identity/performance checks and public Fantrax catalog audit",
         "verifiedContext": "High-upside pitching watch; starter path unconfirmed",
-        "limitations": "Official club contract execution and prior FYPD eligibility: Not yet verified. Reported observations remain distinct from primary records. No invented grades or statistical projections.",
+        "limitations": "Official signing completion verified; prior FYPD eligibility remains unverified. Reported observations remain distinct from primary records. No invented grades or statistical projections.",
         "sourceIds": [
           "romero-harris-20261121",
           "wbsc-harris-20261113",
           "cpbl-harris-bio",
           "harris-bjn-20261121",
-          "fantrax-catalog-20261122"
-        ]
+          "fantrax-catalog-20261122",
+          "status-official-harris-miller-jackson"
+        ],
+        "signingStatusReviewedAsOf": "2026-12-06"
       },
       "riskLevel": "Very high",
       "ranking": {
@@ -8849,7 +9282,7 @@
       },
       "bats": "R",
       "throws": "R",
-      "mlbamId": null,
+      "mlbamId": 845278,
       "consensusRank": null,
       "actualFypdPick": null,
       "signingBonus": null,
@@ -8863,7 +9296,9 @@
         "Harris Jackson Miller",
         "Lei Hao-Pou",
         "Lei Hao Bo",
-        "雷皓博"
+        "雷皓博",
+        "Jackson Miller",
+        "Jackson Harris Miller"
       ],
       "ageEvidence": {
         "source": "WBSC U-23 World Cup official roster",
@@ -8874,16 +9309,16 @@
       },
       "lastVerifiedDate": "2026-11-22",
       "signingEvidence": {
-        "status": "finalizing",
-        "reportedDate": "2026-11-21",
-        "actualSigningDate": null,
-        "independentClubConfirmation": false,
+        "status": "official-signed",
+        "asOf": "2026-12-06",
+        "signingDate": "2026-12-02",
         "sourceIds": [
-          "romero-harris-20261121"
-        ]
+          "status-official-harris-miller-jackson"
+        ],
+        "sourceUrl": "https://www.milb.com/player/845278"
       },
       "novemberUpdate": {
-        "asOf": "2026-11-22",
+        "asOf": "2026-12-06",
         "classification": "High-upside pitching watch; starter path unconfirmed",
         "strengths": [
           "Reported upper-90s peak within a 93–97 mph range",
@@ -8917,20 +9352,21 @@
           "downside": "Command or arsenal limitations lead to relief, or he does not establish an MLB role."
         },
         "timeline": {
-          "nextStep": "Confirm the agreement and initial 2027 role. Use professional starts and workload retention to reassess starter probability; no verified MLB ETA.",
+          "nextStep": "Confirm the first professional assignment and evaluate role, workload and pitch effectiveness.",
           "mlbEta": "Not yet verified — no defensible MLB arrival date from available evidence",
           "context": "First professional assignment and role remain unconfirmed. These are qualitative scouting scenarios, not model-generated statistical projections."
         },
         "eligibility": {
           "signingPeriod": "2025–2026 international period; not the 2027 J15 class",
-          "actualSigningDate": "Not yet verified",
+          "actualSigningDate": "2026-12-02",
           "previousFypdEligibility": "Not yet verified — no authoritative prior-draft eligibility record available",
           "fantraxCatalogStatus": "No matching entry in the successfully retrieved public MLB catalog",
           "leagueAvailability": "Not yet verified — catalog absence does not establish league availability",
           "simulatorStatus": "Excluded from active 2027 FYPD pool pending eligibility confirmation",
           "checkedAsOf": "2026-11-22",
           "sourceIds": [
-            "fantrax-catalog-20261122"
+            "fantrax-catalog-20261122",
+            "status-official-harris-miller-jackson"
           ]
         },
         "researchPriorities": [
@@ -9124,6 +9560,23 @@
         "sourceLabel": "WBSC U23 World Cup daily report No. 7",
         "verification": "Evidence confidence: High for WBSC snapshot; Medium for K/BB totals.",
         "note": "U23 international tournament. WBSC confirms the run-prevention snapshot; the complete 8 K / 5 BB line is attributed to secondary reporting. The 8 K / 5 BB totals are secondary reporting, not part of the official WBSC snapshot."
+      },
+      "signingDate": "2026-12-02",
+      "identityAudit": {
+        "note": "Official full name, Taiwanese identity and birth date match the saved profile. Jackson Miller is an alias of this same player, not a second prospect.",
+        "officialBirthDate": "2007-07-24",
+        "asOf": "2026-12-06"
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Official completion confirmed",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.milb.com/player/845278"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -9285,6 +9738,16 @@
           "Bonus Tier": "$1 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -9422,7 +9885,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "loryi-pineda",
@@ -9583,6 +10056,16 @@
           "Bonus Tier": "$1.5 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -9597,7 +10080,7 @@
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "SD",
       "officialOrganization": null,
-      "signingStatus": "Reported agreement — not official",
+      "signingStatus": "Signed — reported; official transaction not independently verified",
       "reportedBonusExpectation": "$20,000 reported",
       "age": 18,
       "country": "Venezuela",
@@ -9775,7 +10258,22 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Reported signing / agreement retained; primary completion not located",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      },
+      "signingEvidence": {
+        "status": "reported-signed",
+        "asOf": "2026-12-06",
+        "note": "Reporter describes a completed November 3 signing; a primary club transaction was not independently located."
+      }
     },
     {
       "id": "william-alejandro-alvarez-landa",
@@ -10001,6 +10499,16 @@
         "sourceLabel": "Francys Romero / Beisbol FR — Cuban U15 amateur record",
         "verification": "Evidence confidence: Medium.",
         "note": "Historical Cuban U15 sample from age ~14. Useful contact/approach evidence, but not a current professional baseline."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -10162,6 +10670,16 @@
           "Bonus Tier": "$1 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -10323,6 +10841,16 @@
           "Bonus Tier": "$1.5 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -10484,6 +11012,16 @@
           "Bonus Tier": "$1 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -10643,6 +11181,16 @@
         "sourceLabel": "Baseball America — 2027 International Top 50 Bonus Board",
         "verification": "Evidence confidence: Medium.",
         "note": "Very small 32-PA scouting-league sample. Supports the bat-to-ball/athleticism discussion but should not be treated as a stable offensive baseline."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -10775,6 +11323,16 @@
         "omittedFromSupplied58": true,
         "summary": "Compact contact mechanics and restrained swing decisions provide an offensive foundation. Strength and extra-base impact lag the bat-to-ball skills; shortstop instincts and arm projection offer a defensive route while the bat develops. Prefer this foundation to less selective lower-board power bets, without assuming a high power ceiling.",
         "reason": "Reviewed on scouting merits, rather than automatically placed below the supplied research."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -10912,7 +11470,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "cai-chen-long",
@@ -11098,7 +11666,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Reported signing / agreement retained; primary completion not located",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "wilver-hernandez",
@@ -11235,7 +11813,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "erick-gonzalez-nicaragua-2027",
@@ -11411,7 +11999,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "eyder-orasma",
@@ -11548,7 +12146,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "omar-guerra",
@@ -11561,8 +12169,8 @@
       "pipelineRank": 53,
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "SD",
-      "officialOrganization": null,
-      "signingStatus": "Reported agreement — not official",
+      "officialOrganization": "SD",
+      "signingStatus": "Official signing — 2026-10-31",
       "reportedBonusExpectation": "$25,000 reported",
       "age": 17,
       "country": "Cuba",
@@ -11571,26 +12179,29 @@
         "romero-padres-four-20261027",
         "padres-mission-six-20261029",
         "padres-roundtable-four-20261028",
-        "guerra-romero-nov3"
+        "guerra-romero-nov3",
+        "status-official-omar-guerra"
       ],
       "scoutingParagraphs": [
-        "Omar Guerra is a 17-year-old Cuban infielder with a reported Padres agreement from the same U18 scouting push. Public coverage describes him as a contact-oriented hitter who can move around the infield.",
+        "Omar Guerra is a 17-year-old Cuban infielder who officially signed with the Padres on October 31, 2026 from the same U18 scouting push. Public coverage describes him as a contact-oriented hitter who can move around the infield.",
         "That versatility and bat-to-ball description give Guerra a plausible utility-to-regular pathway, but the public record does not yet establish impact power, running value, a preferred defensive home or a carrying defensive tool.",
         "Pipeline view: Guerra ranks ahead of the completely information-light signings because there is at least a defined offensive identity — contact — and positional flexibility. He needs stronger evidence of impact or premium defense to climb.",
         "Pipeline development watch: Track where he receives regular infield reps and whether the bat handles older pitching. November 3 coverage citing Francys Romero reports a completed deal in the 2026 period. A club transaction and current measurements remain unverified here.",
-        "November 8 bio review — The supplied summary claims L/R, but the accessible linked reports do not establish batting or throwing hand. Leave both unverified. Same-name Omar David Guerra records must not be merged with this Cuban teenager. November 3 coverage identifies Cienfuegos and a reported completed $25,000 Padres signing, pending a matching club transaction."
+        "November 8 bio review — The supplied summary claims L/R, but the accessible linked reports do not establish batting or throwing hand. Leave both unverified. Same-name Omar David Guerra records must not be merged with this Cuban teenager. November 3 coverage identifies Cienfuegos and a reported completed $25,000 Padres signing, now matched to the official October 31 transaction (MLBAM 845218)."
       ],
       "profileContext": "Re-ranked November 2, 2026 after a fresh review of the Padres agreement reporting.",
       "research": {
         "asOf": "2026-11-08",
         "coverage": "Late-October Padres/Francys Romero agreement coverage",
         "verifiedContext": "Reported 17-year-old Cuban infielder; contact-oriented hitter with the ability to play multiple infield positions.",
-        "limitations": "No official transaction, verified B/T, measurements, game statistics, power data or defensive grades. Bio audit November 8 — Still unverified: height, weight, batting hand, throwing hand. No estimates have been substituted for missing bio facts.",
+        "limitations": "Official transaction verified; no verified B/T, measurements, game statistics, power data or defensive grades. Bio audit November 8 — Still unverified: height, weight, batting hand, throwing hand. No estimates have been substituted for missing bio facts.",
         "sourceIds": [
           "romero-padres-four-20261027",
           "padres-mission-six-20261029",
-          "padres-roundtable-four-20261028"
-        ]
+          "padres-roundtable-four-20261028",
+          "status-official-omar-guerra"
+        ],
+        "signingStatusReviewedAsOf": "2026-12-06"
       },
       "riskLevel": "Very high",
       "ranking": {
@@ -11611,7 +12222,7 @@
       "measurements": null,
       "bats": null,
       "throws": null,
-      "mlbamId": null,
+      "mlbamId": 845218,
       "consensusRank": null,
       "actualFypdPick": null,
       "signingBonus": null,
@@ -11709,7 +12320,28 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "signingDate": "2026-10-31",
+      "signingEvidence": {
+        "status": "official-signed",
+        "asOf": "2026-12-06",
+        "signingDate": "2026-10-31",
+        "sourceIds": [
+          "status-official-omar-guerra"
+        ],
+        "sourceUrl": "https://www.milb.com/player/845218"
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Official completion confirmed",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.milb.com/player/845218"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "leandri-benitez",
@@ -11831,7 +12463,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "edenis-cruz",
@@ -11844,8 +12486,8 @@
       "pipelineRank": 55,
       "tier": "Highly uncertain development · provisional",
       "expectedOrganization": "TEX",
-      "officialOrganization": null,
-      "signingStatus": "Signing reported completed — independent club confirmation not yet verified",
+      "officialOrganization": "TEX",
+      "signingStatus": "Official signing — 2026-11-21",
       "reportedBonusExpectation": "$140,000 (November 21 completed-signing report)",
       "age": 19,
       "measurements": {
@@ -11858,7 +12500,7 @@
         "Romero’s November 21 update reports the Texas signing completed for $140,000. It supersedes the October 31 $145,000 agreement report. The current reported fastball range is 90–93 mph; the earlier 91–94 range remains dated context rather than evidence of a measured decline.",
         "His 6-foot-4 frame and international experience support a developmental starter case. Favorable command and breaking-ball descriptions remain reported scouting observations: named pitches, movement data and effectiveness against professional hitters are not yet verified.",
         "Pipeline view: preserving strike quality while adding usable velocity is more important than physical projection alone. The reported scoreless tournament is encouraging, but ten strikeouts over sixteen innings does not establish bat-missing dominance. Starter durability and professional strikeout production are the next checkpoints.",
-        "Francys Romero reports the Texas Rangers have agreed with Cuban right-hander Edenis Cruz, age 19, for a $145,000 bonus in the current international signing period. An official signing has not been independently verified.",
+        "Francys Romero reports the Texas Rangers have agreed with Cuban right-hander Edenis Cruz, age 19, for a $145,000 bonus in the current international signing period. An official November 21 signing is now verified (MLBAM 845273); the later $140,000 bonus report remains the current attributed amount.",
         "The report lists Cruz at 6-foot-4 with a 91–94 mph fastball, projection for more velocity, and strike-zone command. No secondary pitch grades, innings history, weight or verified professional performance are available from this report.",
         "CiberCuba's October 31 account, citing Romero, identifies Cruz as a Camagüey native who left Cuba in June 2026 and trained at Dan Reverte Academy. It reports a 2025 Cuban youth championship line of 6 wins, 1.47 ERA and 44 strikeouts in 38 innings, plus a five-inning one-hit outing versus Italy at the U18 World Cup. These are dated amateur results, not pro statistics.",
         "Starter outcome remains speculative: a starting role would depend on developing effective secondary pitches, maintaining command and building a durable workload. Current evidence does not justify an MLB ETA or statistical projection.",
@@ -11871,22 +12513,25 @@
         "romero-cruz-20261121",
         "wbsc-cruz-roster-2025",
         "wbsc-cruz-italy-2025",
-        "fantrax-catalog-20261122"
+        "fantrax-catalog-20261122",
+        "status-official-edenis-cruz"
       ],
-      "profileContext": "Existing Pipeline #35 retained. The reported completed signing updates transaction context; it does not itself justify a talent promotion. Official organization and execution date remain Not yet verified.",
+      "profileContext": "Existing talent placement retained. Official Texas signing and execution date are now verified; a signing alone does not justify a promotion.",
       "research": {
         "asOf": "2026-11-22",
         "coverage": "Dated original reporting, independent identity/performance checks and public Fantrax catalog audit",
         "verifiedContext": "Projectable starting-pitcher prospect; substantial development uncertainty",
-        "limitations": "Official club contract execution and prior FYPD eligibility: Not yet verified. Reported observations remain distinct from primary records. No invented grades or statistical projections.",
+        "limitations": "Official signing completion verified; prior FYPD eligibility remains unverified. Reported observations remain distinct from primary records. No invented grades or statistical projections.",
         "sourceIds": [
           "romero-edenis-cruz-20261031",
           "cruz-oct31-cibercuba",
           "romero-cruz-20261121",
           "wbsc-cruz-roster-2025",
           "wbsc-cruz-italy-2025",
-          "fantrax-catalog-20261122"
-        ]
+          "fantrax-catalog-20261122",
+          "status-official-edenis-cruz"
+        ],
+        "signingStatusReviewedAsOf": "2026-12-06"
       },
       "riskLevel": "Very high",
       "country": "Cuba",
@@ -11930,16 +12575,16 @@
       ],
       "lastVerifiedDate": "2026-11-22",
       "signingEvidence": {
-        "status": "reported-signed",
-        "reportedDate": "2026-11-21",
-        "actualSigningDate": null,
-        "independentClubConfirmation": false,
+        "status": "official-signed",
+        "asOf": "2026-12-06",
+        "signingDate": "2026-11-21",
         "sourceIds": [
-          "romero-cruz-20261121"
-        ]
+          "status-official-edenis-cruz"
+        ],
+        "sourceUrl": "https://www.milb.com/player/845273"
       },
       "novemberUpdate": {
-        "asOf": "2026-11-22",
+        "asOf": "2026-12-06",
         "classification": "Projectable starting-pitcher prospect; substantial development uncertainty",
         "strengths": [
           "Projectable reported 6-foot-4 frame",
@@ -11974,20 +12619,21 @@
           "downside": "Velocity and secondary development stall, leading to relief or no sustained MLB role."
         },
         "timeline": {
-          "nextStep": "Verify the club transaction and first 2027 assignment; track velocity and strike production across a professional workload before advancing an ETA.",
+          "nextStep": "Confirm the first professional assignment and evaluate role, workload and pitch effectiveness.",
           "mlbEta": "Not yet verified — no defensible MLB arrival date from available evidence",
           "context": "First professional assignment and role remain unconfirmed. These are qualitative scouting scenarios, not model-generated statistical projections."
         },
         "eligibility": {
           "signingPeriod": "2025–2026 international period; not the 2027 J15 class",
-          "actualSigningDate": "Not yet verified",
+          "actualSigningDate": "2026-11-21",
           "previousFypdEligibility": "Not yet verified — no authoritative prior-draft eligibility record available",
           "fantraxCatalogStatus": "No matching entry in the successfully retrieved public MLB catalog",
           "leagueAvailability": "Not yet verified — catalog absence does not establish league availability",
           "simulatorStatus": "Excluded from active 2027 FYPD pool pending eligibility confirmation",
           "checkedAsOf": "2026-11-22",
           "sourceIds": [
-            "fantrax-catalog-20261122"
+            "fantrax-catalog-20261122",
+            "status-official-edenis-cruz"
           ]
         },
         "researchPriorities": [
@@ -12127,6 +12773,19 @@
             "note": "This sample is kept separate from other competitions and season totals."
           }
         ]
+      },
+      "mlbamId": 845273,
+      "signingDate": "2026-11-21",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Official completion confirmed",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.milb.com/player/845273"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -12249,7 +12908,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "alexis-liriano",
@@ -12369,7 +13038,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "raymer-moreno",
@@ -12382,8 +13061,8 @@
       "pipelineRank": 58,
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "SD",
-      "officialOrganization": null,
-      "signingStatus": "Reported agreement — not official",
+      "officialOrganization": "SD",
+      "signingStatus": "Official signing — 2026-11-05",
       "reportedBonusExpectation": "$50,000 reported",
       "age": 17,
       "country": "Venezuela",
@@ -12391,10 +13070,11 @@
       "sourceIds": [
         "romero-padres-four-20261027",
         "padres-mission-six-20261029",
-        "padres-roundtable-four-20261028"
+        "padres-roundtable-four-20261028",
+        "status-official-raymer-moreno"
       ],
       "scoutingParagraphs": [
-        "Raymer Moreno is a 17-year-old Venezuelan left-hander with a reported Padres agreement. Padres Mission, citing the same late-October scouting cycle, reports an 86–90 mph present fastball with projection into the mid-90s as he matures.",
+        "Raymer Moreno is a 17-year-old Venezuelan left-hander who officially signed with the Padres on November 5, 2026. Padres Mission, citing the same late-October scouting cycle, reports an 86–90 mph present fastball with projection into the mid-90s as he matures.",
         "Moreno also appeared for Venezuela in the U18 Pan-American qualifier and was credited with a win over Nicaragua. The youth, left-handedness and physical velocity projection are the attraction; the current fastball is still below the level that would make him a high-confidence pitching prospect today.",
         "Pipeline view: Moreno ranks as a projection arm. A jump into the low-to-mid 90s, plus evidence of a bat-missing secondary, would move him quickly; if the velocity never comes, the profile is much thinner.",
         "Pipeline development watch: Seek game velocity, strike throwing and secondary-pitch usage before assigning a role. Current measurements remain unverified.",
@@ -12405,13 +13085,15 @@
         "asOf": "2026-11-08",
         "coverage": "Late-October agreement reporting plus Venezuela U18 tournament coverage",
         "verifiedContext": "Reported 86–90 mph present fastball with mid-90s projection; credited with a U18 tournament win over Nicaragua.",
-        "limitations": "No official Padres transaction; no verified breaking-ball grade, command data, measurements or batting hand. Bio audit November 8 — Still unverified: height, weight, batting hand. No estimates have been substituted for missing bio facts.",
+        "limitations": "Official Padres transaction verified; no verified breaking-ball grade, command data, measurements or batting hand. Bio audit November 8 — Still unverified: height, weight, batting hand. No estimates have been substituted for missing bio facts.",
         "sourceIds": [
           "romero-padres-four-20261027",
           "padres-mission-six-20261029",
           "padres-roundtable-four-20261028",
-          "raymer-u18-venezuela-202610"
-        ]
+          "raymer-u18-venezuela-202610",
+          "status-official-raymer-moreno"
+        ],
+        "signingStatusReviewedAsOf": "2026-12-06"
       },
       "riskLevel": "Very high",
       "ranking": {
@@ -12431,7 +13113,7 @@
       "measurements": null,
       "bats": null,
       "throws": "L",
-      "mlbamId": null,
+      "mlbamId": 845234,
       "consensusRank": null,
       "actualFypdPick": null,
       "signingBonus": null,
@@ -12527,7 +13209,28 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "signingDate": "2026-11-05",
+      "signingEvidence": {
+        "status": "official-signed",
+        "asOf": "2026-12-06",
+        "signingDate": "2026-11-05",
+        "sourceIds": [
+          "status-official-raymer-moreno"
+        ],
+        "sourceUrl": "https://www.milb.com/player/845234"
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Official completion confirmed",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.milb.com/player/845234"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "yirvel-figuereo",
@@ -12649,7 +13352,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "jose-muniz",
@@ -12819,6 +13532,16 @@
           "Bonus Tier": "$1 million+"
         },
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -12954,7 +13677,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "jendry-gonell",
@@ -13076,7 +13809,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "amaurys-dilon",
@@ -13198,7 +13941,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "luis-advincola",
@@ -13320,7 +14073,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "luis-fiallo",
@@ -13579,7 +14342,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Reported signing / agreement retained; primary completion not located",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "kendry-morales",
@@ -13750,7 +14523,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "yonewrys-garcia",
@@ -13888,7 +14671,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "enmanuel-beltre",
@@ -14063,7 +14856,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
       "researchAsOf": "2026-11-25",
-      "eligibilityWarning": "Signing period, first acquisition or league eligibility remains unresolved; rank is independent of eligibility."
+      "eligibilityWarning": "Signing period, first acquisition or league eligibility remains unresolved; rank is independent of eligibility.",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "yeferson-sanchez",
@@ -14203,6 +15006,16 @@
         "sourceLabel": "Prior J15 research table",
         "verification": "Prior research; original statistical record not independently verified in this import.",
         "note": "Measurements are not game results."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -14338,7 +15151,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "marko-morua",
@@ -14540,6 +15363,16 @@
         "sourceLabel": "The Sporting News — Marko Morua amateur record",
         "verification": "Evidence confidence: Medium-Low.",
         "note": "Short European U18 amateur sample. Useful competition evidence, but not a complete season line and not a professional forecast."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -14717,7 +15550,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
       "researchAsOf": "2026-11-25",
-      "eligibilityWarning": "Signing period, first acquisition or league eligibility remains unresolved; rank is independent of eligibility."
+      "eligibilityWarning": "Signing period, first acquisition or league eligibility remains unresolved; rank is independent of eligibility.",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "carlos-adrian-hernandez-cuba",
@@ -14898,7 +15741,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
       "researchAsOf": "2026-11-25",
-      "eligibilityWarning": "Signing period, first acquisition or league eligibility remains unresolved; rank is independent of eligibility."
+      "eligibilityWarning": "Signing period, first acquisition or league eligibility remains unresolved; rank is independent of eligibility.",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "luis-garcia-nicaragua-2027",
@@ -15075,7 +15928,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "alayn-daniel-blanco",
@@ -15249,7 +16112,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
       "researchAsOf": "2026-11-25",
-      "eligibilityWarning": "Signing period, first acquisition or league eligibility remains unresolved; rank is independent of eligibility."
+      "eligibilityWarning": "Signing period, first acquisition or league eligibility remains unresolved; rank is independent of eligibility.",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "enyel-gonzalez",
@@ -15421,7 +16294,17 @@
         "leagueEligibilitySeparate": true,
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "No new official completion located; prior dated status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "yeremy-de-leon",
@@ -15657,6 +16540,16 @@
             "note": "Measurements are not game results."
           }
         ]
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -15810,6 +16703,16 @@
         "sourceLabel": "Blue Jays Nation — Oct. 8 international roundup",
         "verification": "Evidence confidence: Low-Medium.",
         "note": "Small amateur tournament sample reported in secondary coverage. No full PA total currently attached to the line in the research record."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
     },
     {
@@ -15940,7 +16843,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "lenyert-rios",
@@ -16079,7 +16992,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "alexis-medina",
@@ -16218,7 +17141,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "keddy-roa",
@@ -16353,7 +17286,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "sebastian-zorrilla",
@@ -16483,7 +17426,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "maykoll-jaspe",
@@ -16613,7 +17566,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "elvin-cepeda",
@@ -16743,7 +17706,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "manuel-cordero",
@@ -16873,7 +17846,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     },
     {
       "id": "windel-encarnacion",
@@ -17003,7 +17986,17 @@
         "note": "Talent placement does not establish signing class, transaction completion or league eligibility.",
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
-      "researchAsOf": "2026-11-25"
+      "researchAsOf": "2026-11-25",
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Existing official signing retained after transaction review",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+        ],
+        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
+        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+      }
     }
   ],
   "researchAsOf": "2026-12-01",
@@ -17080,5 +18073,6 @@
     ],
     "suppliedRankCount": 58,
     "liuRank": 16
-  }
+  },
+  "statusAuditAsOf": "2026-12-06"
 }

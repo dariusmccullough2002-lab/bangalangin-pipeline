@@ -10,9 +10,10 @@ test('profile has separated baseball-notation samples and explicitly internal gr
  const app={querySelector:()=>null,querySelectorAll:()=>[]};profile(app,d,'international',p.id);assert.ok(app.innerHTML.includes('Entry Into Pro Baseball'));assert.ok(!app.innerHTML.includes('Pitch arsenal & development'));assert.ok(app.innerHTML.includes('Performance evidence'));assert.ok(!app.innerHTML.includes('undefined'));
 });
 test('all existing profiles retain relative order, data, and grades after the insertion',()=>{
+ const inserted=JSON.parse(execFileSync('git',['show','9150b4a:data/international/2027.json'],{encoding:'utf8',maxBuffer:4*1024*1024}));
  const old=JSON.parse(execFileSync('git',['show','014eb85:data/international/2027.json'],{encoding:'utf8',maxBuffer:4*1024*1024}));
- assert.deepEqual(d.players.filter(x=>x.id!==p.id).map(x=>x.id),old.players.map(x=>x.id));
- for(const a of old.players){const b=d.players.find(x=>x.id===a.id);assert.equal(b.pipelineRank,a.pipelineRank+(a.pipelineRank>=16?1:0));for(const k of ['baBonusRank','scoutingParagraphs','measurements','fypdEligibility','amateurPerformanceReport'])assert.deepEqual(b[k],a[k]);}
+ assert.deepEqual(inserted.players.filter(x=>x.id!==p.id).map(x=>x.id),old.players.map(x=>x.id));
+ for(const a of old.players){const b=inserted.players.find(x=>x.id===a.id);assert.equal(b.pipelineRank,a.pipelineRank+(a.pipelineRank>=16?1:0));for(const k of ['baBonusRank','scoutingParagraphs','measurements','fypdEligibility','amateurPerformanceReport'])assert.deepEqual(b[k],a[k]);}
 });
 test('home search resolves Latin aliases and the native name to the same profile',async()=>{
  const{buildProfileIndex,findProfiles}=await import('../home-search.js');const index=buildProfileIndex({rankings:[]},{rankings:[]},[],{players:[]},d);

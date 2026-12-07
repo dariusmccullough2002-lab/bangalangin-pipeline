@@ -10375,14 +10375,13 @@
     "international-pro-player/teruaki-sato": {
       "name": "Teruaki Sato",
       "mlbamId": 831664,
-      "checked": "2026-11-24",
-      "kind": "reported",
-      "method": "Reported MLB agreement",
+      "checked": "2026-12-06",
+      "kind": "signing",
+      "method": "Official MLB signing",
       "team": "Chicago Cubs",
       "country": "Japan",
-      "summary": "Reported Cubs agreement: six years, $120 million. Physical and club confirmation remain pending. Passan expects a corner-outfield role.",
-      "detail": "Reported agreement; physical and club confirmation pending. Prior professional club: Hanshin Tigers.",
-      "agreementDate": "2026-11-24",
+      "summary": "Official MLB signing recorded 2026-11-25. 6 years, $120 million guaranteed. Role: Corner outfield / designated hitter.",
+      "detail": "Previous professional club: Hanshin Tigers. Official transaction date and announcement date are retained separately.",
       "contractYears": 6,
       "contractValueUsd": 120000000,
       "optOutAfterYear": null,
@@ -10394,20 +10393,25 @@
         {
           "label": "Jeff Passan — Sato–Cubs agreement",
           "url": "https://x.com/JeffPassan/status/2125244364108796248"
+        },
+        {
+          "label": "MLB official signing",
+          "url": "https://www.mlb.com/news/teruaki-sato-cubs-contract"
         }
-      ]
+      ],
+      "signingDate": "2026-11-25",
+      "contractSummary": "6 years · $120,000,000 guaranteed"
     },
     "international-pro-player/kaima-taira": {
       "name": "Kaima Taira",
       "mlbamId": 838343,
-      "checked": "2026-11-24",
-      "kind": "reported",
-      "method": "Reported MLB agreement",
+      "checked": "2026-12-06",
+      "kind": "signing",
+      "method": "Official MLB signing",
       "team": "Toronto Blue Jays",
       "country": "Japan",
-      "summary": "Heyman reports a five-year, $80 million Toronto agreement, with an opt-out after year three. An official team announcement remains unverified.",
-      "detail": "Reported agreement; official team announcement not yet verified. Prior professional club: Saitama Seibu Lions.",
-      "agreementDate": "2026-11-24",
+      "summary": "Official MLB signing recorded 2026-11-27. 5 years, $80 million guaranteed. Role: Starting rotation candidate.",
+      "detail": "Previous professional club: Saitama Seibu Lions. Official transaction date and announcement date are retained separately.",
       "contractYears": 5,
       "contractValueUsd": 80000000,
       "optOutAfterYear": 3,
@@ -10419,8 +10423,14 @@
         {
           "label": "Bleacher Report, citing Jon Heyman — Taira contract terms",
           "url": "https://bleacherreport.com/articles/25537326-japanese-pitcher-kaima-taira-blue-jays-reportedly-agree-contract-mlb-free-agency"
+        },
+        {
+          "label": "MLB official signing",
+          "url": "https://www.mlb.com/bluejays/news/blue-jays-kaima-taira-free-agent-contract"
         }
-      ]
+      ],
+      "signingDate": "2026-11-27",
+      "contractSummary": "5 years · $80,000,000 guaranteed"
     },
     "international-pro-player/hiroto-saiki": {
       "name": "Hiroto Saiki",
@@ -10457,7 +10467,7 @@
     "international-pro-player/hiromi-itoh": {
       "name": "Hiromi Itoh",
       "mlbamId": 808955,
-      "checked": "2026-11-27",
+      "checked": "2026-12-06",
       "sources": [
         {
           "label": "Robert Murray / FanSided, quoted by Cubbies Crib — Cubs agreement",
@@ -10466,19 +10476,23 @@
         {
           "label": "Baseball Unstitched — user-supplied Cubs report",
           "url": "https://x.com/BaseUnstitched/status/2126514544130318642"
+        },
+        {
+          "label": "MLB official signing",
+          "url": "https://www.mlb.com/news/hiromi-itoh-deal-cubs"
         }
       ],
-      "kind": "reported",
-      "summary": "A Cubs agreement is reported by Robert Murray. Contract length, financial terms and official club confirmation have not been verified.",
-      "detail": "Prior NPB club: Hokkaido Nippon-Ham Fighters. Reported Cubs agreement; official transaction date not established.",
-      "method": "Reported MLB agreement",
+      "kind": "signing",
+      "summary": "Official MLB signing recorded 2026-12-01. 1 year, $8 million guaranteed. Role: Starting rotation candidate. Club option for 2028: $11 million, with $1 million buyout.",
+      "detail": "Previous professional club: Hokkaido Nippon-Ham Fighters. Official transaction date and announcement date are retained separately.",
+      "method": "Official MLB signing",
       "bonusStatus": "Not verified",
       "team": "Chicago Cubs",
-      "agreementDate": "2026-11-27",
-      "contractYears": null,
-      "contractValueUsd": null,
-      "contractSummary": "Length and financial terms not disclosed",
-      "previousLeague": "NPB"
+      "contractYears": 1,
+      "contractValueUsd": 8000000,
+      "contractSummary": "1 year · $8,000,000 guaranteed",
+      "previousLeague": "NPB",
+      "signingDate": "2026-12-01"
     },
     "international-pro-player/roh-si-hwan": {
       "name": "Roh Si-hwan",
@@ -10525,7 +10539,7 @@
     "international-pro-player/kona-takahashi": {
       "name": "Kona Takahashi",
       "mlbamId": 678537,
-      "checked": "2026-11-27",
+      "checked": "2026-12-06",
       "sources": [
         {
           "label": "Underdog MLB, citing Robert Murray — Arizona agreement",
@@ -10534,19 +10548,23 @@
         {
           "label": "CBS Sports / RotoWire, citing Will Sammon — one-year agreement",
           "url": "https://www.cbssports.com/fantasy/baseball/news/diamondbacks-kona-takahashi-signs-one-year-deal-with-arizona/"
+        },
+        {
+          "label": "MLB official signing",
+          "url": "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal"
         }
       ],
-      "kind": "reported",
-      "summary": "Reported one-year Arizona agreement, pending physical. Financial terms and an official club announcement have not been verified.",
-      "detail": "Prior NPB club: Saitama Seibu Lions. Reported free-agent agreement; physical and club confirmation pending. Agreement date is not an official transaction date.",
-      "method": "Reported MLB agreement",
+      "kind": "signing",
+      "summary": "Official MLB signing recorded 2026-11-28. 1 year, $3 million guaranteed. Role: Bulk innings / rotation depth.",
+      "detail": "Previous professional club: Saitama Seibu Lions. Official transaction date and announcement date are retained separately.",
+      "method": "Official MLB signing",
       "bonusStatus": "Not verified",
       "team": "Arizona Diamondbacks",
-      "agreementDate": "2026-11-27",
       "contractYears": 1,
-      "contractValueUsd": null,
-      "contractSummary": "1 year · financial terms not disclosed",
-      "previousLeague": "NPB"
+      "contractValueUsd": 3000000,
+      "contractSummary": "1 year · $3,000,000 guaranteed",
+      "previousLeague": "NPB",
+      "signingDate": "2026-11-28"
     },
     "international-pro-player/carter-stewart-jr": {
       "name": "Carter Stewart Jr.",
@@ -18112,25 +18130,23 @@
     },
     "international-player/kosei-hiroike": {
       "name": "Kosei Hiroike",
-      "checked": "2026-11-24",
-      "kind": "reported",
-      "method": "Reported international amateur agreement",
-      "team": "New York Yankees",
+      "checked": "2026-12-06",
+      "kind": "signing",
+      "method": "Official international signing",
+      "team": "NYY",
       "country": "Japan",
-      "summary": "Reported agreement in principle with the Yankees; physical and completed signing remain pending.",
-      "detail": "Sanspo reported the agreement on November 22. A November 29 trip for a physical was reported; completion and signing bonus are not yet verified. Collegiate program: Keio University.",
+      "summary": "Official signing confirmed in the MLB/MiLB transaction record.",
+      "detail": "Fantasy draft eligibility and amateur bonus reporting remain separate from official transaction completion.",
       "agreementDate": "2026-11-22",
       "bonusStatus": "Not yet disclosed",
       "sources": [
         {
-          "label": "Sanspo — Yankees minor-league agreement in principle",
-          "url": "https://www.sanspo.com/article/20261122-TWSPYZ3LLJLJ7BSF35MMW5IAIU/"
-        },
-        {
-          "label": "Sponichi — November 29 travel and pending physical (syndicated)",
-          "url": "https://news.livedoor.com/article/detail/32820087/"
+          "label": "Official MLB/MiLB transaction",
+          "url": "https://www.milb.com/player/845265"
         }
-      ]
+      ],
+      "mlbamId": 845265,
+      "signingDate": "2026-11-30"
     },
     "international-player/jen-yu-liu": {
       "name": "Jen-Yu Liu",
@@ -18150,6 +18166,91 @@
       "agreementDate": "2026-12-01",
       "bonusStatus": "Amount not disclosed",
       "country": "Taiwan"
+    },
+    "international-player/raider-sanchez-trutie": {
+      "name": "Raider Sánchez Trutie",
+      "mlbamId": 845255,
+      "kind": "signing",
+      "method": "Official international signing",
+      "checked": "2026-12-06",
+      "team": "STL",
+      "signingDate": "2026-11-19",
+      "summary": "Official signing confirmed in the MLB/MiLB transaction record.",
+      "detail": "Fantasy draft eligibility and amateur bonus reporting remain separate from official transaction completion.",
+      "sources": [
+        {
+          "label": "Official MLB/MiLB transaction",
+          "url": "https://www.milb.com/player/845255"
+        }
+      ]
+    },
+    "international-player/harris-miller-jackson": {
+      "name": "Harris Miller Jackson",
+      "mlbamId": 845278,
+      "kind": "signing",
+      "method": "Official international signing",
+      "checked": "2026-12-06",
+      "team": "TOR",
+      "signingDate": "2026-12-02",
+      "summary": "Official signing confirmed in the MLB/MiLB transaction record.",
+      "detail": "Fantasy draft eligibility and amateur bonus reporting remain separate from official transaction completion.",
+      "sources": [
+        {
+          "label": "Official MLB/MiLB transaction",
+          "url": "https://www.milb.com/player/845278"
+        }
+      ]
+    },
+    "international-player/omar-guerra": {
+      "name": "Omar Guerra",
+      "mlbamId": 845218,
+      "kind": "signing",
+      "method": "Official international signing",
+      "checked": "2026-12-06",
+      "team": "SD",
+      "signingDate": "2026-10-31",
+      "summary": "Official signing confirmed in the MLB/MiLB transaction record.",
+      "detail": "Fantasy draft eligibility and amateur bonus reporting remain separate from official transaction completion.",
+      "sources": [
+        {
+          "label": "Official MLB/MiLB transaction",
+          "url": "https://www.milb.com/player/845218"
+        }
+      ]
+    },
+    "international-player/edenis-cruz": {
+      "name": "Edenis Cruz",
+      "mlbamId": 845273,
+      "kind": "signing",
+      "method": "Official international signing",
+      "checked": "2026-12-06",
+      "team": "TEX",
+      "signingDate": "2026-11-21",
+      "summary": "Official signing confirmed in the MLB/MiLB transaction record.",
+      "detail": "Fantasy draft eligibility and amateur bonus reporting remain separate from official transaction completion.",
+      "sources": [
+        {
+          "label": "Official MLB/MiLB transaction",
+          "url": "https://www.milb.com/player/845273"
+        }
+      ]
+    },
+    "international-player/raymer-moreno": {
+      "name": "Raymer Moreno",
+      "mlbamId": 845234,
+      "kind": "signing",
+      "method": "Official international signing",
+      "checked": "2026-12-06",
+      "team": "SD",
+      "signingDate": "2026-11-05",
+      "summary": "Official signing confirmed in the MLB/MiLB transaction record.",
+      "detail": "Fantasy draft eligibility and amateur bonus reporting remain separate from official transaction completion.",
+      "sources": [
+        {
+          "label": "Official MLB/MiLB transaction",
+          "url": "https://www.milb.com/player/845234"
+        }
+      ]
     }
   },
   "bonusMethod": "Draft amounts use the official signingBonus field, never slot value. Other amounts are attributed MLB Pipeline reports with player-specific evidence; multi-player paragraphs were resolved individually. Missing bonuses remain unverified; missing is not zero. Unsigned agreement expectations are not paid bonuses."

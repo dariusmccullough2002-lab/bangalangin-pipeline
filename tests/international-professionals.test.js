@@ -50,20 +50,17 @@ test('all professional profiles are discoverable in home search without replacin
  assert.ok(!dedup.some(p=>p.route===`#international-pro-player/${duplicate.id}`));
 });
 
-test('Sato and Taira show sourced reported contracts without asserting completed signings',()=>{
- const sato=data.players.find(p=>p.id==='teruaki-sato'),taira=data.players.find(p=>p.id==='kaima-taira');
- assert.equal(sato.reportedMlbTeam,'Chicago Cubs');assert.equal(sato.agreement.years,6);assert.equal(sato.agreement.valueUsd,120000000);
- assert.equal(taira.reportedMlbTeam,'Toronto Blue Jays');assert.equal(taira.agreement.years,5);assert.equal(taira.agreement.valueUsd,80000000);assert.equal(taira.agreement.optOutAfterYear,3);
- for(const p of [sato,taira]){assert.match(p.status,/Reported agreement/);assert.equal(p.statusReviewedAsOf,'2026-11-24');assert.ok(p.agreement.sourceIds.every(id=>data.sources.some(s=>s.id===id)));const html=professionalProfile(data,p);assert.ok(html.includes(p.reportedMlbTeam));assert.ok(!html.includes('No MLB destination is assigned'));assert.ok(html.includes('awaiting club confirmation'));}
- assert.equal(filterProfessionals(data.players,{query:'Toronto Blue Jays'})[0].id,'kaima-taira');assert.equal(filterProfessionals(data.players,{query:'Chicago Cubs'})[0].id,'teruaki-sato');
- assert.ok(professionalCards([sato,taira]).includes('$120M'));assert.ok(professionalCards([sato,taira]).includes('$80M'));
+test('confirmed MLB signings replace reported contracts consistently',()=>{
+ for(const [id,org,years,value] of [['teruaki-sato','CHC',6,120000000],['kaima-taira','TOR',5,80000000],['hiromi-itoh','CHC',1,8000000],['kona-takahashi','ARI',1,3000000]]){
+  const p=data.players.find(p=>p.id===id),html=professionalProfile(data,p);
+  assert.equal(p.officialOrganization,org);assert.equal(p.agreement.official,true);assert.equal(p.agreement.years,years);assert.equal(p.agreement.valueUsd,value);assert.equal(p.statusReviewedAsOf,'2026-12-06');
+  assert.ok(html.includes('Official MLB signing'));assert.ok(!html.includes('awaiting club confirmation'));assert.ok(!html.includes('No MLB destination is assigned'));assert.ok(!html.includes('undefined'));
+  const e=read('player-entry-history.json').entries['international-pro-player/'+id];assert.equal(e.kind,'signing');assert.equal(e.team,p.club);assert.equal(e.signingDate,p.agreement.signingDate);
+ }
+ assert.equal(data.players.find(p=>p.id==='hiromi-itoh').agreement.clubOption.salaryUsd,11000000);
+ assert.match(data.players.find(p=>p.id==='roh-si-hwan').status,/expired/);
+ assert.match(data.players.find(p=>p.id==='won-tae-in').status,/Re-signed/);
 });
-test('Itoh updates the existing identity with Cubs report and verified NPB counts without invented terms or grades',()=>{
- const p=data.players.find(p=>p.id==='hiromi-itoh');assert.equal(data.players.filter(p=>p.mlbamId===808955).length,1);assert.equal(p.pipelineRank,5);assert.equal(p.reportedMlbOrganization,'CHC');assert.equal(p.agreement.years,null);assert.equal(p.agreement.valueUsd,null);assert.equal(p.performance.stats.BF,'731');assert.equal(p.performance.stats['H allowed'],'184');assert.equal(p.performance.stats.IP,'172.2');assert.equal(p.jersey.number,'17');assert.equal(p.jersey.club,'Chicago Cubs');
- const h=professionalProfile(data,p),cards=professionalCards([p]);assert.ok(h.includes('TBD'));assert.ok(h.includes('Final 2026 NPB'));assert.ok(!h.includes('null'));assert.ok(!cards.includes('null'));assert.ok(cards.includes('Term not disclosed'));assert.ok(!h.includes('Grade basis'));assert.ok(!/pipeline-grade-value">\d/.test(h));
- const e=read('player-entry-history.json').entries['international-pro-player/hiromi-itoh'];assert.equal(e.kind,'reported');assert.equal(e.team,'Chicago Cubs');assert.equal(e.signingDate,undefined);
-});
-
 test('Thompson keeps one identity while official Mets status, conditional role and baseball innings render consistently',()=>{
  const p=data.players.find(p=>p.id==='riley-thompson'),h=professionalProfile(data,p);
  assert.equal(data.players.filter(p=>p.mlbamId===663929).length,1);

@@ -441,6 +441,126 @@
       "sourceDate": null,
       "retrievedDate": "2026-12-06",
       "context": "Player-specific December update; league statistics and reported tracking are not MLB equivalents."
+    },
+    {
+      "id": "status-official-teruaki-sato",
+      "name": "MLB — official signing confirmation",
+      "label": "MLB — official signing confirmation",
+      "url": "https://www.mlb.com/news/teruaki-sato-cubs-contract",
+      "date": "2026-11-27",
+      "sourceDate": "2026-11-27",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-official-kaima-taira",
+      "name": "MLB — official signing confirmation",
+      "label": "MLB — official signing confirmation",
+      "url": "https://www.mlb.com/bluejays/news/blue-jays-kaima-taira-free-agent-contract",
+      "date": "2026-11-27",
+      "sourceDate": "2026-11-27",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-review-hiroto-saiki",
+      "name": "December status review — Hiroto Saiki",
+      "label": "December status review — Hiroto Saiki",
+      "url": "https://blogs.fangraphs.com/scouting-players-from-asia-2026-2027-offseason-update/",
+      "date": null,
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-review-shugo-maki",
+      "name": "December status review — Shugo Maki",
+      "label": "December status review — Shugo Maki",
+      "url": "https://blogs.fangraphs.com/scouting-players-from-asia-2026-2027-offseason-update/",
+      "date": null,
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-official-hiromi-itoh",
+      "name": "MLB — official signing confirmation",
+      "label": "MLB — official signing confirmation",
+      "url": "https://www.mlb.com/news/hiromi-itoh-deal-cubs",
+      "date": "2026-12-02",
+      "sourceDate": "2026-12-02",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-review-roh-si-hwan",
+      "name": "December status review — Roh Si-hwan",
+      "label": "December status review — Roh Si-hwan",
+      "url": "https://en.yna.co.kr/view/AEN20261202002200315",
+      "date": null,
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-official-kona-takahashi",
+      "name": "MLB — official signing confirmation",
+      "label": "MLB — official signing confirmation",
+      "url": "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal",
+      "date": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-review-carter-stewart-jr",
+      "name": "December status review — Carter Stewart Jr.",
+      "label": "December status review — Carter Stewart Jr.",
+      "url": "https://worldbaseballnews.org/news/npb/softbank-hawks-five-foreign-players-free-agents/",
+      "date": null,
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-review-won-tae-in",
+      "name": "December status review — Won Tae-in",
+      "label": "December status review — Won Tae-in",
+      "url": "https://en.yna.co.kr/view/AEN20261206000700315",
+      "date": null,
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-review-ryosuke-tatsumi",
+      "name": "December status review — Ryosuke Tatsumi",
+      "label": "December status review — Ryosuke Tatsumi",
+      "url": "https://pacificleague.com/en/news/2026/11/10056816",
+      "date": null,
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-review-ariel-jurado",
+      "name": "December status review — Ariel Jurado",
+      "label": "December status review — Ariel Jurado",
+      "url": "https://www.chosun.com/english/sports-en/2026/12/01/NHE6SDEBONCBFOIV2JW43L7PWE/",
+      "date": null,
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "status-review-anderson-espinoza",
+      "name": "December status review — Anderson Espinoza",
+      "label": "December status review — Anderson Espinoza",
+      "url": "https://pacificleague.com/en/news/2026/11/10057534",
+      "date": null,
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
     }
   ],
   "players": [
@@ -454,12 +574,12 @@
       "pipelineRank": 1,
       "pool": "candidates",
       "league": "NPB",
-      "club": "Hanshin Tigers",
+      "club": "Chicago Cubs",
       "country": "Japan",
       "position": "3B / RF",
       "type": "H",
-      "status": "Reported agreement — Cubs",
-      "statusDetail": "Reported Cubs agreement: six years, $120 million. Physical and club confirmation remain pending. Passan expects a corner-outfield role.",
+      "status": "Officially signed — Chicago Cubs",
+      "statusDetail": "Official MLB signing recorded 2026-11-25. 6 years, $120 million guaranteed. Role: Corner outfield / designated hitter.",
       "mlbamId": 831664,
       "officialUrl": "https://npb.jp/bis/eng/players/41045153.html",
       "performance": {
@@ -495,10 +615,9 @@
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "His reported Chicago agreement gives this power-focused profile a destination, while the physical and official announcement remain outstanding. The anticipated move to the corner outfield shifts the fantasy questions toward lineup usage and future positional eligibility. His offensive ceiling still depends on making enough contact against MLB velocity and breaking pitches; a substantial contract is evidence of organizational investment, rather than a guarantee that his NPB production will translate unchanged.",
+          "text": "Chicago Cubs has completed the signing. Corner outfield / designated hitter is the current opportunity; MLB contact quality, workload and adjustment remain the development tests. The confirmed destination resolves arrival uncertainty without automatically changing the independent talent ranking.",
           "sourceIds": [
-            "sato-passan-20261124",
-            "sato-cubs-agreement-20261124"
+            "status-official-teruaki-sato"
           ]
         }
       ],
@@ -508,7 +627,8 @@
         "sato-report",
         "posting-confirmed-teruaki-sato-20261120",
         "sato-cubs-agreement-20261124",
-        "sato-passan-20261124"
+        "sato-passan-20261124",
+        "status-official-teruaki-sato"
       ],
       "jersey": {
         "number": "8",
@@ -521,11 +641,11 @@
           "#cc3433",
           "CUBS"
         ],
-        "sourceUrl": "https://npb.jp/bis/eng/players/41045153.html",
-        "retrievedDate": "2026-11-15",
+        "sourceUrl": "https://www.mlb.com/player/831664",
+        "retrievedDate": "2026-12-06",
         "context": "Reported MLB destination jersey concept using the player’s verified NPB number. This does not assert an assigned MLB uniform number.",
         "club": "Chicago Cubs",
-        "numberContext": "NPB number",
+        "numberContext": "Prior NPB number retained; current MLB uniform number not verified",
         "designUpdatedAsOf": "2026-11-24"
       },
       "previousStatus": {
@@ -533,19 +653,37 @@
         "status": "Posted — MLB signing pending",
         "statusDetail": "MLB.com confirms that Sato entered the posting process on November 1. No MLB contract is confirmed in this review."
       },
-      "statusReviewedAsOf": "2026-11-24",
+      "statusReviewedAsOf": "2026-12-06",
       "reportedMlbTeam": "Chicago Cubs",
       "reportedMlbOrganization": "CHC",
       "agreement": {
         "years": 6,
         "valueUsd": 120000000,
         "reportedDate": "2026-11-24",
-        "confirmation": "Reported agreement; physical and club confirmation pending",
-        "expectedRole": "Corner outfield, per Jeff Passan",
+        "confirmation": "Official club signing confirmed; role and workload remain subject to team decisions.",
+        "expectedRole": "Corner outfield / designated hitter",
         "sourceIds": [
           "sato-cubs-agreement-20261124",
-          "sato-passan-20261124"
-        ]
+          "sato-passan-20261124",
+          "status-official-teruaki-sato"
+        ],
+        "official": true,
+        "signingDate": "2026-11-25",
+        "announcementDate": "2026-11-27"
+      },
+      "previousClub": "Hanshin Tigers",
+      "currentLeague": "MLB",
+      "officialOrganization": "CHC",
+      "role": "Corner outfield / designated hitter",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Upgraded reported agreement to official signing",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.mlb.com/news/teruaki-sato-cubs-contract"
+        ],
+        "transactionMatches": 1,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -557,12 +695,12 @@
       "pipelineRank": 2,
       "pool": "candidates",
       "league": "NPB",
-      "club": "Saitama Seibu Lions",
+      "club": "Toronto Blue Jays",
       "country": "Japan",
       "position": "RHP",
       "type": "P",
-      "status": "Reported agreement — Blue Jays",
-      "statusDetail": "Heyman reports a five-year, $80 million Toronto agreement, with an opt-out after year three. An official team announcement remains unverified.",
+      "status": "Officially signed — Toronto Blue Jays",
+      "statusDetail": "Official MLB signing recorded 2026-11-27. 5 years, $80 million guaranteed. Role: Starting rotation candidate.",
       "mlbamId": 838343,
       "officialUrl": "https://npb.jp/bis/eng/players/31035136.html",
       "performance": {
@@ -596,10 +734,9 @@
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "The reported Toronto agreement establishes a likely landing spot, while the club announcement and pitching plan remain unverified. Evaluate him for strikeout potential and a rotation ceiling, without treating the reported contract as a promise of full-season starter innings. Recovery between outings, velocity over longer workloads and command through repeated trips are the next checks. A relief fallback would preserve some real-life value while changing his value substantially in fantasy formats built around innings and quality starts.",
+          "text": "Toronto Blue Jays has completed the signing. Starting rotation candidate is the current opportunity; MLB contact quality, workload and adjustment remain the development tests. The confirmed destination resolves arrival uncertainty without automatically changing the independent talent ranking.",
           "sourceIds": [
-            "taira-underdog-agreement-20261124",
-            "taira-agreement-20261124"
+            "status-official-kaima-taira"
           ]
         }
       ],
@@ -610,7 +747,8 @@
         "npb-class",
         "posting-confirmed-kaima-taira-20261120",
         "taira-underdog-agreement-20261124",
-        "taira-agreement-20261124"
+        "taira-agreement-20261124",
+        "status-official-kaima-taira"
       ],
       "jersey": {
         "number": "61",
@@ -623,8 +761,8 @@
           "#e8291c",
           "BLUE JAYS"
         ],
-        "sourceUrl": "https://npb.jp/bis/eng/players/31035136.html",
-        "retrievedDate": "2026-11-15",
+        "sourceUrl": "https://www.mlb.com/player/838343",
+        "retrievedDate": "2026-12-06",
         "context": "Reported MLB destination jersey concept using the player’s verified NPB number. This does not assert an assigned MLB uniform number.",
         "club": "Toronto Blue Jays",
         "numberContext": "NPB number",
@@ -635,7 +773,7 @@
         "status": "Posted — MLB signing pending",
         "statusDetail": "MLB.com confirms that Taira entered the posting process on November 1. No MLB contract is confirmed in this review."
       },
-      "statusReviewedAsOf": "2026-11-24",
+      "statusReviewedAsOf": "2026-12-06",
       "reportedMlbTeam": "Toronto Blue Jays",
       "reportedMlbOrganization": "TOR",
       "agreement": {
@@ -643,12 +781,30 @@
         "valueUsd": 80000000,
         "optOutAfterYear": 3,
         "reportedDate": "2026-11-24",
-        "confirmation": "Reported agreement; official team announcement not yet verified",
-        "expectedRole": "Starter upside; rotation assignment and workload plan not yet confirmed",
+        "confirmation": "Official club signing confirmed; role and workload remain subject to team decisions.",
+        "expectedRole": "Starting rotation candidate",
         "sourceIds": [
           "taira-underdog-agreement-20261124",
-          "taira-agreement-20261124"
-        ]
+          "taira-agreement-20261124",
+          "status-official-kaima-taira"
+        ],
+        "official": true,
+        "signingDate": "2026-11-27",
+        "announcementDate": "2026-11-27"
+      },
+      "previousClub": "Saitama Seibu Lions",
+      "currentLeague": "MLB",
+      "officialOrganization": "TOR",
+      "role": "Starting rotation candidate",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Upgraded reported agreement to official signing",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.mlb.com/bluejays/news/blue-jays-kaima-taira-free-agent-contract"
+        ],
+        "transactionMatches": 1,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -664,8 +820,8 @@
       "country": "Japan",
       "position": "RHP",
       "type": "P",
-      "status": "Club approval unresolved",
-      "statusDetail": "Hanshin declined his previous posting request. Current candidate coverage includes him, but a new approval has not been verified.",
+      "status": "Posting not confirmed — Hanshin retention expected",
+      "statusDetail": "Current offseason scouting reports point toward another Hanshin season; no new approved posting or MLB contract was verified.",
       "mlbamId": 831643,
       "officialUrl": "https://npb.jp/bis/eng/players/41745134.html",
       "performance": {
@@ -705,7 +861,8 @@
       "sourceIds": [
         "hiroto-saiki-official",
         "saiki-report",
-        "npb-class"
+        "npb-class",
+        "status-review-hiroto-saiki"
       ],
       "jersey": {
         "number": "35",
@@ -722,6 +879,17 @@
         "sourceUrl": "https://npb.jp/bis/eng/players/41745134.html",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Updated overseas availability / contract status",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://blogs.fangraphs.com/scouting-players-from-asia-2026-2027-offseason-update/"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -737,8 +905,8 @@
       "country": "Japan",
       "position": "2B",
       "type": "H",
-      "status": "Possible posting candidate",
-      "statusDetail": "Included in current candidate reporting; no official posting decision or MLB agreement has been verified.",
+      "status": "No approved posting verified — DeNA",
+      "statusDetail": "A future posting remains possible; no current MLB agreement or approved move was verified.",
       "mlbamId": 808957,
       "officialUrl": "https://npb.jp/bis/eng/players/13115153.html",
       "performance": {
@@ -779,7 +947,8 @@
       ],
       "sourceIds": [
         "shugo-maki-official",
-        "npb-class"
+        "npb-class",
+        "status-review-shugo-maki"
       ],
       "jersey": {
         "number": "2",
@@ -796,6 +965,17 @@
         "sourceUrl": "https://npb.jp/bis/eng/players/13115153.html",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Updated overseas availability / contract status",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://blogs.fangraphs.com/scouting-players-from-asia-2026-2027-offseason-update/"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -809,12 +989,12 @@
       "pipelineRank": 5,
       "pool": "candidates",
       "league": "NPB",
-      "club": "Hokkaido Nippon-Ham Fighters",
+      "club": "Chicago Cubs",
       "country": "Japan",
       "position": "RHP",
       "type": "P",
-      "status": "Reported agreement — Cubs",
-      "statusDetail": "A Cubs agreement is reported by Robert Murray. Contract length, financial terms and official club confirmation have not been verified.",
+      "status": "Officially signed — Chicago Cubs",
+      "statusDetail": "Official MLB signing recorded 2026-12-01. 1 year, $8 million guaranteed. Role: Starting rotation candidate. Club option for 2028: $11 million, with $1 million buyout.",
       "mlbamId": 808955,
       "officialUrl": "https://npb.jp/bis/eng/players/51355153.html",
       "performance": {
@@ -856,10 +1036,9 @@
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "The reported Cubs agreement gives Itoh a potential MLB landing spot, although his assignment and workload plan remain unconfirmed. Treat him as a rotation-depth investment with ratio potential rather than an automatic frontline starter. His 2026 NPB strikeout rate of 21.8% and walk rate of 4.7% are useful baselines to compare with MLB swing-and-miss, strike throwing and contact quality once he faces major-league hitters. Contract news alone does not change his independent talent rank.",
+          "text": "Chicago Cubs has completed the signing. Starting rotation candidate is the current opportunity; MLB contact quality, workload and adjustment remain the development tests. The confirmed destination resolves arrival uncertainty without automatically changing the independent talent ranking.",
           "sourceIds": [
-            "itoh-cubs-agreement-20261127",
-            "hiromi-itoh-official"
+            "status-official-hiromi-itoh"
           ]
         }
       ],
@@ -869,7 +1048,8 @@
         "itoh-report",
         "posting-confirmed-hiromi-itoh-20261120",
         "itoh-cubs-agreement-20261127",
-        "itoh-baseball-unstitched-20261127"
+        "itoh-baseball-unstitched-20261127",
+        "status-official-hiromi-itoh"
       ],
       "jersey": {
         "number": "17",
@@ -882,8 +1062,8 @@
           "#cc3433",
           "CUBS"
         ],
-        "sourceUrl": "https://npb.jp/bis/eng/players/51355153.html",
-        "retrievedDate": "2026-11-15",
+        "sourceUrl": "https://www.mlb.com/player/808955",
+        "retrievedDate": "2026-12-06",
         "context": "Reported Cubs destination jersey concept retaining verified NPB number 17; not an assigned Chicago uniform number.",
         "club": "Chicago Cubs",
         "numberContext": "NPB number",
@@ -894,19 +1074,42 @@
         "status": "Reported posting candidate",
         "statusDetail": "Passan reported that MLB clubs were preparing for his arrival; a public club posting announcement is not verified here."
       },
-      "statusReviewedAsOf": "2026-11-27",
+      "statusReviewedAsOf": "2026-12-06",
       "reportedMlbTeam": "Chicago Cubs",
       "reportedMlbOrganization": "CHC",
       "agreement": {
-        "years": null,
-        "valueUsd": null,
+        "years": 1,
+        "valueUsd": 8000000,
         "reportedDate": "2026-11-27",
-        "confirmation": "Reported agreement; official club confirmation and contract terms pending",
-        "expectedRole": "Rotation candidate; assignment and MLB workload plan not confirmed",
+        "confirmation": "Official club signing confirmed; role and workload remain subject to team decisions.",
+        "expectedRole": "Starting rotation candidate",
         "sourceIds": [
           "itoh-cubs-agreement-20261127",
-          "itoh-baseball-unstitched-20261127"
-        ]
+          "itoh-baseball-unstitched-20261127",
+          "status-official-hiromi-itoh"
+        ],
+        "official": true,
+        "signingDate": "2026-12-01",
+        "announcementDate": "2026-12-02",
+        "clubOption": {
+          "year": 2028,
+          "salaryUsd": 11000000,
+          "buyoutUsd": 1000000
+        }
+      },
+      "previousClub": "Hokkaido Nippon-Ham Fighters",
+      "currentLeague": "MLB",
+      "officialOrganization": "CHC",
+      "role": "Starting rotation candidate",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Upgraded reported agreement to official signing",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.mlb.com/news/hiromi-itoh-deal-cubs"
+        ],
+        "transactionMatches": 1,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -925,8 +1128,8 @@
       "country": "South Korea",
       "position": "3B / 1B",
       "type": "H",
-      "status": "Posted — MLB signing pending",
-      "statusDetail": "MLB.com confirms Roh's posting in its November 1 report. No MLB contract is confirmed in this review.",
+      "status": "Posting expired — returning to Hanwha",
+      "statusDetail": "The posting window closed without an MLB deal; returning to Hanwha for 2027.",
       "mlbamId": 823574,
       "officialUrl": "https://eng.koreabaseball.com/Teams/PlayerInfoHitter/Summary.aspx?pcode=69737",
       "performance": {
@@ -945,7 +1148,7 @@
           "BB": "50"
         }
       },
-      "summary": "Roh is a genuine Korean candidate because there is a reported contractual route to MLB, not simply international-tournament exposure. His official offensive record shows established power with contact risk that must be evaluated alongside the home-run totals.",
+      "summary": "Roh’s posting window closed without an MLB agreement, and he is returning to Hanwha for 2027. His established KBO power and contact risk remain relevant to a future move, but he is not an imminent MLB arrival.",
       "reportSections": [
         {
           "title": "Scouting strengths",
@@ -961,14 +1164,17 @@
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "Posting is confirmed, replacing the earlier contractual-permission watch. His MLB value still depends on contact translation, a landing club and an everyday role; the available evidence does not establish any of those outcomes.",
-          "sourceIds": []
+          "text": "The posting window closed without an MLB deal; returning to Hanwha for 2027. Keep the talent evaluation separate from near-term availability; a future MLB move needs a new verified transaction.",
+          "sourceIds": [
+            "status-review-roh-si-hwan"
+          ]
         }
       ],
       "sourceIds": [
         "roh-si-hwan-official",
         "roh-contract",
-        "posting-confirmed-roh-si-hwan-20261120"
+        "posting-confirmed-roh-si-hwan-20261120",
+        "status-review-roh-si-hwan"
       ],
       "jersey": {
         "number": "8",
@@ -991,7 +1197,17 @@
         "status": "MLB posting clause; decision pending",
         "statusDetail": "Hanwha’s announced extension allows an MLB posting after 2026. That contractual permission is not proof that he has elected to leave or been posted."
       },
-      "statusReviewedAsOf": "2026-11-20"
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Updated overseas availability / contract status",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://en.yna.co.kr/view/AEN20261202002200315"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
+      }
     },
     {
       "id": "riley-thompson",
@@ -1244,7 +1460,17 @@
       "draftRound": 11,
       "draftPick": 338,
       "minorLeagueOptions": 3,
-      "mlbDebut": "Pending"
+      "mlbDebut": "Pending",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Reviewed; prior status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.mlb.com/player/riley-thompson-663929"
+        ],
+        "transactionMatches": 1,
+        "note": "Signing status and talent rank are separate."
+      }
     },
     {
       "id": "kona-takahashi",
@@ -1256,12 +1482,12 @@
       "pipelineRank": 8,
       "pool": "candidates",
       "league": "NPB",
-      "club": "Saitama Seibu Lions",
+      "club": "Arizona Diamondbacks",
       "country": "Japan",
       "position": "RHP",
       "type": "P",
-      "status": "Reported agreement — Diamondbacks",
-      "statusDetail": "Reported one-year Arizona agreement, pending physical. Financial terms and an official club announcement have not been verified.",
+      "status": "Officially signed — Arizona Diamondbacks",
+      "statusDetail": "Official MLB signing recorded 2026-11-28. 1 year, $3 million guaranteed. Role: Bulk innings / rotation depth.",
       "mlbamId": 678537,
       "officialUrl": "https://npb.jp/bis/eng/players/71075130.html",
       "performance": {
@@ -1302,10 +1528,9 @@
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "The reported Arizona agreement makes an MLB landing spot more concrete, but does not settle his role. His profile fits a back-end rotation investigation or a multi-inning relief alternative; sustained strikeouts and workload will decide the fantasy value. Compare his MLB strike throwing, secondary-pitch effectiveness and contact allowed with the NPB baseline before treating the ERA as transferable. The deal alone does not justify an automatic talent-rank increase.",
+          "text": "Arizona Diamondbacks has completed the signing. Bulk innings / rotation depth is the current opportunity; MLB contact quality, workload and adjustment remain the development tests. The confirmed destination resolves arrival uncertainty without automatically changing the independent talent ranking.",
           "sourceIds": [
-            "kona-underdog-agreement-20261127",
-            "kona-sammon-terms-20261127"
+            "status-official-kona-takahashi"
           ]
         }
       ],
@@ -1314,7 +1539,8 @@
         "kona-market",
         "npb-class",
         "kona-underdog-agreement-20261127",
-        "kona-sammon-terms-20261127"
+        "kona-sammon-terms-20261127",
+        "status-official-kona-takahashi"
       ],
       "jersey": {
         "number": "13",
@@ -1327,8 +1553,8 @@
           "#30ced8",
           "DIAMONDBACKS"
         ],
-        "sourceUrl": "https://npb.jp/bis/eng/players/71075130.html",
-        "retrievedDate": "2026-11-15",
+        "sourceUrl": "https://www.mlb.com/player/678537",
+        "retrievedDate": "2026-12-06",
         "context": "Reported MLB destination jersey concept using his verified NPB number 13; not an assigned Arizona uniform number.",
         "club": "Arizona Diamondbacks",
         "numberContext": "NPB number",
@@ -1339,19 +1565,24 @@
         "status": "International free-agency candidate",
         "statusDetail": "His prior MLB posting expired unsigned in January 2026. September candidate coverage describes a possible international free-agency path; an MLB signing is not confirmed."
       },
-      "statusReviewedAsOf": "2026-11-27",
+      "statusReviewedAsOf": "2026-12-06",
       "reportedMlbTeam": "Arizona Diamondbacks",
       "reportedMlbOrganization": "ARI",
       "agreement": {
         "years": 1,
-        "valueUsd": null,
+        "valueUsd": 3000000,
         "reportedDate": "2026-11-27",
-        "confirmation": "Reported agreement; physical and official club confirmation pending",
-        "expectedRole": "Rotation candidate; starting assignment and MLB workload plan not confirmed",
+        "confirmation": "Official club signing confirmed; role and workload remain subject to team decisions.",
+        "expectedRole": "Bulk innings / rotation depth",
         "sourceIds": [
           "kona-underdog-agreement-20261127",
-          "kona-sammon-terms-20261127"
-        ]
+          "kona-sammon-terms-20261127",
+          "status-official-kona-takahashi"
+        ],
+        "official": true,
+        "signingDate": "2026-11-28",
+        "announcementDate": "2026-11-30",
+        "performanceIncentivesUsd": 1500000
       },
       "reviewedScoutingGrades": {
         "source": "Pipeline scouting assessment",
@@ -1392,6 +1623,20 @@
             "date": "2026-11-27"
           }
         ]
+      },
+      "previousClub": "Saitama Seibu Lions",
+      "currentLeague": "MLB",
+      "officialOrganization": "ARI",
+      "role": "Bulk innings / rotation depth",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Upgraded reported agreement to official signing",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal"
+        ],
+        "transactionMatches": 2,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -1408,8 +1653,8 @@
       "country": "United States",
       "position": "RHP",
       "type": "P",
-      "status": "Contract-end watch; move unconfirmed",
-      "statusDetail": "April reporting placed his contract end after 2026. A departure, subsequent extension or specific MLB agreement has not been independently established in this edition.",
+      "status": "Contract / free-agency watch — no MLB deal verified",
+      "statusDetail": "Contract-expiry reporting conflicts with other extension accounts. Retain SoftBank as the last club; no completed MLB move or new renewal verified.",
       "mlbamId": null,
       "officialUrl": "https://npb.jp/bis/eng/players/53755138.html",
       "performance": {
@@ -1447,7 +1692,8 @@
       ],
       "sourceIds": [
         "carter-stewart-jr-official",
-        "stewart-report"
+        "stewart-report",
+        "status-review-carter-stewart-jr"
       ],
       "jersey": {
         "number": "2",
@@ -1463,6 +1709,17 @@
         "sourceUrl": "https://npb.jp/bis/eng/players/53755138.html",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Updated overseas availability / contract status",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://worldbaseballnews.org/news/npb/softbank-hawks-five-foreign-players-free-agents/"
+        ],
+        "transactionMatches": 0,
+        "note": "No verified MLB deal is not evidence of zero interest. Contract disputes remain unresolved."
       }
     },
     {
@@ -1480,8 +1737,8 @@
       "country": "South Korea",
       "position": "RHP",
       "type": "P",
-      "status": "Reported overseas-interest candidate",
-      "statusDetail": "Korean reporting discusses post-2026 free agency and overseas ambitions. No confirmed MLB agreement or completed posting is asserted.",
+      "status": "Re-signed — Samsung Lions",
+      "statusDetail": "Samsung announced a four-year domestic renewal on December 6. No near-term MLB signing is established.",
       "mlbamId": null,
       "officialUrl": "https://eng.koreabaseball.com/Teams/PlayerInfoPitcher/Summary.aspx?pcode=69446",
       "performance": {
@@ -1513,13 +1770,16 @@
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "Won is a measured deep-league target rather than a priority strikeout acquisition. There could be value if the landing team provides steady innings and his command survives the transition. The downside includes remaining in Korea or receiving a limited MLB opportunity. Wait for a concrete contract path and role before treating him as a first-year fantasy starter. His ranking reflects current uncertainty as well as the historical experience.",
-          "sourceIds": []
+          "text": "Samsung announced a four-year domestic renewal on December 6. No near-term MLB signing is established. Keep the talent evaluation separate from near-term availability; a future MLB move needs a new verified transaction.",
+          "sourceIds": [
+            "status-review-won-tae-in"
+          ]
         }
       ],
       "sourceIds": [
         "won-tae-in-official",
-        "won-report"
+        "won-report",
+        "status-review-won-tae-in"
       ],
       "jersey": {
         "number": "18",
@@ -1535,6 +1795,17 @@
         "sourceUrl": "https://eng.koreabaseball.com/Teams/PlayerInfoPitcher/Summary.aspx?pcode=69446",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Updated overseas availability / contract status",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://en.yna.co.kr/view/AEN20261206000700315"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -1550,8 +1821,8 @@
       "country": "Japan",
       "position": "CF",
       "type": "H",
-      "status": "Club approval unresolved",
-      "statusDetail": "A previous posting request was denied. Current candidate reporting includes him, but a 2026 release decision has not been confirmed.",
+      "status": "Renewed for 2027 — Rakuten",
+      "statusDetail": "Renewed for one year with Rakuten on November 7. No approved MLB posting was verified.",
       "mlbamId": null,
       "officialUrl": "https://npb.jp/bis/eng/players/11015138.html",
       "performance": {
@@ -1587,14 +1858,17 @@
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "He is a lower-cost watch for deeper formats, especially if a team clearly intends to start him in center. A bench role would limit counting statistics even with good real-life defense. Availability remains unresolved, and the earlier denied request should not be confused with an approved future move. He is most useful as a conditional opportunity play rather than an assumption of stable mixed-league production.",
-          "sourceIds": []
+          "text": "Renewed for one year with Rakuten on November 7. No approved MLB posting was verified. Keep the talent evaluation separate from near-term availability; a future MLB move needs a new verified transaction.",
+          "sourceIds": [
+            "status-review-ryosuke-tatsumi"
+          ]
         }
       ],
       "sourceIds": [
         "ryosuke-tatsumi-official",
         "npb-class",
-        "tatsumi-post"
+        "tatsumi-post",
+        "status-review-ryosuke-tatsumi"
       ],
       "jersey": {
         "number": "8",
@@ -1610,6 +1884,17 @@
         "sourceUrl": "https://npb.jp/bis/eng/players/11015138.html",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Updated overseas availability / contract status",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://pacificleague.com/en/news/2026/11/10056816"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -1623,8 +1908,8 @@
       "country": "Panama",
       "position": "RHP",
       "type": "P",
-      "status": "Overseas return watch",
-      "statusDetail": "Samsung retained him for the 2026 season. A new MLB return decision has not been verified; inclusion is a contract/role watch, not a posting announcement.",
+      "status": "Samsung retention talks — no MLB deal verified",
+      "statusDetail": "Samsung reserved him for 2027 and reported retention talks; a completed renewal or MLB return was not verified.",
       "mlbamId": 642558,
       "officialUrl": "https://eng.koreabaseball.com/Teams/PlayerInfoPitcher/Summary.aspx?pcode=53375",
       "performance": {
@@ -1662,7 +1947,8 @@
       ],
       "sourceIds": [
         "ariel-jurado-official",
-        "jurado-contract"
+        "jurado-contract",
+        "status-review-ariel-jurado"
       ],
       "jersey": {
         "number": "75",
@@ -1678,6 +1964,17 @@
         "sourceUrl": "https://eng.koreabaseball.com/Teams/PlayerInfoPitcher/Summary.aspx?pcode=53375",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Updated overseas availability / contract status",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://www.chosun.com/english/sports-en/2026/12/01/NHE6SDEBONCBFOIV2JW43L7PWE/"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -1752,6 +2049,17 @@
         "sourceUrl": "https://npb.jp/bis/eng/players/63965134.html",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Reviewed; prior status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://npb.jp/bis/eng/players/63965134.html"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -1824,6 +2132,17 @@
         "sourceUrl": "https://store.giants.jp/ja/tokyo-yomiuri-giants/raidel-martinez/t-3445594836+a-1086410800+z-9-953686230",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Reviewed; prior status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://npb.jp/bis/eng/2026/stats/pit_c.html"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -1900,6 +2219,17 @@
         "sourceUrl": "https://npb.jp/bis/eng/players/23525152.html",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Reviewed; prior status retained",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://npb.jp/bis/eng/players/23525152.html"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     },
     {
@@ -1913,8 +2243,8 @@
       "country": "Venezuela",
       "position": "RHP",
       "type": "P",
-      "status": "Return watch; departure unconfirmed",
-      "statusDetail": "Current Venezuelan reporting discusses winter-league plans. It does not confirm an MLB return or a release from Orix.",
+      "status": "Re-signed for 2027 — Orix",
+      "statusDetail": "Orix announced his 2027 renewal on November 30. Retain as a longer-term return watch, not an imminent MLB arrival.",
       "mlbamId": 659262,
       "officialUrl": "https://npb.jp/bis/eng/players/43545159.html",
       "performance": {
@@ -1930,7 +2260,7 @@
           "HR allowed": "11"
         }
       },
-      "summary": "Espinoza is a Venezuelan professional with prior American experience whose current NPB performance deserves monitoring. He sits on the watchlist because the reviewed sources do not establish a concrete departure path.",
+      "summary": "Espinoza has renewed with Orix for 2027. His prior American experience and NPB performance remain relevant to a longer-term return watch, but a near-term MLB departure is not established.",
       "reportSections": [
         {
           "title": "Scouting strengths",
@@ -1946,13 +2276,16 @@
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "He is a worthwhile return candidate to monitor, particularly if reliable contract news appears. The current performance case is credible enough to support research, while uncertain access keeps him outside the ranked winter board. A guaranteed starting opportunity would raise fantasy interest; a depth deal would require patience. Evaluate the present professional pitcher rather than buying the former prospect label.",
-          "sourceIds": []
+          "text": "Orix announced his 2027 renewal on November 30. Retain as a longer-term return watch, not an imminent MLB arrival. Keep the talent evaluation separate from near-term availability; a future MLB move needs a new verified transaction.",
+          "sourceIds": [
+            "status-review-anderson-espinoza"
+          ]
         }
       ],
       "sourceIds": [
         "anderson-espinoza-official",
-        "espinoza-status"
+        "espinoza-status",
+        "status-review-anderson-espinoza"
       ],
       "jersey": {
         "number": "00",
@@ -1968,6 +2301,17 @@
         "sourceUrl": "https://npb.jp/bis/eng/players/43545159.html",
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
+      },
+      "statusReviewedAsOf": "2026-12-06",
+      "statusAudit": {
+        "asOf": "2026-12-06",
+        "outcome": "Updated overseas availability / contract status",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+          "https://pacificleague.com/en/news/2026/11/10057534"
+        ],
+        "transactionMatches": 0,
+        "note": "Signing status and talent rank are separate."
       }
     }
   ],
@@ -1977,5 +2321,6 @@
     "scope": "Current displayed affiliation and verified birth-date/handedness/measurements check. Dated rankings, draft organizations, fantasy ownership, seasonal results and source-age observations retain their original context.",
     "ageDisplay": "Current display ages use verified DOB; saved analytical age fields retain their publication-date reference."
   },
-  "updateContext": "Sato and Taira agreement reports updated November 24; Takahashi and Itoh reports updated November 27, 2026. Other evaluations and native-league statistics retain their own dated research cutoffs."
+  "updateContext": "Signing and availability audit through December 6, 2026. Prior overseas clubs and league statistics remain historical. Talent ranks are unchanged.",
+  "statusAuditAsOf": "2026-12-06"
 }

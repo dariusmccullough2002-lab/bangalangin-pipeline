@@ -1241,7 +1241,7 @@ const intlEntryCard=(p,data)=>{
    ?`Not yet officially signed to an MLB organization.`
    :'Not yet signed to an MLB organization.';
  const detail=official
-  ?`${org??'MLB organization'} signing recorded on this profile.`
+  ?`${org??'MLB organization'} signing${p.signingDate?' recorded '+p.signingDate:' recorded on this profile'}.`
   :org
    ?`${kind==='reported'?'Reported':'Expected'} ${p.classYear??''} international agreement with ${org}; not an official signing.`
    :`No verified MLB organization or agreement is recorded yet.`;
@@ -1252,6 +1252,7 @@ const intlEntryCard=(p,data)=>{
   <span class="entry-method">${esc(label)}</span>
   <p>${esc(main)}</p>
   <p class="entry-detail">${esc(detail)}${bonus?`<br><b>Reported bonus:</b> ${esc(bonus)}`:''}</p>
+  ${p.statusReviewedAsOf?`<p class="muted">Signing status reviewed ${esc(p.statusReviewedAsOf)}. ${esc(p.statusAudit?.outcome??'')}</p>`:''}
   ${sources.length?`<details><summary>Entry Record & Sources</summary>${sources.map(s=>`<p>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name??s.label??'Source')} ↗</a>`:esc(s.name??s.label??'Source')}</p>`).join('')}</details>`:''}
  </section>`;
 };

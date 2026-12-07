@@ -1,0 +1,1169 @@
+{
+  "asOf": "2026-12-06",
+  "scope": "All 16 International Professionals and all 87 J15/mixed-period records. Official transaction feed screened by stable ID and nonempty identity-matched names; older reports retained where no newer completion evidence was located. No absence-of-record inference establishes unsigned status or fantasy eligibility.",
+  "officialTransactionSource": "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+  "transactionRecordsScreened": 6810,
+  "players": [
+    {
+      "section": "professionals",
+      "id": "teruaki-sato",
+      "name": "Teruaki Sato",
+      "before": "Reported agreement — Cubs",
+      "after": "Officially signed — Chicago Cubs",
+      "result": "Upgraded reported agreement to official signing",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.mlb.com/news/teruaki-sato-cubs-contract"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "kaima-taira",
+      "name": "Kaima Taira",
+      "before": "Reported agreement — Blue Jays",
+      "after": "Officially signed — Toronto Blue Jays",
+      "result": "Upgraded reported agreement to official signing",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.mlb.com/bluejays/news/blue-jays-kaima-taira-free-agent-contract"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "hiroto-saiki",
+      "name": "Hiroto Saiki",
+      "before": "Club approval unresolved",
+      "after": "Posting not confirmed — Hanshin retention expected",
+      "result": "Updated overseas availability / contract status",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://blogs.fangraphs.com/scouting-players-from-asia-2026-2027-offseason-update/"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "shugo-maki",
+      "name": "Shugo Maki",
+      "before": "Possible posting candidate",
+      "after": "No approved posting verified — DeNA",
+      "result": "Updated overseas availability / contract status",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://blogs.fangraphs.com/scouting-players-from-asia-2026-2027-offseason-update/"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "hiromi-itoh",
+      "name": "Hiromi Itoh",
+      "before": "Reported agreement — Cubs",
+      "after": "Officially signed — Chicago Cubs",
+      "result": "Upgraded reported agreement to official signing",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.mlb.com/news/hiromi-itoh-deal-cubs"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "roh-si-hwan",
+      "name": "Roh Si-hwan",
+      "before": "Posted — MLB signing pending",
+      "after": "Posting expired — returning to Hanwha",
+      "result": "Updated overseas availability / contract status",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://en.yna.co.kr/view/AEN20261202002200315"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "riley-thompson",
+      "name": "Riley Thompson",
+      "before": "Officially signed — New York Mets",
+      "after": "Officially signed — New York Mets",
+      "result": "Reviewed; prior status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.mlb.com/player/riley-thompson-663929"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "kona-takahashi",
+      "name": "Kona Takahashi",
+      "before": "Reported agreement — Diamondbacks",
+      "after": "Officially signed — Arizona Diamondbacks",
+      "result": "Upgraded reported agreement to official signing",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "carter-stewart-jr",
+      "name": "Carter Stewart Jr.",
+      "before": "Contract-end watch; move unconfirmed",
+      "after": "Contract / free-agency watch — no MLB deal verified",
+      "result": "Updated overseas availability / contract status",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://worldbaseballnews.org/news/npb/softbank-hawks-five-foreign-players-free-agents/"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "won-tae-in",
+      "name": "Won Tae-in",
+      "before": "Reported overseas-interest candidate",
+      "after": "Re-signed — Samsung Lions",
+      "result": "Updated overseas availability / contract status",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://en.yna.co.kr/view/AEN20261206000700315"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "ryosuke-tatsumi",
+      "name": "Ryosuke Tatsumi",
+      "before": "Club approval unresolved",
+      "after": "Renewed for 2027 — Rakuten",
+      "result": "Updated overseas availability / contract status",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://pacificleague.com/en/news/2026/11/10056816"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "ariel-jurado",
+      "name": "Ariel Jurado",
+      "before": "Overseas return watch",
+      "after": "Samsung retention talks — no MLB deal verified",
+      "result": "Updated overseas availability / contract status",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.chosun.com/english/sports-en/2026/12/01/NHE6SDEBONCBFOIV2JW43L7PWE/"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "livan-moinelo",
+      "name": "Liván Moinelo",
+      "before": "Under contract; MLB move unconfirmed",
+      "after": "Under contract; MLB move unconfirmed",
+      "result": "Reviewed; prior status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://npb.jp/bis/eng/players/63965134.html"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "raidel-martinez",
+      "name": "Raidel Martínez",
+      "before": "Under contract; MLB move unconfirmed",
+      "after": "Under contract; MLB move unconfirmed",
+      "result": "Reviewed; prior status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://npb.jp/bis/eng/2026/stats/pit_c.html"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "hsu-jo-hsi",
+      "name": "Hsu Jo-hsi",
+      "before": "Longer-term watch; NPB contract",
+      "after": "Longer-term watch; NPB contract",
+      "result": "Reviewed; prior status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://npb.jp/bis/eng/players/23525152.html"
+      ]
+    },
+    {
+      "section": "professionals",
+      "id": "anderson-espinoza",
+      "name": "Anderson Espinoza",
+      "before": "Return watch; departure unconfirmed",
+      "after": "Re-signed for 2027 — Orix",
+      "result": "Updated overseas availability / contract status",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://pacificleague.com/en/news/2026/11/10057534"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "alfredo-sena",
+      "name": "Alfredo Sena",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "miguel-grullon",
+      "name": "Miguel Grullon",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "mairon-de-la-rosa",
+      "name": "Mairon De La Rosa",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "jose-tarifa",
+      "name": "Jose Tarifa",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "camilo-gutierrez",
+      "name": "Camilo Gutierrez",
+      "before": "Expected 2027 Mets agreement — not official",
+      "after": "Expected 2027 Mets agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "jesus-arteaga",
+      "name": "Jesus Arteaga",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "shoki-oda",
+      "name": "Shoki Oda",
+      "before": "Unsigned · MLB recruitment reported · No confirmed organization",
+      "after": "Unsigned · MLB recruitment reported · No confirmed organization",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "junior-fortunato",
+      "name": "Junior Fortunato",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "dylan-rodriguez",
+      "name": "Dylan Rodriguez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "nicolas-quintero",
+      "name": "Nicolas Quintero",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "eddy-hernandez",
+      "name": "Eddy Hernandez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "antonio-figueroa",
+      "name": "Antonio Figueroa",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "fernando-marmolejos",
+      "name": "Fernando Marmolejos",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "joh-sung-chul",
+      "name": "Joh Sung-chul",
+      "before": "Reported agreement being finalized — not official",
+      "after": "Reported agreement being finalized — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "cesar-montero",
+      "name": "Cesar Montero",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "jen-yu-liu",
+      "name": "Jen-Yu Liu",
+      "before": "Reported agreement with Pittsburgh — signing pending",
+      "after": "Reported agreement with Pittsburgh — signing pending",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "manuel-hernandez",
+      "name": "Manuel Hernandez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "jeiler-blanco",
+      "name": "Jeiler Blanco",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "michael-prado",
+      "name": "Michael Prado",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "snaiker-garcia",
+      "name": "Snaiker Garcia",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "raider-sanchez-trutie",
+      "name": "Raider Sánchez Trutie",
+      "before": "Reported agreement — completion not independently verified",
+      "after": "Official signing — 2026-11-19",
+      "result": "Official completion confirmed",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.milb.com/player/845255"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "wilson-reyes",
+      "name": "Wilson Reyes",
+      "before": "Reported pre-agreement — not official",
+      "after": "Reported pre-agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "sebastian-perez-acuna",
+      "name": "Sebastián Pérez Acuña",
+      "before": "Reported verbal agreement — not official",
+      "after": "Reported verbal agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "yasleyker-parra",
+      "name": "Yasleyker Parra",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "eudi-yuten",
+      "name": "Eudi Yuten",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "euniel-de-la-cruz",
+      "name": "Euniel De La Cruz",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "axel-carrasco",
+      "name": "Axel Carrasco",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "snafe-alvarez",
+      "name": "Snafe Alvarez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "anthony-calderon",
+      "name": "Anthony Calderón",
+      "before": "Reported agreement — physical pending",
+      "after": "Reported agreement — physical pending",
+      "result": "Reported signing / agreement retained; primary completion not located",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "cristian-oscar-lias-bieneme",
+      "name": "Cristian Oscar Lías Bienemé",
+      "before": "Reported pre-agreement — not official",
+      "after": "Reported pre-agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "kosei-hiroike",
+      "name": "Kosei Hiroike",
+      "before": "Agreement Reached — Physical Pending",
+      "after": "Official signing — 2026-11-30",
+      "result": "Official completion confirmed",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.milb.com/player/845265"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "amaurys-martinez",
+      "name": "Amaurys Martinez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "markus-rodriguez",
+      "name": "Markus Rodriguez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "yoel-king",
+      "name": "Yoel King",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "salamon-millan",
+      "name": "Salamon Millan",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "tatsuya-nogami",
+      "name": "Tatsuya Nogami",
+      "before": "Official signing — 2026-10-15",
+      "after": "Official signing — 2026-10-15",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "harris-miller-jackson",
+      "name": "Harris Miller Jackson",
+      "before": "Agreement being finalized — completion not independently verified",
+      "after": "Official signing — 2026-12-02",
+      "result": "Official completion confirmed",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.milb.com/player/845278"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "jhonn-rodriguez",
+      "name": "Jhonn Rodriguez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "marlon-polanco",
+      "name": "Marlon Polanco",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "loryi-pineda",
+      "name": "Loryi Pineda",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "moises-alcalde",
+      "name": "Moisés Alcalde",
+      "before": "Reported agreement — not official",
+      "after": "Signed — reported; official transaction not independently verified",
+      "result": "Reported signing / agreement retained; primary completion not located",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "william-alejandro-alvarez-landa",
+      "name": "William Alejandro Álvarez Landa",
+      "before": "Reported expected agreement — not official",
+      "after": "Reported expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "albert-hernandez",
+      "name": "Albert Hernandez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "boni-guzman",
+      "name": "Boni Guzman",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "angel-rojas",
+      "name": "Angel Rojas",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "breidy-campusano",
+      "name": "Breidy Campusano",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "ashton-hernandez",
+      "name": "Ashton Hernandez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "denyer-ramirez",
+      "name": "Denyer Ramirez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "cai-chen-long",
+      "name": "Cai-Chen Long",
+      "before": "Reported Blue Jays agreement — official signing not verified",
+      "after": "Reported Blue Jays agreement — official signing not verified",
+      "result": "Reported signing / agreement retained; primary completion not located",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "wilver-hernandez",
+      "name": "Wilver Hernandez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "erick-gonzalez-nicaragua-2027",
+      "name": "Erick González",
+      "before": "Reported verbal agreement — not official",
+      "after": "Reported verbal agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "eyder-orasma",
+      "name": "Eyder Orasma",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "omar-guerra",
+      "name": "Omar Guerra",
+      "before": "Reported agreement — not official",
+      "after": "Official signing — 2026-10-31",
+      "result": "Official completion confirmed",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.milb.com/player/845218"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "leandri-benitez",
+      "name": "Leandri Benitez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "edenis-cruz",
+      "name": "Edenis Cruz",
+      "before": "Signing reported completed — independent club confirmation not yet verified",
+      "after": "Official signing — 2026-11-21",
+      "result": "Official completion confirmed",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.milb.com/player/845273"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "eudy-alcantara",
+      "name": "Eudy Alcantara",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "alexis-liriano",
+      "name": "Alexis Liriano",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "raymer-moreno",
+      "name": "Raymer Moreno",
+      "before": "Reported agreement — not official",
+      "after": "Official signing — 2026-11-05",
+      "result": "Official completion confirmed",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
+        "https://www.milb.com/player/845234"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "yirvel-figuereo",
+      "name": "Yirvel Figuereo",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "jose-muniz",
+      "name": "Jose Muñiz",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "rodelvis-santiesteban",
+      "name": "Rodelvis Santiesteban",
+      "before": "Official signing — 2026-10-02",
+      "after": "Official signing — 2026-10-02",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "jendry-gonell",
+      "name": "Jendry Gonell",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "amaurys-dilon",
+      "name": "Amaurys Dilon",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "luis-advincola",
+      "name": "Luis Advincola",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "luis-fiallo",
+      "name": "Luis Fiallo",
+      "before": "Reported agreement — official confirmation pending",
+      "after": "Reported agreement — official confirmation pending",
+      "result": "Reported signing / agreement retained; primary completion not located",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "kendry-morales",
+      "name": "Kendry Morales",
+      "before": "Reported verbal agreement — not official",
+      "after": "Reported verbal agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "yonewrys-garcia",
+      "name": "Yonewris Garcia",
+      "before": "Official minor-league signing — 2026-10-27",
+      "after": "Official minor-league signing — 2026-10-27",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "enmanuel-beltre",
+      "name": "Enmanuel Beltre",
+      "before": "Unsigned · Mets workout reported",
+      "after": "Unsigned · Mets workout reported",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "yeferson-sanchez",
+      "name": "Yeferson Sanchez",
+      "before": "Expected agreement — not official",
+      "after": "Expected agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "cayro-hazel",
+      "name": "Cayro Hazel",
+      "before": "Official signing — 2026-10-06",
+      "after": "Official signing — 2026-10-06",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "marko-morua",
+      "name": "Márkó Morua",
+      "before": "Reported Yankees rights/agreement; Romero expects Jan 2027 signing — not verified official",
+      "after": "Reported Yankees rights/agreement; Romero expects Jan 2027 signing — not verified official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "jhonny-damon-proenza",
+      "name": "Jhonny Damon Proenza",
+      "before": "Unsigned — no agreement reported",
+      "after": "Unsigned — no agreement reported",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "carlos-adrian-hernandez-cuba",
+      "name": "Carlos Adrián Hernández",
+      "before": "Unsigned; training in Dominican Republic — no agreement reported",
+      "after": "Unsigned; training in Dominican Republic — no agreement reported",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "luis-garcia-nicaragua-2027",
+      "name": "Luis García",
+      "before": "Reported verbal agreement — not official",
+      "after": "Reported verbal agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "alayn-daniel-blanco",
+      "name": "Alayn Daniel Blanco",
+      "before": "Unsigned — no agreement reported",
+      "after": "Unsigned — no agreement reported",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "enyel-gonzalez",
+      "name": "Enyel González",
+      "before": "Reported verbal agreement — not official",
+      "after": "Reported verbal agreement — not official",
+      "result": "No new official completion located; prior dated status retained",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "yeremy-de-leon",
+      "name": "Yeremy De León",
+      "before": "Official signing — November 25, 2026",
+      "after": "Official signing — November 25, 2026",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "orangel-guanaguaney",
+      "name": "Orangel Guanaguaney",
+      "before": "Official signing — 2026-10-06",
+      "after": "Official signing — 2026-10-06",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "luis-zapata",
+      "name": "Luis Zapata",
+      "before": "Official signing — 2026-10-02",
+      "after": "Official signing — 2026-10-02",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "lenyert-rios",
+      "name": "Lenyert Rios",
+      "before": "Official signing — 2026-10-21",
+      "after": "Official signing — 2026-10-21",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "alexis-medina",
+      "name": "Alexis Medina",
+      "before": "Official signing — 2026-10-21",
+      "after": "Official signing — 2026-10-21",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "keddy-roa",
+      "name": "Keddy Roa",
+      "before": "Official signing — 2026-10-27",
+      "after": "Official signing — 2026-10-27",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "sebastian-zorrilla",
+      "name": "Sebastian Zorrilla",
+      "before": "Official signing — 2026-10-02",
+      "after": "Official signing — 2026-10-02",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "maykoll-jaspe",
+      "name": "Maykoll Jaspe",
+      "before": "Official signing — 2026-10-02",
+      "after": "Official signing — 2026-10-02",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "elvin-cepeda",
+      "name": "Elvin Cepeda",
+      "before": "Official signing — 2026-10-02",
+      "after": "Official signing — 2026-10-02",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "manuel-cordero",
+      "name": "Manuel Cordero",
+      "before": "Official signing — 2026-10-02",
+      "after": "Official signing — 2026-10-02",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    },
+    {
+      "section": "j15",
+      "id": "windel-encarnacion",
+      "name": "Windel Encarnacion",
+      "before": "Official signing — 2026-10-07",
+      "after": "Official signing — 2026-10-07",
+      "result": "Existing official signing retained after transaction review",
+      "sources": [
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+      ]
+    }
+  ],
+  "counts": {
+    "professionals": 16,
+    "j15": 87,
+    "changedProfessionalStatuses": 12,
+    "newOfficialAmateurSignings": 6
+  }
+}
