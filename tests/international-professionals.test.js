@@ -63,3 +63,17 @@ test('Itoh updates the existing identity with Cubs report and verified NPB count
  const h=professionalProfile(data,p),cards=professionalCards([p]);assert.ok(h.includes('TBD'));assert.ok(h.includes('Final 2026 NPB'));assert.ok(!h.includes('null'));assert.ok(!cards.includes('null'));assert.ok(cards.includes('Term not disclosed'));assert.ok(!h.includes('Grade basis'));assert.ok(!/pipeline-grade-value">\d/.test(h));
  const e=read('player-entry-history.json').entries['international-pro-player/hiromi-itoh'];assert.equal(e.kind,'reported');assert.equal(e.team,'Chicago Cubs');assert.equal(e.signingDate,undefined);
 });
+
+test('Thompson keeps one identity while official Mets status, conditional role and baseball innings render consistently',()=>{
+ const p=data.players.find(p=>p.id==='riley-thompson'),h=professionalProfile(data,p);
+ assert.equal(data.players.filter(p=>p.mlbamId===663929).length,1);
+ assert.equal(p.officialOrganization,'NYM');assert.equal(p.previousClub,'NC Dinos');assert.equal(p.jersey.number,'30');
+ assert.equal(p.agreement.official,true);assert.equal(p.agreement.valueUsd,7000000);
+ assert.equal(p.performanceHistory[1].stats.IP,'305.2');assert.equal(p.performanceHistory[1].stats.K,'378');
+ assert.deepEqual(Object.values(p.editorialGrades.rows),[45,45,55,50,50,45,50]);
+ assert.ok(!('Command' in p.editorialGrades.rows));
+ assert.ok(h.includes('Official MLB signing'));assert.ok(h.includes('guaranteed'));assert.ok(h.includes('only if established as a regular MLB starter'));
+ assert.ok(!h.includes('awaiting club confirmation'));assert.ok(!h.includes('No MLB destination'));assert.ok(!h.includes('undefined'));assert.ok(!h.includes('NaN'));
+ assert.ok(h.includes('Pipeline editorial scouting grades'));assert.ok(h.includes('classified')||h.includes('classifications'));
+ const e=read('player-entry-history.json').entries['international-pro-player/riley-thompson'];assert.equal(e.team,'Chicago Cubs');assert.equal(e.year,'2018');assert.equal(e.signingBonusUsd,200000);assert.equal(p.agreement.signingDate,'2026-12-01');
+});

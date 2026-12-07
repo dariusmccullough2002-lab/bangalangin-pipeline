@@ -1,12 +1,12 @@
 {
   "id": "international-professionals-2026-27",
   "title": "International Professionals",
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-06",
   "seasonWindow": "2026–27 offseason",
   "methodology": "Independent Pipeline dynasty order within the researched candidate pool. Rankings weigh MLB-translatable skills, current performance, likely role and fantasy upside; arrival status is displayed separately. No BA/Seed Stage composite or external consensus rank is claimed. Reported candidates and contract-end watches are not confirmed postings. The four additional watchlist players are unranked because a near-term departure path is not established. Player nationality does not restrict inclusion. Existing league prospect rankings and ownership data remain separate.",
   "coverage": "Research covers NPB, KBO, CPBL-to-NPB pathways and Spanish-language reporting on Cuban and Venezuelan professionals. Mexican, winter and independent-league routes were checked, but no additional named near-term candidate was supported strongly enough for this edition. This is a researched pool, not an exhaustive list of every overseas professional or a claim that every player will enter MLB.",
   "statsContext": "Official league snapshots retrieved October 6, 2026. These are native-league results, not MLB projections. IP uses baseball notation: .1 is one out and .2 is two outs. Each source may update on a different schedule. This edition does not scrape proprietary pitch tracking or auto-refresh.",
-  "gradeContext": "Scouting descriptions combine attributed reporting and explicitly labeled Pipeline analysis. No numerical scouting grades are invented or presented as published grades.",
+  "gradeContext": "Scouting descriptions combine attributed reporting and labeled Pipeline analysis. Where shown, editorial grades are identified separately from published industry grades.",
   "sources": [
     {
       "id": "passan",
@@ -393,6 +393,54 @@
       "sourceDate": "2026-11-27",
       "retrievedDate": "2026-11-27",
       "context": "User-supplied report; career FIP claim is not added without a verified calculation."
+    },
+    {
+      "id": "thompson-mets-official",
+      "label": "MLB — Mets signing and starter competition",
+      "url": "https://www.mlb.com/news/riley-thompson-mets-free-agent-deal",
+      "sourceDate": "2026-12-01",
+      "retrievedDate": "2026-12-06",
+      "context": "Player-specific December update; league statistics and reported tracking are not MLB equivalents."
+    },
+    {
+      "id": "thompson-mlb-bio",
+      "label": "MLB — official identity and transaction",
+      "url": "https://www.mlb.com/player/riley-thompson-663929",
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Player-specific December update; league statistics and reported tracking are not MLB equivalents."
+    },
+    {
+      "id": "thompson-contract",
+      "label": "ChosunBiz / AP — contract incentives and oblique injury",
+      "url": "https://biz.chosun.com/en/en-sports/2026/12/05/D5CEP7UEINBMBHL5S7WRNCWBMU/",
+      "sourceDate": "2026-12-05",
+      "retrievedDate": "2026-12-06",
+      "context": "Player-specific December update; league statistics and reported tracking are not MLB equivalents."
+    },
+    {
+      "id": "thompson-advanced",
+      "label": "Metsmerized / Baseball Scholar — reported KBO tracking",
+      "url": "https://metsmerizedonline.com/report-mets-sign-kbo-pitcher-riley-thompson-to-two-year-deal/",
+      "sourceDate": "2026-11-30",
+      "retrievedDate": "2026-12-06",
+      "context": "Player-specific December update; league statistics and reported tracking are not MLB equivalents."
+    },
+    {
+      "id": "thompson-mykbo",
+      "label": "MyKBO — season and career counts",
+      "url": "https://mykbostats.com/players/2781",
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Player-specific December update; league statistics and reported tracking are not MLB equivalents."
+    },
+    {
+      "id": "thompson-milb",
+      "label": "MiLB — professional career record",
+      "url": "https://www.milb.com/player/riley-thompson-663929",
+      "sourceDate": null,
+      "retrievedDate": "2026-12-06",
+      "context": "Player-specific December update; league statistics and reported tracking are not MLB equivalents."
     }
   ],
   "players": [
@@ -954,68 +1002,249 @@
       "pipelineRank": 7,
       "pool": "candidates",
       "league": "KBO",
-      "club": "NC Dinos",
+      "club": "New York Mets",
       "country": "United States",
       "position": "RHP",
       "type": "P",
-      "status": "Overseas free-agent watch",
-      "statusDetail": "NC renewal is discussed in current Korean reporting. An MLB return agreement or formal decision to leave has not been reported in the reviewed sources.",
+      "status": "Officially signed — New York Mets",
+      "statusDetail": "Signed December 1, 2026 to a two-year, $7 million guaranteed MLB contract. Competing for a starting rotation position; three minor-league options allow a Syracuse assignment. An Opening Day rotation job is not guaranteed.",
       "mlbamId": 663929,
-      "officialUrl": "https://eng.koreabaseball.com/Teams/PlayerInfoPitcher/Summary.aspx?pcode=55903",
+      "officialUrl": "https://www.mlb.com/player/riley-thompson-663929",
       "performance": {
         "season": 2026,
-        "asOf": "2026-10-06",
+        "asOf": "2026-12-06",
         "sourceId": "riley-thompson-official",
         "stats": {
           "G": "22",
+          "GS": "22",
+          "W": "8",
+          "L": "1",
           "IP": "133.2",
           "ERA": "2.69",
+          "WHIP": "1.05",
           "K": "162",
           "BB": "35",
-          "HR allowed": "18"
-        }
+          "HR allowed": "18",
+          "QS": "16",
+          "BF": "529",
+          "K%": "30.6%",
+          "BB%": "6.6%",
+          "K–BB%": "24.0%",
+          "K/9": "10.91",
+          "BB/9": "2.36",
+          "K/BB": "4.63",
+          "HR/9": "1.21"
+        },
+        "context": "2026 NC Dinos regular season. Baseball innings: 133.2 = 133⅔. Rates derived from official counts; native-league results, not an MLB forecast."
       },
-      "summary": "Thompson represents the overseas-development route rather than the NPB posting route. The current KBO line combines strong strikeout volume and control, while the home-run count adds a concrete reason to investigate how the arsenal would translate.",
+      "summary": "Riley Thompson rebuilt his career with NC after struggling in the Cubs upper minors. His two KBO seasons produced 378 strikeouts against 91 walks in 305.2 innings, a 3.12 ERA and 1.09 WHIP. Improved strike throwing gives the Mets a credible back-end starting candidate, while his fastball, home-run prevention and MLB transition remain open tests.",
       "reportSections": [
         {
           "title": "Scouting strengths",
-          "text": "FanGraphs’ 2024 Cubs evaluation described a curveball with pronounced downward action, alongside a slider and changeup. The Korean season review also identifies the fastball/curveball foundation. Those are historical and reported descriptions, not newly measured pitch grades. His 162 strikeouts against 35 walks indicate that the current package is functioning in KBO. They do not tell us whether every individual offering has improved or how frequently MLB hitters would chase it.",
+          "text": "A fastball averaging a reported 92.3 mph in 2026 sets up a varied secondary repertoire. His historical overhand curveball offers vertical separation; the slider and developing splitter/forkball provide other ways to miss bats below the zone, with a cutter supplying a shorter movement shape. The 2026 tracking summary labels slider, splitter/forkball and cutter but does not separate the historically important curveball. Those classifications remain unreconciled; no definitive pitch-mix chart is implied. Control improved from 56 walks in 172 innings to 35 in 133.2, alongside a strikeout rate above 30% in both seasons.",
           "sourceIds": [
-            "thompson-report",
-            "thompson-scout"
+            "thompson-scout",
+            "thompson-advanced",
+            "riley-thompson-official"
           ]
         },
         {
           "title": "MLB translation & risk — Pipeline analysis",
-          "text": "The main test is whether the swing-and-miss gains survive against stronger lineups without a corresponding increase in damaging contact. Eighteen homers in the retrieved sample keep that issue visible despite the low ERA. A pitcher can dominate one league with a plan that requires adjustments in another. Current velocity, pitch shapes, medical review and contract rights would be essential before projecting a rotation job or an unrestricted MLB signing path.",
-          "sourceIds": []
+          "text": "Multiple secondary weapons and sustained KBO strikeouts support starting potential, but MLB hitters may punish ordinary fastball velocity and location mistakes. Home runs rose from 0.94 to 1.21 per nine innings; the previous 5.82 Triple-A ERA remains relevant. The 2026 oblique injury delayed his debut until May, explaining the lower innings total rather than a relief conversion. He remained a starter and finished with 12 consecutive quality starts. KBO results and percentiles do not transfer directly to MLB; health, fastball effectiveness and strike quality still need testing.",
+          "sourceIds": [
+            "thompson-contract",
+            "thompson-mets-official",
+            "thompson-advanced"
+          ]
         },
         {
           "title": "Dynasty outlook — Pipeline analysis",
-          "text": "The strikeout upside makes him worth tracking in deep leagues. He should not receive the same certainty premium as a pitcher with a confirmed MLB rotation agreement. A guaranteed job would move the evaluation forward; a minor-league opportunity would require a different valuation. The prior American minor-league experience helps provide scouting context but does not remove the risk of a relief or depth role.",
-          "sourceIds": []
+          "text": "At 30, Thompson is an immediate-production candidate rather than a long-horizon developmental prospect. The Mets intend to try him as a starter, with Skubal, McLean and Scott ahead in the reported hierarchy and Manaea, Senga, Thornton, Tong and Megill among the competitors. His three options leave Triple-A, swingman and multi-inning relief assignments possible. The contract buys an opportunity, not 22 guaranteed starts. Kelly, Fedde, Hart, Ponce and Rucinski illustrate overseas career paths, not direct scouting or statistical equivalents. League-specific FYPD eligibility remains separate from this signing.",
+          "sourceIds": [
+            "thompson-mets-official"
+          ]
         }
       ],
       "sourceIds": [
         "riley-thompson-official",
         "thompson-report",
-        "thompson-scout"
+        "thompson-scout",
+        "thompson-mets-official",
+        "thompson-mlb-bio",
+        "thompson-contract",
+        "thompson-advanced",
+        "thompson-mykbo",
+        "thompson-milb"
       ],
       "jersey": {
-        "number": "3",
-        "surname": "라일리",
+        "number": "30",
+        "surname": "THOMPSON",
+        "club": "New York Mets",
         "design": [
-          null,
-          "NC Dinos",
-          "#15314f",
-          "#c6a56b",
-          "#f7f3ea",
-          "Dinos"
+          121,
+          "METS",
+          "#f3f3ee",
+          "#002d72",
+          "#ff5910",
+          "Mets",
+          "stripe"
         ],
-        "sourceUrl": "https://eng.koreabaseball.com/Teams/PlayerInfoPitcher/Summary.aspx?pcode=55903",
-        "retrievedDate": "2026-11-15",
-        "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
-      }
+        "sourceUrl": "https://www.mlb.com/player/riley-thompson-663929",
+        "retrievedDate": "2026-12-06",
+        "context": "Mets-inspired jersey illustration; number verified from the official MLB profile."
+      },
+      "previousClub": "NC Dinos",
+      "currentLeague": "MLB",
+      "officialOrganization": "NYM",
+      "reportedMlbOrganization": "NYM",
+      "reportedMlbTeam": "New York Mets",
+      "statusReviewedAsOf": "2026-12-06",
+      "birthDate": "1996-07-09",
+      "height": "6 ft 4 in",
+      "weight": 210,
+      "bats": "L",
+      "throws": "R",
+      "role": "Starting rotation candidate",
+      "mlbReadiness": "Immediate",
+      "estimatedArrival": 2027,
+      "riskLevel": "High",
+      "scoutingConfidence": "Moderate",
+      "agreement": {
+        "official": true,
+        "reportedDate": "2026-12-01",
+        "signingDate": "2026-12-01",
+        "years": 2,
+        "valueUsd": 7000000,
+        "expectedRole": "Starting rotation candidate · back-end starter / rotation depth",
+        "confirmation": "Official Mets signing; spring rotation competition remains open.",
+        "sourceIds": [
+          "thompson-mets-official",
+          "thompson-contract"
+        ]
+      },
+      "contract": {
+        "signingBonusUsd": 500000,
+        "salary2027Usd": 3500000,
+        "salary2028Usd": 3000000,
+        "maximumUsd": 8500000,
+        "startsThresholds": [
+          10,
+          12,
+          16,
+          18,
+          20
+        ],
+        "bonusPerThresholdUsd": 100000,
+        "carryover": "Incentives earned in 2027 also increase the 2028 base salary."
+      },
+      "performanceHistory": [
+        {
+          "label": "2025 KBO · NC Dinos",
+          "stats": {
+            "G": "30",
+            "GS": "30",
+            "W": "17",
+            "L": "7",
+            "IP": "172.0",
+            "ERA": "3.45",
+            "WHIP": "1.12",
+            "K": "216",
+            "BB": "56",
+            "HR allowed": "18",
+            "QS": "16",
+            "BF": "709",
+            "K%": "30.5%",
+            "BB%": "7.9%",
+            "K–BB%": "22.6%",
+            "K/9": "11.30",
+            "BB/9": "2.93",
+            "K/BB": "3.86",
+            "HR/9": "0.94"
+          }
+        },
+        {
+          "label": "2025–26 KBO · combined",
+          "stats": {
+            "G": "52",
+            "GS": "52",
+            "W": "25",
+            "L": "8",
+            "IP": "305.2",
+            "ERA": "3.12",
+            "WHIP": "1.09",
+            "K": "378",
+            "BB": "91",
+            "HR allowed": "36",
+            "QS": "32",
+            "BF": "1238",
+            "K%": "30.5%",
+            "BB%": "7.4%",
+            "K–BB%": "23.2%",
+            "K/9": "11.13",
+            "BB/9": "2.68",
+            "K/BB": "4.15",
+            "HR/9": "1.06"
+          }
+        },
+        {
+          "label": "MiLB career · Cubs organization",
+          "stats": {
+            "G": "108",
+            "GS": "82",
+            "IP": "365.0",
+            "ERA": "4.68",
+            "WHIP": "1.45",
+            "K": "353",
+            "K/9": "8.70"
+          }
+        }
+      ],
+      "advancedEvidence": {
+        "sourceId": "thompson-advanced",
+        "text": "Metsmerized, citing Baseball Scholar, reports a 2026 FIP of 3.69 (88th KBO percentile), walk rate at the 83rd percentile, and strikeout rate, K–BB rate, wOBA allowed, chase, whiff and swinging-strike rates above the 90th percentile. These are reported KBO-relative measures, not MLB equivalents. Pitch classifications differ from historical curveball reports; usage shares are withheld pending reconciliation."
+      },
+      "editorialGrades": {
+        "asOf": "2026-12-06",
+        "rows": {
+          "Future Value": 45,
+          "Fastball": 45,
+          "Curveball": 55,
+          "Slider": 50,
+          "Splitter": 50,
+          "Cutter": 45,
+          "Control": 50
+        },
+        "note": "Provisional BangaLangin editorial estimates, not published industry grades. Future Value describes projected MLB effectiveness at age 30. Curveball and splitter labels reflect reported repertoire history; current tracking classifications remain unresolved."
+      },
+      "developmentalOutcomes": {
+        "High-end": "No. 3/4 starter if the secondaries miss MLB bats, control holds and the fastball is effective.",
+        "Median successful": "No. 5 starter or dependable rotation depth if strikeouts regress but the repertoire remains playable.",
+        "Alternative": "Swingman, spot starter or multi-inning reliever if rotation access or arsenal effectiveness limits starting.",
+        "Low-end": "Triple-A depth with intermittent MLB opportunities if fastball damage and location issues persist."
+      },
+      "conditionalProjection": {
+        "label": "2027 editorial illustration · only if established as a regular MLB starter",
+        "stats": {
+          "GS": "22",
+          "IP": "120.0",
+          "ERA": "4.20",
+          "WHIP": "1.29",
+          "K": "120",
+          "BB": "40",
+          "K/9": "9.00",
+          "BB/9": "3.00",
+          "K/BB": "3.00"
+        },
+        "context": "Conditional Pipeline illustration supplied in the research notes, not an externally validated forecast. Triple-A or swingman usage could substantially reduce MLB workload."
+      },
+      "fullName": "Benjamin Riley Thompson",
+      "birthplace": "Evansville, Indiana",
+      "college": "Louisville",
+      "draftYear": 2018,
+      "draftRound": 11,
+      "draftPick": 338,
+      "minorLeagueOptions": 3,
+      "mlbDebut": "Pending"
     },
     {
       "id": "kona-takahashi",

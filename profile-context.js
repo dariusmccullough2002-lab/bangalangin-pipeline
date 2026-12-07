@@ -247,6 +247,11 @@ function publishedGradeCard(rows,g){
 }
 
 export function prospectGrades(p){
+ if(p?.editorialGrades){
+  const g=p.editorialGrades;
+  return compactGradeCard(Object.entries(g.rows),'Pipeline editorial scouting grades')+`<details class="pipeline-grade-basis"><summary>Grade basis & date</summary><p>BangaLangin editorial estimates · ${esc(g.asOf)}</p><p>${esc(g.note)}</p></details>`;
+ }
+
  const mlbDraftGrades=String(p?.mlbamId)==='807275'?{
   source:'MLB Pipeline',fv:45,tools:{Hit:40,Power:55,Run:45,Fielding:40,Throw:55},retrievedDate:'2026-11-05',sourceUrl:'https://www.mlb.com/milb/prospects/2026/draft/dalton-wentz-807275'
  }:null;

@@ -14805,42 +14805,60 @@
       "individualEditorialReview": true
     },
     "international-pro-player/riley-thompson": {
-      "topic": "Maintain KBO strike throwing against MLB patience",
-      "question": "Would Thompson's fastball/downer-curve plan still miss bats when hitters stop expanding outside the zone?",
-      "positive": "Secondary strikes and competitive hard-pitch counts against MLB-quality lineups.",
-      "concern": "The strikeout gain depends on chase unavailable at the next level.",
+      "topic": "Translate KBO strike throwing into an MLB starting role",
+      "question": "Can Thompson earn rotation innings while his fastball and secondary strikes hold against MLB hitters?",
+      "positive": "Competitive spring starts, repeatable location, effective secondaries against both sides and a sustainable recovery schedule.",
+      "concern": "Fastball damage, walks or health setbacks; Triple-A assignment or shorter usage reduces immediate innings.",
       "name": "Riley Thompson",
       "mlbamId": 663929,
-      "evidence": "Individually reviewed focus: Maintain KBO strike throwing against MLB patience. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
-      "baseline": "Native-league snapshot (not an MLB projection): G: 22; IP: 133.2; ERA: 2.69; K: 162; BB: 35; HR allowed: 18. See the native-league source date on this profile.",
-      "evidenceDate": "2026-10-06",
-      "reviewedAsOf": "2026-10-22",
-      "window": "Verified posting/free-agency news and competitive games; MLB spring training if signed.",
-      "status": "Individual review of saved evidence — new scouting limited",
+      "evidence": "Official signing and KBO counts reviewed; no MLB performance or guaranteed rotation job is claimed.",
+      "baseline": "Official Mets signing December 1; 52 KBO starts, 305.2 IP, 378 K and 91 BB. The 2026 oblique injury delayed his debut; 18 HR allowed keep fastball damage in view.",
+      "evidenceDate": "2026-12-01",
+      "reviewedAsOf": "2026-12-06",
+      "window": "2027 spring rotation assignments, health reports and the first several MLB outings.",
+      "status": "Officially signed · rotation competition pending",
       "sources": [
         {
-          "id": "thompson-report",
-          "label": "STARNEWS — Riley Thompson season and renewal outlook",
-          "url": "https://www.starnewskorea.com/en/sports/2026/10/01/2026093016264179849",
-          "sourceDate": "2026-10-01",
-          "retrievedDate": "2026-10-06",
-          "context": "Publisher-provided English translation of Korean reporting; no MLB agreement is reported."
+          "id": "thompson-mets-official",
+          "label": "MLB — Mets signing and starter competition",
+          "url": "https://www.mlb.com/news/riley-thompson-mets-free-agent-deal",
+          "sourceDate": "2026-12-01",
+          "retrievedDate": "2026-12-06"
         },
         {
-          "id": "thompson-scout",
-          "label": "Eric Longenhagen / FanGraphs — historical Thompson report",
-          "url": "https://blogs.fangraphs.com/prospect-report-chicago-cubs-2024-imminent-big-leaguers/",
+          "id": "thompson-mlb-bio",
+          "label": "MLB — official identity and transaction",
+          "url": "https://www.mlb.com/player/riley-thompson-663929",
           "sourceDate": null,
-          "retrievedDate": "2026-10-06",
-          "context": "Historical arsenal assessment, not current numerical grades."
+          "retrievedDate": "2026-12-06"
         },
         {
-          "id": "riley-thompson-official",
-          "label": "KBO — official player/stat record",
-          "url": "https://eng.koreabaseball.com/Teams/PlayerInfoPitcher/Summary.aspx?pcode=55903",
+          "id": "thompson-contract",
+          "label": "ChosunBiz / AP — contract incentives and oblique injury",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/05/D5CEP7UEINBMBHL5S7WRNCWBMU/",
+          "sourceDate": "2026-12-05",
+          "retrievedDate": "2026-12-06"
+        },
+        {
+          "id": "thompson-advanced",
+          "label": "Metsmerized / Baseball Scholar — reported KBO tracking",
+          "url": "https://metsmerizedonline.com/report-mets-sign-kbo-pitcher-riley-thompson-to-two-year-deal/",
+          "sourceDate": "2026-11-30",
+          "retrievedDate": "2026-12-06"
+        },
+        {
+          "id": "thompson-mykbo",
+          "label": "MyKBO — season and career counts",
+          "url": "https://mykbostats.com/players/2781",
           "sourceDate": null,
-          "retrievedDate": "2026-10-06",
-          "context": "Official league identity and performance, retrieved October 6, 2026."
+          "retrievedDate": "2026-12-06"
+        },
+        {
+          "id": "thompson-milb",
+          "label": "MiLB — professional career record",
+          "url": "https://www.milb.com/player/riley-thompson-663929",
+          "sourceDate": null,
+          "retrievedDate": "2026-12-06"
         }
       ],
       "researchBasis": "saved_player_evidence",
