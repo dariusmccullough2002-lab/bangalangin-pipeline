@@ -1,0 +1,922 @@
+{
+  "asOf": "2026-12-07",
+  "scope": "39 supplied school-listed watchlist candidates; no player added to active2027FYPD",
+  "summary": {
+    "audited": 39,
+    "verified2027MLBDraft2028FYPD": 38,
+    "unresolved": 1,
+    "verified2028MLBDraft2029FYPD": 0
+  },
+  "methodology": {
+    "translation": "MLBDraftyearY mapsFYPDyearY+1. Anticipatedeligibilitydoesnotguaranteedraftingorsigning.",
+    "college": "Junior/thirdyearcollege qualifies; sophomoresrequire ageexceptioncorroboration.",
+    "highSchool": "2027graduation corroboratedviaMLB risingseniorroster or officialschoolprimarysource.",
+    "ageRuleSource": "https://www.mlb.com/news/red-sox-view-andew-benintendi-as-top-of-the-order-bat/c-129364188",
+    "ageRule": "Fouryearcollege sophomore age21 bydraftorwithin45daysafter; DOBcheckedagainst2027summerdraftwindow.",
+    "publication": "PrivateOpenWorldranks retainedonlyas sourceaudit; omitfrompublicdataset."
+  },
+  "players": [
+    {
+      "name": "Brendan Lawson",
+      "school": "Florida",
+      "canonicalName": "Brendan Lawson",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-brendan-lawson",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Landon Hairston",
+      "school": "Arizona State",
+      "canonicalName": "Landon Hairston",
+      "position": "OF",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-landon-hairston",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Gavin Kelly",
+      "school": "West Virginia",
+      "canonicalName": "Gavin Kelly",
+      "position": "C",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-gavin-kelly",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Dylan Seward",
+      "school": "Norco HS",
+      "canonicalName": "Dylan Seward",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-dylan-seward",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Dax Whitney",
+      "school": "Oregon State",
+      "canonicalName": "Dax Whitney",
+      "position": "P",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-dax-whitney",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Tomas Valincius",
+      "school": "Mississippi State",
+      "canonicalName": "Tomas Valincius",
+      "position": "P",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-tomas-valincius",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Chase Fralick",
+      "school": "Auburn",
+      "canonicalName": "Chase Fralick",
+      "position": "C",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-chase-fralick",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Jimmy Janicki",
+      "school": "Troy",
+      "canonicalName": "Jimmy Janicki",
+      "position": "C",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://troytrojans.com/news/2026/4/1/baseball-troy-catcher-jimmy-janicki-named-to-buster-posey-award-midseason-watch-list",
+          "evidence": "Explicit2027 draftclass."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-jimmy-janicki",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Malachi Butler",
+      "school": "McEachern HS",
+      "canonicalName": "Malachi Butler",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/2026-high-school-all-american-game-rosters-announced",
+          "evidence": "2026 rising highschoolsenior roster."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "official-high-school-rising-senior-2026",
+      "positionNotes": "Source SS; MLB roster labels OF, GeorgiaTech listsINF. Position classificationnotusedtodeclareeligibility.",
+      "id": "future-amateur-malachi-butler",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Chris Levonas",
+      "school": "Wake Forest",
+      "canonicalName": "Chris Levonas",
+      "position": "P",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-chris-levonas",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Trent Grindlinger",
+      "school": "Tennessee",
+      "canonicalName": "Trent Grindlinger",
+      "position": "C",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://utsports.com/sports/baseball/roster/grindlinger-trent/23404",
+          "evidence": "2027 sophomore; born2006-07-14."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "official-birthdate-age-21-exception",
+      "birthDate": "2006-07-14",
+      "id": "future-amateur-trent-grindlinger",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Brodie Johnston",
+      "school": "Vanderbilt",
+      "canonicalName": "Brodie Johnston",
+      "position": "3B",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://vucommodores.com/sports/baseball/roster/season/2024-25",
+          "evidence": "Freshman2025; thirdcollegeyear2027."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-brodie-johnston",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Nate Savoie",
+      "school": "Texas A&M",
+      "canonicalName": "Nate Savoie",
+      "position": "C",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://clemsontigers.com/sports/baseball/roster/player/nate-savoie",
+          "evidence": "Freshman2025; born2005-08-30."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "birthDate": "2005-08-30",
+      "id": "future-amateur-nate-savoie",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Lubin Rincon",
+      "school": "The Bennett School",
+      "canonicalName": "Lubin Rincon",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://texaslonghorns.com/news/2026/11/12/baseball-announces-2027-signing-class",
+          "evidence": "2027 school signing class; Bennett school."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "high-school-2027-graduation",
+      "researchNotes": "July MLB mock listsShadowCreekHS; laterNov12TexasofficialsigningclassconfirmsBennettSchool. Preservehandoffschool.",
+      "id": "future-amateur-lubin-rincon",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Grant Wesphal",
+      "school": "Blue Valley HS",
+      "canonicalName": "Grant Westphal",
+      "position": "OF",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://texaslonghorns.com/news/2026/11/12/baseball-announces-2027-signing-class",
+          "evidence": "2027 school signing class."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "high-school-2027-graduation",
+      "identityNotes": "Source surname misspelling; official Texas signing class identifies Grant Westphal.",
+      "id": "future-amateur-grant-westphal",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Carter Hadnot",
+      "school": "Aquinas HS",
+      "canonicalName": "Carter Hadnot",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-carter-hadnot",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Adrian Rodriguez",
+      "school": "Texas",
+      "canonicalName": "Adrian Rodriguez",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-adrian-rodriguez",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Ryan McPherson",
+      "school": "Mississippi State",
+      "canonicalName": "Ryan McPherson",
+      "position": "P",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://hailstate.com/sports/baseball/roster/2025",
+          "evidence": "Freshman2025; thirdcollegeyear2027."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-ryan-mcpherson",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Jacob Seamon",
+      "school": "Metrolina Christian",
+      "canonicalName": "Jacob Seamon",
+      "position": "OF",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/early-2027-mock-draft-july-2026",
+          "evidence": "2027 mock selection."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-jacob-seamon",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Sam Cozart",
+      "school": "Texas",
+      "canonicalName": "Sam Cozart",
+      "position": "P",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/mens-college-world-series-2026-preview",
+          "evidence": "MLB identifies2027 draftyear."
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/people/828217",
+          "evidence": "DOB2006-07-18 supports age21 exception."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "birthDate": "2006-07-18",
+      "mlbamId": 828217,
+      "id": "future-amateur-sam-cozart",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Julio Solier",
+      "school": "Boston College",
+      "canonicalName": "Julio Solier",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://bceagles.com/sports/baseball/roster/julio-solier/27442",
+          "evidence": "Junior2027; freshman2025."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-julio-solier",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "William Schmidt",
+      "school": "LSU",
+      "canonicalName": "William Schmidt",
+      "position": "P",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://lsusports.net/news/2026/12/02/seven-tigers-listed-among-perfect-game-top-200-prospects-for-2027-mlb-draft",
+          "evidence": "School names2027 draftcandidates."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-william-schmidt",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Ethan Lund",
+      "school": "Oklahoma State",
+      "canonicalName": "Ethan Lund",
+      "position": "P",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://okstate.com/sports/baseball/roster/print",
+          "evidence": "Sophomore2026; thirdcollegeyear2027."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-ethan-lund",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Dawson Park",
+      "school": "LSU",
+      "canonicalName": "Dawson Park",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://lsusports.net/news/2026/12/02/seven-tigers-listed-among-perfect-game-top-200-prospects-for-2027-mlb-draft",
+          "evidence": "School names2027 draftcandidates."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-dawson-park",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Brady Cunningham",
+      "school": "Brother Rice HS",
+      "canonicalName": "Brady Cunningham",
+      "position": "3B",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/2026-high-school-all-american-game-rosters-announced",
+          "evidence": "2026 rising highschoolsenior roster."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "official-high-school-rising-senior-2026",
+      "id": "future-amateur-brady-cunningham",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Easton Morgan",
+      "school": "Mater Dei HS",
+      "canonicalName": "Easton Morgan",
+      "position": "SS",
+      "expectedMLBDraftYear": null,
+      "FYPDyear": null,
+      "verificationStatus": "unknown",
+      "sources": [
+        {
+          "url": "https://www.perfectgame.org/Players/PlayerProfile.aspx?ID=909072",
+          "evidence": "Eventoperator lists2027 graduate,LegendaryPrepAcademy; sourceMaterDei discrepancy. OfficialschoolorMLBcorroborationnotlocated."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "reportedMLBDraftYear": 2027,
+      "verificationBasis": "school-or-MLB-confirmation-not-located",
+      "canonicalSchool": null,
+      "researchNotes": "Probable2027, but excludedfromverifiedclassandactivepoolpendingprimary-school/MLBconfirmation. A selfreportedDesertMountainprofile wasnotjoinedbecause school/hometowndiffer.",
+      "id": "future-amateur-easton-morgan",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Hogan Denny",
+      "school": "Indiana",
+      "canonicalName": "Hogan Denny",
+      "position": "C",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://iuhoosiers.com/news/2026/8/21/baseball-hoosiers-announce-fall-ball-schedule",
+          "evidence": "Thirdyearcatcher entering2027."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-hogan-denny",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Matt Ineich",
+      "school": "West Virginia",
+      "canonicalName": "Matt Ineich",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://wvusports.com/sports/baseball/roster/matt-ineich/20183",
+          "evidence": "Junior for2027."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-matt-ineich",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Linkin Garcia",
+      "school": "Texas",
+      "canonicalName": "Linkin Garcia",
+      "position": "3B",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://texaslonghorns.com/sports/baseball/roster?view=3",
+          "evidence": "Sophomore2027 infielder."
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/people/828175",
+          "evidence": "DOB2006-04-08; age21 before2027 draft."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "official-birthdate-age-21-exception",
+      "birthDate": "2006-04-08",
+      "mlbamId": 828175,
+      "id": "future-amateur-linkin-garcia",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Max Hemenway",
+      "school": "IMG Academy",
+      "canonicalName": "Max Hemenway",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/2026-high-school-all-american-game-rosters-announced",
+          "evidence": "2026 rising highschoolsenior roster."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "official-high-school-rising-senior-2026",
+      "id": "future-amateur-max-hemenway",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Bino Watters",
+      "school": "LSU",
+      "canonicalName": "Bino Watters",
+      "position": "OF",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://lsusports.net/news/2026/12/02/seven-tigers-listed-among-perfect-game-top-200-prospects-for-2027-mlb-draft",
+          "evidence": "School names2027 draftcandidates."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "explicit-2027-draft-class",
+      "id": "future-amateur-bino-watters",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Jamie Laskofski",
+      "school": "North Carolina",
+      "canonicalName": "Jamie Laskofski",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://goheels.com/sports/baseball/roster/2027",
+          "evidence": "Junior2027."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-jamie-laskofski",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Blaine Brown",
+      "school": "Tennessee",
+      "canonicalName": "Blaine Brown",
+      "position": "OF",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://utsports.com/sports/baseball/roster?path=baseball",
+          "evidence": "Junior2027."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-blaine-brown",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Bear Calvo",
+      "school": "Orange Lutheran HS",
+      "canonicalName": "Bear Calvo",
+      "position": "SS",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://arkansasrazorbacks.com/hogs-finalize-top-10-signing-class/",
+          "evidence": "School confirmsclass2027 andOrangeLutheran."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "high-school-2027-graduation",
+      "id": "future-amateur-bear-calvo",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Sebastian Wilson",
+      "school": "IMG Academy",
+      "canonicalName": "Sebastian Wilson",
+      "position": "OF",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://athletics.imgacademy.com/baseball-news",
+          "evidence": "School identifiesWilsonclass2027."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "high-school-2027-graduation",
+      "id": "future-amateur-sebastian-wilson",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Ian Armstrong",
+      "school": "Texas",
+      "canonicalName": "Ian Armstrong",
+      "position": "C",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://texaslonghorns.com/sports/baseball/roster/?path=baseball",
+          "evidence": "Junior2027 catcher."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "third-year-four-year-college",
+      "id": "future-amateur-ian-armstrong",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Rett Johnson",
+      "school": "NC State",
+      "canonicalName": "Rett Johnson",
+      "position": "OF",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://gopack.com/sports/baseball/roster/rett-johnson/16996",
+          "evidence": "2027 sophomore; NCState identity."
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/people/816104",
+          "evidence": "DOB2006-04-03; age21 before2027draft. NotSouthAlabama namesake."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "official-birthdate-age-21-exception",
+      "birthDate": "2006-04-03",
+      "mlbamId": 816104,
+      "id": "future-amateur-rett-johnson",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Jack Leeper",
+      "school": "St. Francis HS",
+      "canonicalName": "Jack Leeper",
+      "position": "OF",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://thelancer.sfhs.com/16203/sports/past-present-and-future-the-history-of-baseball/",
+          "evidence": "Schoolnewspaper identifiesjunior inMarch2026."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "school-high-school-junior-2026",
+      "id": "future-amateur-jack-leeper",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    },
+    {
+      "name": "Isiah Snavely",
+      "school": "Zionsville HS",
+      "canonicalName": "Isaiah Snavely",
+      "position": "3B",
+      "expectedMLBDraftYear": 2027,
+      "FYPDyear": 2028,
+      "verificationStatus": "verified",
+      "sources": [
+        {
+          "url": "https://www.mlb.com/news/2026-high-school-all-american-game-rosters-announced",
+          "evidence": "2026 rising highschoolsenior roster."
+        }
+      ],
+      "eligibleForActive2027FYPD": false,
+      "verificationBasis": "official-high-school-rising-senior-2026",
+      "identityNotes": "Source first-name misspelling; MLB roster identifies Isaiah Snavely.",
+      "id": "future-amateur-isaiah-snavely",
+      "independentPipelineRank": null,
+      "scoutingStatus": "Independent scouting assessment pending; class verification is not a talent grade.",
+      "statistics": null,
+      "developmentCheckpoint": "Confirm draft eligibility and school assignment; collect current amateur performance and primary scouting before assigning independent tools or outcomes."
+    }
+  ],
+  "classComparison": {
+    "sourceDate": "2026-11-06",
+    "sourceEntries": 495,
+    "currentDomesticCounts": {
+      "25": 2,
+      "50": 6,
+      "100": 8,
+      "150": 17
+    },
+    "futureSchoolListedCounts": {
+      "25": 3,
+      "50": 5,
+      "100": 11,
+      "150": 19
+    },
+    "context": "Cross-class snapshot, not independent scouting or proof of a stronger class. Future counts are provisional and exclude unknown international-class strength. One of39amateurs remains unverified."
+  }
+}

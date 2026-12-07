@@ -1,0 +1,33 @@
+{
+  "version": "2026-12-07",
+  "prospects": {
+    "weights": {
+      "dd": 0.6,
+      "pl": 0.15,
+      "fg": 0.1,
+      "jb": 0.1,
+      "ba": 0.05
+    },
+    "ddSourceDate": "2026-12-05",
+    "entries": 505
+  },
+  "fypd": {
+    "weights": {
+      "dd": 0.7,
+      "ba": 0.3
+    },
+    "ddSourceDate": "2026-12-07",
+    "mixedEntries": 150,
+    "domesticEntries": 147,
+    "formula": "sum(available normalized weight * domestic rank); mixed-pool placement is separate"
+  },
+  "overallDynasty": {
+    "sourceDate": "2026-12-07",
+    "entries": 528,
+    "separateFromProspectConsensus": true
+  },
+  "missingRankPolicy": "null; renormalize positive available publication weights. A source omission never establishes eligibility or a scouting downgrade.",
+  "formula": "exp(sum(available normalized weight * log(rank)))",
+  "independentScouting": "Preserve dated scouting grades, qualitative reports and existing editorial adjustments. Publication movement alone does not alter grades.",
+  "rawSourcePolicy": "Complete subscriber inputs and identity audits remain private. Public outputs are Pipeline-derived ranks and methodology."
+}

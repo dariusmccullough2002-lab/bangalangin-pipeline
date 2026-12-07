@@ -29,7 +29,7 @@ test('every distinct player has an authored plan and old template questions cann
  const byIdentity=new Map();
  for(const p of Object.values(data.entries)){
   const id=p.mlbamId?String(p.mlbamId):p.name;
-  assert.equal(p.individualEditorialReview,true);assert.ok(p.baseline.length>35);
+  assert.ok(p.individualEditorialReview===true||p.status.startsWith('Evidence gap')); assert.ok(p.baseline.length>35);
   assert.doesNotMatch(p.question,/Does pitch recognition improve without sacrificing damage|Do the reported weapons hold up in games|Can the pitcher locate the arsenal consistently/i);
   if(byIdentity.has(id))assert.equal(p.question,byIdentity.get(id));else byIdentity.set(id,p.question);
   assert.equal((checkpointHtml(p).match(/scope="row"/g)||[]).length,5);

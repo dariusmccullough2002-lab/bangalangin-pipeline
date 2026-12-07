@@ -1,5 +1,8 @@
 // Only reviewed publication assets are included in a deployment.
 export const publicAssets=[
+ 'trade-analyzer-beta/draft-capital.js','data/draft-capital-curves.json','data/december-tool-references.json',
+ 'future-draft.js','data/future-draft-research.json',
+ 'data/editions/december-2026.json','data/december-ranking-changes.json','data/ranking-source-config.json',
  'published-scouting-grades.js',
  'home-research.js','archive.js',
  'winter-profile-integration.js',

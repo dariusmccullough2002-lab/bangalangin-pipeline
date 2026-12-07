@@ -1,0 +1,6892 @@
+{
+  "asOf": "2026-12-07",
+  "previousSnapshot": "data/editions/october-2026.json",
+  "previousSnapshotSha256": "dae8a6d96e8efd98a96bb0f6c10a7a5b4f9b458e1f6e0fa15592bb78fd7d5625",
+  "attributionOrder": [
+    "new DD source under prior formula",
+    "available-weight formula without clipping",
+    "verified debut exclusions",
+    "independent scouting reassessment (none)"
+  ],
+  "formulaWeightChange": "Nominal prospect weights unchanged at60/15/10/10/5; normalization/missing-rank handling changed.",
+  "sourceValidation": {
+    "prospects": 505,
+    "overallDynasty": 528,
+    "fypdMixed": 150,
+    "verifiedIdentities": true
+  },
+  "scoutingGradesChanged": 0,
+  "removed": [],
+  "players": [
+    {
+      "playerId": "fantrax-06ibv",
+      "mlbamId": 815908,
+      "name": "Jesus Made",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 2,
+      "rank": 1,
+      "movement": 1,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 2,
+      "newDD": 2,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0662o",
+      "mlbamId": 806964,
+      "name": "Sebastian Walcott",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 1,
+      "rank": 2,
+      "movement": -1,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 1,
+      "newDD": 1,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-067yc",
+      "mlbamId": 815888,
+      "name": "Leo De Vries",
+      "organization": "Shea Stadiums",
+      "previousRank": 3,
+      "rank": 3,
+      "movement": 0,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 4,
+      "newDD": 5,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05u2m",
+      "mlbamId": 815394,
+      "name": "Theo Gillen",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 4,
+      "rank": 4,
+      "movement": 0,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 5,
+      "newDD": 4,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ier",
+      "mlbamId": 815549,
+      "name": "Ryan Sloan",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 6,
+      "rank": 5,
+      "movement": 1,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 10,
+      "newDD": 10,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mnp",
+      "mlbamId": 823787,
+      "name": "Rainiel Rodriguez",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 5,
+      "rank": 6,
+      "movement": -1,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 6,
+      "newDD": 6,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c78",
+      "mlbamId": 808265,
+      "name": "Franklin Arias",
+      "organization": "TheMissingSox",
+      "previousRank": 12,
+      "rank": 7,
+      "movement": 5,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 22,
+      "newDD": 18,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06n8y",
+      "mlbamId": 816113,
+      "name": "Eli Willits",
+      "organization": "Shea Stadiums",
+      "previousRank": 8,
+      "rank": 8,
+      "movement": 0,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 14,
+      "newDD": 14,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ps2",
+      "mlbamId": 829034,
+      "name": "Josuar Gonzalez",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 7,
+      "rank": 9,
+      "movement": -2,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 7,
+      "newDD": 7,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-067yn",
+      "mlbamId": 815825,
+      "name": "Seth Hernandez",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 11,
+      "rank": 10,
+      "movement": 1,
+      "previousOrganizationRank": 3,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 17,
+      "newDD": 17,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c79",
+      "mlbamId": 808234,
+      "name": "Eduardo Quintero",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 9,
+      "rank": 11,
+      "movement": -2,
+      "previousOrganizationRank": 2,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 12,
+      "newDD": 12,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066ip",
+      "mlbamId": 701527,
+      "name": "Mike Sirota",
+      "organization": "Young Guns",
+      "previousRank": 10,
+      "rank": 12,
+      "movement": -2,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 11,
+      "newDD": 11,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06626",
+      "mlbamId": 806957,
+      "name": "Alfredo Duno",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 14,
+      "rank": 13,
+      "movement": 1,
+      "previousOrganizationRank": 4,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 16,
+      "newDD": 16,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-071w9",
+      "mlbamId": 836582,
+      "name": "Luis Hernandez",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 13,
+      "rank": 14,
+      "movement": -1,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 13,
+      "newDD": 13,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06hea",
+      "mlbamId": 815352,
+      "name": "Caleb Bonemer",
+      "organization": "Sodo Mojo",
+      "previousRank": 15,
+      "rank": 15,
+      "movement": 0,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 15,
+      "newDD": 15,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ifw",
+      "mlbamId": 815824,
+      "name": "Josiah Hartshorn",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 19,
+      "rank": 16,
+      "movement": 3,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 25,
+      "newDD": 23,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05u36",
+      "mlbamId": 805795,
+      "name": "Aidan Miller",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 37,
+      "rank": 17,
+      "movement": 20,
+      "previousOrganizationRank": 6,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": 18,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 60,
+      "newDD": 30,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06pi0",
+      "mlbamId": 807080,
+      "name": "Eric Hartman",
+      "organization": "Flying Squirrels",
+      "previousRank": 16,
+      "rank": 18,
+      "movement": -2,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 19,
+      "newDD": 20,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06yxh",
+      "mlbamId": 828237,
+      "name": "Cooper Flemming",
+      "organization": "Flying Squirrels",
+      "previousRank": 17,
+      "rank": 19,
+      "movement": -2,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 20,
+      "newDD": 21,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-067yp",
+      "mlbamId": 806252,
+      "name": "Ralphy Velazquez",
+      "organization": "Young Guns",
+      "previousRank": 20,
+      "rank": 20,
+      "movement": 0,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 27,
+      "newDD": 26,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0724b",
+      "mlbamId": 825412,
+      "name": "Angeibel Gomez",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 18,
+      "rank": 21,
+      "movement": -3,
+      "previousOrganizationRank": 3,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 21,
+      "newDD": 22,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06eyu",
+      "mlbamId": 814307,
+      "name": "Zyhir Hope",
+      "organization": "Young Guns",
+      "previousRank": 22,
+      "rank": 22,
+      "movement": 0,
+      "previousOrganizationRank": 3,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 32,
+      "newDD": 34,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06j3f",
+      "mlbamId": 821270,
+      "name": "Luis Pena",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 23,
+      "rank": 23,
+      "movement": 0,
+      "previousOrganizationRank": 6,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 36,
+      "newDD": 38,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-061wh",
+      "mlbamId": 800473,
+      "name": "Jefferson Rojas",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 21,
+      "rank": 24,
+      "movement": -3,
+      "previousOrganizationRank": 5,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 29,
+      "newDD": 31,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05y3p",
+      "mlbamId": 805796,
+      "name": "Arjun Nimmala",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 24,
+      "rank": 25,
+      "movement": -1,
+      "previousOrganizationRank": 4,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 33,
+      "newDD": 35,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06hth",
+      "mlbamId": 815304,
+      "name": "Josh Adamczewski",
+      "organization": "Sodo Mojo",
+      "previousRank": 26,
+      "rank": 26,
+      "movement": 0,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 34,
+      "newDD": 36,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06207",
+      "mlbamId": 800537,
+      "name": "Christian Zazueta",
+      "organization": "TheMissingSox",
+      "previousRank": 28,
+      "rank": 27,
+      "movement": 1,
+      "previousOrganizationRank": 4,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 43,
+      "newDD": 41,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mmx",
+      "mlbamId": 821181,
+      "name": "Juneiker Caceres",
+      "organization": "TheMissingSox",
+      "previousRank": 25,
+      "rank": 28,
+      "movement": -3,
+      "previousOrganizationRank": 2,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 28,
+      "newDD": 27,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06se6",
+      "mlbamId": 828098,
+      "name": "JoJo Parker",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 29,
+      "rank": 29,
+      "movement": 0,
+      "previousOrganizationRank": 3,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 38,
+      "newDD": 40,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rm6",
+      "mlbamId": 830402,
+      "name": "Kendry Chourio",
+      "organization": "TheMissingSox",
+      "previousRank": 27,
+      "rank": 30,
+      "movement": -3,
+      "previousOrganizationRank": 3,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 40,
+      "newDD": 42,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05yai",
+      "mlbamId": 800614,
+      "name": "Bryce Rainer",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 33,
+      "rank": 31,
+      "movement": 2,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 49,
+      "newDD": 43,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mh4",
+      "mlbamId": 821273,
+      "name": "Edward Florentino",
+      "organization": "Flying Squirrels",
+      "previousRank": 30,
+      "rank": 32,
+      "movement": -2,
+      "previousOrganizationRank": 3,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 37,
+      "newDD": 39,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rry",
+      "mlbamId": 816111,
+      "name": "Tate Southisene",
+      "organization": "Flying Squirrels",
+      "previousRank": 36,
+      "rank": 33,
+      "movement": 3,
+      "previousOrganizationRank": 4,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": 8,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 39,
+      "newDD": 28,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0637j",
+      "mlbamId": 800522,
+      "name": "Josue Briceno",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 31,
+      "rank": 34,
+      "movement": -3,
+      "previousOrganizationRank": 4,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 45,
+      "newDD": 47,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mph",
+      "mlbamId": 809254,
+      "name": "Anthony Eyanson",
+      "organization": "Young Guns",
+      "previousRank": 34,
+      "rank": 35,
+      "movement": -1,
+      "previousOrganizationRank": 4,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 51,
+      "newDD": 51,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06alk",
+      "mlbamId": 809707,
+      "name": "Charlie Condon",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 35,
+      "rank": 36,
+      "movement": -1,
+      "previousOrganizationRank": 5,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 48,
+      "newDD": 49,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ich",
+      "mlbamId": 815929,
+      "name": "Jhonny Level",
+      "organization": "TheMissingSox",
+      "previousRank": 38,
+      "rank": 37,
+      "movement": 1,
+      "previousOrganizationRank": 5,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 55,
+      "newDD": 55,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ibo",
+      "mlbamId": 815896,
+      "name": "Emil Morales",
+      "organization": "Shea Stadiums",
+      "previousRank": 32,
+      "rank": 38,
+      "movement": -6,
+      "previousOrganizationRank": 3,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": -11,
+        "weightAndCoverageMethod": 5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 47,
+      "newDD": 64,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05y7n",
+      "mlbamId": 703186,
+      "name": "Jarlin Susana",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 39,
+      "rank": 39,
+      "movement": 0,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 58,
+      "newDD": 58,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06p5z",
+      "mlbamId": 803849,
+      "name": "Devin Fitz-Gerald",
+      "organization": "Flying Squirrels",
+      "previousRank": 41,
+      "rank": 40,
+      "movement": 1,
+      "previousOrganizationRank": 5,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 46,
+      "newDD": 48,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06pg6",
+      "mlbamId": 804109,
+      "name": "Aiva Arquette",
+      "organization": "Flying Squirrels",
+      "previousRank": 43,
+      "rank": 41,
+      "movement": 2,
+      "previousOrganizationRank": 6,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 68,
+      "newDD": 67,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05tp6",
+      "mlbamId": 806258,
+      "name": "Thomas White",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 63,
+      "rank": 42,
+      "movement": 21,
+      "previousOrganizationRank": 9,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 20,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 100,
+      "newDD": 98,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0724c",
+      "mlbamId": 836353,
+      "name": "Francisco Renteria",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 42,
+      "rank": 43,
+      "movement": -1,
+      "previousOrganizationRank": 7,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 52,
+      "newDD": 52,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-064o4",
+      "mlbamId": 702679,
+      "name": "Demetrio Crisantes",
+      "organization": "Sodo Mojo",
+      "previousRank": 40,
+      "rank": 44,
+      "movement": -4,
+      "previousOrganizationRank": 3,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 44,
+      "newDD": 46,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05yak",
+      "mlbamId": 815832,
+      "name": "Xavier Neyens",
+      "organization": "Shea Stadiums",
+      "previousRank": 47,
+      "rank": 45,
+      "movement": 2,
+      "previousOrganizationRank": 5,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 63,
+      "newDD": 62,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06psn",
+      "mlbamId": 829037,
+      "name": "Kevin Alvarez",
+      "organization": "Shea Stadiums",
+      "previousRank": 46,
+      "rank": 46,
+      "movement": 0,
+      "previousOrganizationRank": 4,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 59,
+      "newDD": 59,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062cx",
+      "mlbamId": 815787,
+      "name": "Ethan Holliday",
+      "organization": "Shea Stadiums",
+      "previousRank": 52,
+      "rank": 47,
+      "movement": 5,
+      "previousOrganizationRank": 6,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 79,
+      "newDD": 78,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06roc",
+      "mlbamId": 824604,
+      "name": "Liam Doyle",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 55,
+      "rank": 48,
+      "movement": 7,
+      "previousOrganizationRank": 6,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 80,
+      "newDD": 79,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06o01",
+      "mlbamId": 807083,
+      "name": "Nathan Flewelling",
+      "organization": "Flying Squirrels",
+      "previousRank": 45,
+      "rank": 49,
+      "movement": -4,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 56,
+      "newDD": 56,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06kk6",
+      "mlbamId": 815785,
+      "name": "Braylon Doughty",
+      "organization": "Young Guns",
+      "previousRank": 51,
+      "rank": 50,
+      "movement": 1,
+      "previousOrganizationRank": 5,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 81,
+      "newDD": 81,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066sx",
+      "mlbamId": 806071,
+      "name": "Jonny Farmelo",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 50,
+      "rank": 51,
+      "movement": -1,
+      "previousOrganizationRank": 4,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 66,
+      "newDD": 65,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rvt",
+      "mlbamId": 804560,
+      "name": "Charles Davalan",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 44,
+      "rank": 52,
+      "movement": -8,
+      "previousOrganizationRank": 3,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -7,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 54,
+      "newDD": 54,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05ycl",
+      "mlbamId": 805809,
+      "name": "Travis Sykora",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 48,
+      "rank": 53,
+      "movement": -5,
+      "previousOrganizationRank": 4,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 57,
+      "newDD": 57,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06cqi",
+      "mlbamId": 815843,
+      "name": "Josh Hammond",
+      "organization": "Young Guns",
+      "previousRank": 54,
+      "rank": 54,
+      "movement": 0,
+      "previousOrganizationRank": 6,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 64,
+      "newDD": 63,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ujt",
+      "mlbamId": 805906,
+      "name": "Gage Wood",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 56,
+      "rank": 55,
+      "movement": 1,
+      "previousOrganizationRank": 5,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 77,
+      "newDD": 76,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06y9r",
+      "mlbamId": 828685,
+      "name": "Taitn Gray",
+      "organization": "Shea Stadiums",
+      "previousRank": 57,
+      "rank": 56,
+      "movement": 1,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 71,
+      "newDD": 70,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06utg",
+      "mlbamId": 828076,
+      "name": "Dax Kilby",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 53,
+      "rank": 57,
+      "movement": -4,
+      "previousOrganizationRank": 5,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 61,
+      "newDD": 60,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062e0",
+      "mlbamId": 807284,
+      "name": "Cam Caminiti",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 58,
+      "rank": 58,
+      "movement": 0,
+      "previousOrganizationRank": 8,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 70,
+      "newDD": 69,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06cq7",
+      "mlbamId": 814409,
+      "name": "Seaver King",
+      "organization": "Flying Squirrels",
+      "previousRank": 60,
+      "rank": 59,
+      "movement": 1,
+      "previousOrganizationRank": 8,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 75,
+      "newDD": 74,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c5r",
+      "mlbamId": 805207,
+      "name": "Caden Bodine",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 62,
+      "rank": 60,
+      "movement": 2,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 83,
+      "newDD": 84,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06yyn",
+      "mlbamId": 829398,
+      "name": "Franklin Primera",
+      "organization": "Shea Stadiums",
+      "previousRank": 61,
+      "rank": 61,
+      "movement": 0,
+      "previousOrganizationRank": 9,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 72,
+      "newDD": 71,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06y0k",
+      "mlbamId": 827408,
+      "name": "Ramon Marquez",
+      "organization": "Shea Stadiums",
+      "previousRank": 59,
+      "rank": 62,
+      "movement": -3,
+      "previousOrganizationRank": 8,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 69,
+      "newDD": 68,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mff",
+      "mlbamId": 821100,
+      "name": "Justin Gonzales",
+      "organization": "TheMissingSox",
+      "previousRank": 65,
+      "rank": 63,
+      "movement": 2,
+      "previousOrganizationRank": 6,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 78,
+      "newDD": 77,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ktt",
+      "mlbamId": 701364,
+      "name": "Jamie Arnold",
+      "organization": "Young Guns",
+      "previousRank": 64,
+      "rank": 64,
+      "movement": 0,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 73,
+      "newDD": 72,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06icx",
+      "mlbamId": 803285,
+      "name": "Tyler Bremner",
+      "organization": "Island",
+      "previousRank": 66,
+      "rank": 65,
+      "movement": 1,
+      "previousOrganizationRank": 1,
+      "organizationRank": 1,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 91,
+      "newDD": 93,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06yjx",
+      "mlbamId": 815119,
+      "name": "Tanner Franklin",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 76,
+      "rank": 66,
+      "movement": 10,
+      "previousOrganizationRank": 6,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": 9,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 95,
+      "newDD": 80,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06kjz",
+      "mlbamId": 815792,
+      "name": "Chase Harlan",
+      "organization": "TheMissingSox",
+      "previousRank": 67,
+      "rank": 67,
+      "movement": 0,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 74,
+      "newDD": 73,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06alr",
+      "mlbamId": 815816,
+      "name": "Brady Ebel",
+      "organization": "TheMissingSox",
+      "previousRank": 68,
+      "rank": 68,
+      "movement": 0,
+      "previousOrganizationRank": 8,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 85,
+      "newDD": 87,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qhh",
+      "mlbamId": 829039,
+      "name": "Dorian Soto",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 226,
+      "rank": 69,
+      "movement": 157,
+      "previousOrganizationRank": 19,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 157,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 13,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 499,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06z0x",
+      "mlbamId": 827267,
+      "name": "Caden Hunter",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 70,
+      "rank": 70,
+      "movement": 0,
+      "previousOrganizationRank": 10,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 87,
+      "newDD": 88,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06nln",
+      "mlbamId": 821150,
+      "name": "Enddy Azocar",
+      "organization": "TheMissingSox",
+      "previousRank": 71,
+      "rank": 71,
+      "movement": 0,
+      "previousOrganizationRank": 9,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 86,
+      "newDD": 85,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066lf",
+      "mlbamId": 804858,
+      "name": "Bryan Rincon",
+      "organization": "Shea Stadiums",
+      "previousRank": 69,
+      "rank": 72,
+      "movement": -3,
+      "previousOrganizationRank": 10,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 84,
+      "newDD": 86,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rq4",
+      "mlbamId": 825484,
+      "name": "Alexander Frias",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 72,
+      "rank": 73,
+      "movement": -1,
+      "previousOrganizationRank": 5,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 92,
+      "newDD": 94,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c0z",
+      "mlbamId": 805127,
+      "name": "Devin Taylor",
+      "organization": "Sodo Mojo",
+      "previousRank": 75,
+      "rank": 74,
+      "movement": 1,
+      "previousOrganizationRank": 4,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 103,
+      "newDD": 107,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06yd4",
+      "mlbamId": 829741,
+      "name": "Sebastian Dos Santos",
+      "organization": "TheMissingSox",
+      "previousRank": 73,
+      "rank": 75,
+      "movement": -2,
+      "previousOrganizationRank": 10,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 88,
+      "newDD": 89,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06kkf",
+      "mlbamId": 815520,
+      "name": "Braylon Payne",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 49,
+      "rank": 76,
+      "movement": -27,
+      "previousOrganizationRank": 3,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": -25,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 65,
+      "newDD": 91,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-061rf",
+      "mlbamId": 800305,
+      "name": "Jesus Baez",
+      "organization": "TheMissingSox",
+      "previousRank": 74,
+      "rank": 77,
+      "movement": -3,
+      "previousOrganizationRank": 11,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 90,
+      "newDD": 92,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05mx9",
+      "mlbamId": 806958,
+      "name": "Felnin Celesten",
+      "organization": "Shea Stadiums",
+      "previousRank": 86,
+      "rank": 78,
+      "movement": 8,
+      "previousOrganizationRank": 11,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 123,
+      "newDD": 124,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06kui",
+      "mlbamId": 821041,
+      "name": "Roldy Brito",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 78,
+      "rank": 79,
+      "movement": -1,
+      "previousOrganizationRank": 11,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 111,
+      "newDD": 114,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mvg",
+      "mlbamId": 809092,
+      "name": "Murf Gray",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 77,
+      "rank": 80,
+      "movement": -3,
+      "previousOrganizationRank": 2,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 93,
+      "newDD": 95,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06f1j",
+      "mlbamId": 807291,
+      "name": "Caden Scarborough",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 83,
+      "rank": 81,
+      "movement": 2,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 4,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 121,
+      "newDD": 121,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rre",
+      "mlbamId": 804530,
+      "name": "Joseph Dzierwa",
+      "organization": "Young Guns",
+      "previousRank": 84,
+      "rank": 82,
+      "movement": 2,
+      "previousOrganizationRank": 9,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 113,
+      "newDD": 115,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06n3o",
+      "mlbamId": 803516,
+      "name": "Johnny King",
+      "organization": "Flying Squirrels",
+      "previousRank": 81,
+      "rank": 83,
+      "movement": -2,
+      "previousOrganizationRank": 10,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 105,
+      "newDD": 109,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06yk0",
+      "mlbamId": 828148,
+      "name": "Conor Essenburg",
+      "organization": "Flying Squirrels",
+      "previousRank": 80,
+      "rank": 84,
+      "movement": -4,
+      "previousOrganizationRank": 9,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 99,
+      "newDD": 103,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06k7t",
+      "mlbamId": 702652,
+      "name": "Andrew Fischer",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 90,
+      "rank": 85,
+      "movement": 5,
+      "previousOrganizationRank": 9,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 8,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 114,
+      "newDD": 104,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06kxc",
+      "mlbamId": 702539,
+      "name": "Zach Root",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 85,
+      "rank": 86,
+      "movement": -1,
+      "previousOrganizationRank": 6,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 109,
+      "newDD": 112,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05r64",
+      "mlbamId": 699073,
+      "name": "Thayron Liranzo",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 228,
+      "rank": 87,
+      "movement": 141,
+      "previousOrganizationRank": 20,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": 138,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 11,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06kke",
+      "mlbamId": 815789,
+      "name": "David Shields",
+      "organization": "Young Guns",
+      "previousRank": 82,
+      "rank": 88,
+      "movement": -6,
+      "previousOrganizationRank": 8,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 101,
+      "newDD": 105,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-060ue",
+      "mlbamId": 695558,
+      "name": "Jonathan Santucci",
+      "organization": "TheMissingSox",
+      "previousRank": 88,
+      "rank": 89,
+      "movement": -1,
+      "previousOrganizationRank": 12,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 110,
+      "newDD": 113,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-072hk",
+      "mlbamId": 835022,
+      "name": "Ricki Moneys",
+      "organization": "Flying Squirrels",
+      "previousRank": 87,
+      "rank": 90,
+      "movement": -3,
+      "previousOrganizationRank": 11,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 104,
+      "newDD": 108,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06hsz",
+      "mlbamId": 808535,
+      "name": "John Gil",
+      "organization": "Flying Squirrels",
+      "previousRank": 106,
+      "rank": 91,
+      "movement": 15,
+      "previousOrganizationRank": 14,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": 16,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 150,
+      "newDD": 122,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06k81",
+      "mlbamId": 821107,
+      "name": "Yairo Padilla",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 89,
+      "rank": 92,
+      "movement": -3,
+      "previousOrganizationRank": 8,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 107,
+      "newDD": 111,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qwv",
+      "mlbamId": 823807,
+      "name": "Kane Kepley",
+      "organization": "Young Guns",
+      "previousRank": 92,
+      "rank": 93,
+      "movement": -1,
+      "previousOrganizationRank": 10,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 126,
+      "newDD": 126,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c10",
+      "mlbamId": 702610,
+      "name": "Ike Irish",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 79,
+      "rank": 94,
+      "movement": -15,
+      "previousOrganizationRank": 7,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": -14,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 108,
+      "newDD": 134,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c1j",
+      "mlbamId": 703448,
+      "name": "Cam Cannarella",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 100,
+      "rank": 95,
+      "movement": 5,
+      "previousOrganizationRank": 10,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 8,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 152,
+      "newDD": 137,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06kkn",
+      "mlbamId": 821692,
+      "name": "Cristian Arguelles",
+      "organization": "Shea Stadiums",
+      "previousRank": 95,
+      "rank": 96,
+      "movement": -1,
+      "previousOrganizationRank": 12,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 127,
+      "newDD": 127,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06m0g",
+      "mlbamId": 829033,
+      "name": "Elian Pena",
+      "organization": "Shea Stadiums",
+      "previousRank": 110,
+      "rank": 97,
+      "movement": 13,
+      "previousOrganizationRank": 13,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 16,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 165,
+      "newDD": 175,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rw2",
+      "mlbamId": 829162,
+      "name": "Steele Hall",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 97,
+      "rank": 98,
+      "movement": -1,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 122,
+      "newDD": 123,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-072p5",
+      "mlbamId": 837522,
+      "name": "Albert Fermin",
+      "organization": "Shea Stadiums",
+      "previousRank": 118,
+      "rank": 99,
+      "movement": 19,
+      "previousOrganizationRank": 14,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 22,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 169,
+      "newDD": 131,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06roe",
+      "mlbamId": 804467,
+      "name": "Patrick Forbes",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 98,
+      "rank": 100,
+      "movement": -2,
+      "previousOrganizationRank": 8,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 145,
+      "newDD": 149,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06pll",
+      "mlbamId": 828255,
+      "name": "Ethan Conrad",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 101,
+      "rank": 101,
+      "movement": 0,
+      "previousOrganizationRank": 9,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": -8,
+        "weightAndCoverageMethod": 8,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 146,
+      "newDD": 161,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-072jh",
+      "mlbamId": 836603,
+      "name": "Samil Serrano",
+      "organization": "Shea Stadiums",
+      "previousRank": 130,
+      "rank": 102,
+      "movement": 28,
+      "previousOrganizationRank": 18,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": 33,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 4,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 180,
+      "newDD": 130,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mhy",
+      "mlbamId": 703680,
+      "name": "Brandon Compton",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 99,
+      "rank": 103,
+      "movement": -4,
+      "previousOrganizationRank": 3,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 131,
+      "newDD": 132,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-077c6",
+      "mlbamId": 807061,
+      "name": "Carter Beck",
+      "organization": "Flying Squirrels",
+      "previousRank": 132,
+      "rank": 104,
+      "movement": 28,
+      "previousOrganizationRank": 17,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": 33,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 4,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 182,
+      "newDD": 133,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06cmf",
+      "mlbamId": 702491,
+      "name": "Mitch Voit",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 103,
+      "rank": 105,
+      "movement": -2,
+      "previousOrganizationRank": 8,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 141,
+      "newDD": 146,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mcc",
+      "mlbamId": 823369,
+      "name": "Yhoiker Fajardo",
+      "organization": "TheMissingSox",
+      "previousRank": 102,
+      "rank": 106,
+      "movement": -4,
+      "previousOrganizationRank": 13,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 132,
+      "newDD": 135,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062h4",
+      "mlbamId": 801739,
+      "name": "Carlos Lagrange",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 107,
+      "rank": 107,
+      "movement": 0,
+      "previousOrganizationRank": 11,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 147,
+      "newDD": 150,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05yix",
+      "mlbamId": 702693,
+      "name": "Jaison Chourio",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 93,
+      "rank": 108,
+      "movement": -15,
+      "previousOrganizationRank": 8,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": -17,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 129,
+      "newDD": 162,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06r8g",
+      "mlbamId": 815195,
+      "name": "Wilder Dalis",
+      "organization": "Flying Squirrels",
+      "previousRank": 104,
+      "rank": 109,
+      "movement": -5,
+      "previousOrganizationRank": 13,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 134,
+      "newDD": 138,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06cmi",
+      "mlbamId": 805706,
+      "name": "AJ Russell",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 108,
+      "rank": 110,
+      "movement": -2,
+      "previousOrganizationRank": 10,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 138,
+      "newDD": 140,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05u2p",
+      "mlbamId": 694393,
+      "name": "Jaxon Wiggins",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 105,
+      "rank": 111,
+      "movement": -6,
+      "previousOrganizationRank": 9,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 144,
+      "newDD": 155,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ool",
+      "mlbamId": 689196,
+      "name": "Owen Ayers",
+      "organization": "Shea Stadiums",
+      "previousRank": 137,
+      "rank": 112,
+      "movement": 25,
+      "previousOrganizationRank": 21,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": 29,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 6,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 205,
+      "newDD": 153,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06r5o",
+      "mlbamId": 829073,
+      "name": "Brailyn Antunez",
+      "organization": "Flying Squirrels",
+      "previousRank": 94,
+      "rank": 113,
+      "movement": -19,
+      "previousOrganizationRank": 12,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": -13,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 120,
+      "newDD": 143,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-071wa",
+      "mlbamId": 836583,
+      "name": "Wandy Asigen",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 109,
+      "rank": 114,
+      "movement": -5,
+      "previousOrganizationRank": 9,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": -7,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 155,
+      "newDD": 170,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-067z9",
+      "mlbamId": 815617,
+      "name": "Kayson Cunningham",
+      "organization": "Sodo Mojo",
+      "previousRank": 112,
+      "rank": 115,
+      "movement": -3,
+      "previousOrganizationRank": 5,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 142,
+      "newDD": 147,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066ir",
+      "mlbamId": 696486,
+      "name": "James Tibbs III",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 127,
+      "rank": 116,
+      "movement": 11,
+      "previousOrganizationRank": 10,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 12,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 190,
+      "newDD": 195,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06r9y",
+      "mlbamId": 829094,
+      "name": "Sadbiel Delzine",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 126,
+      "rank": 117,
+      "movement": 9,
+      "previousOrganizationRank": 12,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": 14,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 171,
+      "newDD": 148,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mnl",
+      "mlbamId": 815608,
+      "name": "Wyatt Sanford",
+      "organization": "TheMissingSox",
+      "previousRank": 114,
+      "rank": 118,
+      "movement": -4,
+      "previousOrganizationRank": 14,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 148,
+      "newDD": 151,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rrl",
+      "mlbamId": 804981,
+      "name": "Riley Quick",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 115,
+      "rank": 119,
+      "movement": -4,
+      "previousOrganizationRank": 12,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 159,
+      "newDD": 166,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-076rp",
+      "mlbamId": 829769,
+      "name": "Yostin Pena",
+      "organization": "Shea Stadiums",
+      "previousRank": 131,
+      "rank": 120,
+      "movement": 11,
+      "previousOrganizationRank": 19,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": 16,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 181,
+      "newDD": 152,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06582",
+      "mlbamId": 702726,
+      "name": "Luke Adams",
+      "organization": "Shea Stadiums",
+      "previousRank": 147,
+      "rank": 121,
+      "movement": 26,
+      "previousOrganizationRank": 23,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": 22,
+        "weightAndCoverageMethod": 4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 4,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 233,
+      "newDD": 191,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-067xg",
+      "mlbamId": 804526,
+      "name": "Nolan Perry",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 119,
+      "rank": 122,
+      "movement": -3,
+      "previousOrganizationRank": 5,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 175,
+      "newDD": 185,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066mk",
+      "mlbamId": 806988,
+      "name": "Welbyn Francisca",
+      "organization": "Flying Squirrels",
+      "previousRank": 111,
+      "rank": 123,
+      "movement": -12,
+      "previousOrganizationRank": 15,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": -7,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 156,
+      "newDD": 157,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ybd",
+      "mlbamId": 828137,
+      "name": "Miguel Sime",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 116,
+      "rank": 124,
+      "movement": -8,
+      "previousOrganizationRank": 4,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 157,
+      "newDD": 158,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06icj",
+      "mlbamId": 815931,
+      "name": "Yolfran Castillo",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 125,
+      "rank": 125,
+      "movement": 0,
+      "previousOrganizationRank": 14,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 201,
+      "newDD": 208,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06o03",
+      "mlbamId": 811666,
+      "name": "Daniel Eagen",
+      "organization": "Island",
+      "previousRank": 117,
+      "rank": 126,
+      "movement": -9,
+      "previousOrganizationRank": 3,
+      "organizationRank": 2,
+      "attribution": {
+        "sourceData": -4,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 162,
+      "newDD": 171,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06o8q",
+      "mlbamId": 826723,
+      "name": "Ronny Cruz",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 120,
+      "rank": 127,
+      "movement": -7,
+      "previousOrganizationRank": 13,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -7,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 158,
+      "newDD": 164,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ms5",
+      "mlbamId": 804817,
+      "name": "Kyson Witherspoon",
+      "organization": "Young Guns",
+      "previousRank": 96,
+      "rank": 128,
+      "movement": -32,
+      "previousOrganizationRank": 11,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": -37,
+        "weightAndCoverageMethod": 5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 135,
+      "newDD": 202,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c7b",
+      "mlbamId": 814450,
+      "name": "Wehiwa Aloy",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 129,
+      "rank": 129,
+      "movement": 0,
+      "previousOrganizationRank": 11,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 194,
+      "newDD": 201,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rw3",
+      "mlbamId": 828987,
+      "name": "Briggs McKenzie",
+      "organization": "Flying Squirrels",
+      "previousRank": 133,
+      "rank": 130,
+      "movement": 3,
+      "previousOrganizationRank": 18,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": 10,
+        "weightAndCoverageMethod": -7,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 183,
+      "newDD": 168,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06zi7",
+      "mlbamId": 828824,
+      "name": "Josiah Ragsdale",
+      "organization": "Shea Stadiums",
+      "previousRank": 121,
+      "rank": 131,
+      "movement": -10,
+      "previousOrganizationRank": 15,
+      "organizationRank": 19,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": -7,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 167,
+      "newDD": 178,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062z7",
+      "mlbamId": 703596,
+      "name": "Karson Milbrandt",
+      "organization": "Island",
+      "previousRank": 91,
+      "rank": 132,
+      "movement": -41,
+      "previousOrganizationRank": 2,
+      "organizationRank": 3,
+      "attribution": {
+        "sourceData": -46,
+        "weightAndCoverageMethod": 5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 124,
+      "newDD": 238,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mps",
+      "mlbamId": 701339,
+      "name": "Marek Houston",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 152,
+      "rank": 133,
+      "movement": 19,
+      "previousOrganizationRank": 13,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": 16,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 262,
+      "newDD": 255,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ht3",
+      "mlbamId": 815298,
+      "name": "Jacob Bresnahan",
+      "organization": "Shea Stadiums",
+      "previousRank": 122,
+      "rank": 134,
+      "movement": -12,
+      "previousOrganizationRank": 16,
+      "organizationRank": 20,
+      "attribution": {
+        "sourceData": -4,
+        "weightAndCoverageMethod": -8,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -4,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 163,
+      "newDD": 173,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-07261",
+      "mlbamId": 836587,
+      "name": "Emanuel Luna",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 123,
+      "rank": 135,
+      "movement": -12,
+      "previousOrganizationRank": 11,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": -6,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 166,
+      "newDD": 176,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ibn",
+      "mlbamId": 815897,
+      "name": "Robert Arias",
+      "organization": "Flying Squirrels",
+      "previousRank": 113,
+      "rank": 136,
+      "movement": -23,
+      "previousOrganizationRank": 16,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": -17,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 143,
+      "newDD": 188,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06y9s",
+      "mlbamId": 828989,
+      "name": "Johnny Slawinski",
+      "organization": "Shea Stadiums",
+      "previousRank": 124,
+      "rank": 137,
+      "movement": -13,
+      "previousOrganizationRank": 17,
+      "organizationRank": 21,
+      "attribution": {
+        "sourceData": -7,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -4,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 168,
+      "newDD": 180,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mnh",
+      "mlbamId": 815598,
+      "name": "Dasan Hill",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 128,
+      "rank": 138,
+      "movement": -10,
+      "previousOrganizationRank": 12,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": -6,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 172,
+      "newDD": 183,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06onz",
+      "mlbamId": 701908,
+      "name": "David Hagaman",
+      "organization": "Island",
+      "previousRank": 138,
+      "rank": 139,
+      "movement": -1,
+      "previousOrganizationRank": 4,
+      "organizationRank": 4,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 192,
+      "newDD": 186,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qif",
+      "mlbamId": 700251,
+      "name": "Brandon Clarke",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 134,
+      "rank": 140,
+      "movement": -6,
+      "previousOrganizationRank": 6,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 184,
+      "newDD": 189,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-072hf",
+      "mlbamId": 836592,
+      "name": "Joniel Hernandez",
+      "organization": "TheMissingSox",
+      "previousRank": 140,
+      "rank": 141,
+      "movement": -1,
+      "previousOrganizationRank": 16,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 209,
+      "newDD": 215,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qp2",
+      "mlbamId": 827626,
+      "name": "Nate Payne",
+      "organization": "Shea Stadiums",
+      "previousRank": 142,
+      "rank": 142,
+      "movement": 0,
+      "previousOrganizationRank": 22,
+      "organizationRank": 22,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 202,
+      "newDD": 198,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qyu",
+      "mlbamId": 815818,
+      "name": "Gavin Fien",
+      "organization": "Flying Squirrels",
+      "previousRank": 151,
+      "rank": 143,
+      "movement": 8,
+      "previousOrganizationRank": 20,
+      "organizationRank": 19,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 7,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 240,
+      "newDD": 239,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066s4",
+      "mlbamId": 800540,
+      "name": "Hector Osorio",
+      "organization": "Flying Squirrels",
+      "previousRank": 139,
+      "rank": 144,
+      "movement": -5,
+      "previousOrganizationRank": 19,
+      "organizationRank": 20,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 193,
+      "newDD": 200,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mlb",
+      "mlbamId": 813536,
+      "name": "Juan Valera",
+      "organization": "Island",
+      "previousRank": 191,
+      "rank": 145,
+      "movement": 46,
+      "previousOrganizationRank": 10,
+      "organizationRank": 5,
+      "attribution": {
+        "sourceData": 46,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 5,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 358,
+      "newDD": 225,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06z9d",
+      "mlbamId": 828140,
+      "name": "Aidan West",
+      "organization": "TheMissingSox",
+      "previousRank": 136,
+      "rank": 146,
+      "movement": -10,
+      "previousOrganizationRank": 15,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": -5,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 189,
+      "newDD": 203,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05yd3",
+      "mlbamId": 702264,
+      "name": "Gavin Kilen",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 141,
+      "rank": 147,
+      "movement": -6,
+      "previousOrganizationRank": 13,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 196,
+      "newDD": 205,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06gjw",
+      "mlbamId": 811309,
+      "name": "Bishop Letson",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 156,
+      "rank": 148,
+      "movement": 8,
+      "previousOrganizationRank": 14,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 13,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 231,
+      "newDD": 206,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0620x",
+      "mlbamId": 800571,
+      "name": "Santiago Suarez",
+      "organization": "Young Guns",
+      "previousRank": 150,
+      "rank": 149,
+      "movement": 1,
+      "previousOrganizationRank": 13,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 234,
+      "newDD": 232,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0724a",
+      "mlbamId": 836585,
+      "name": "Angel Nunez Jr.",
+      "organization": "Sodo Mojo",
+      "previousRank": 154,
+      "rank": 150,
+      "movement": 4,
+      "previousOrganizationRank": 6,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": 10,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 226,
+      "newDD": 207,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062jb",
+      "mlbamId": 695501,
+      "name": "Blake Burke",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 144,
+      "rank": 151,
+      "movement": -7,
+      "previousOrganizationRank": 12,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 203,
+      "newDD": 210,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06alw",
+      "mlbamId": 815983,
+      "name": "Coy James",
+      "organization": "TheMissingSox",
+      "previousRank": 146,
+      "rank": 152,
+      "movement": -6,
+      "previousOrganizationRank": 18,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 208,
+      "newDD": 214,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06f1c",
+      "mlbamId": 811307,
+      "name": "Jack Wenninger",
+      "organization": "Shea Stadiums",
+      "previousRank": 135,
+      "rank": 153,
+      "movement": -18,
+      "previousOrganizationRank": 20,
+      "organizationRank": 23,
+      "attribution": {
+        "sourceData": -17,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 198,
+      "newDD": 237,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06nub",
+      "mlbamId": 701590,
+      "name": "Khal Stephen",
+      "organization": "Young Guns",
+      "previousRank": 161,
+      "rank": 154,
+      "movement": 7,
+      "previousOrganizationRank": 14,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 8,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 291,
+      "newDD": 287,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-071wb",
+      "mlbamId": 836584,
+      "name": "Johenssy Colome",
+      "organization": "TheMissingSox",
+      "previousRank": 178,
+      "rank": 155,
+      "movement": 23,
+      "previousOrganizationRank": 20,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": 27,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 283,
+      "newDD": 219,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-072ds",
+      "mlbamId": 836594,
+      "name": "Santiago Solarte",
+      "organization": "TheMissingSox",
+      "previousRank": 165,
+      "rank": 156,
+      "movement": 9,
+      "previousOrganizationRank": 19,
+      "organizationRank": 19,
+      "attribution": {
+        "sourceData": 12,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 256,
+      "newDD": 220,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qlr",
+      "mlbamId": 692238,
+      "name": "Parks Harber",
+      "organization": "Young Guns",
+      "previousRank": 148,
+      "rank": 157,
+      "movement": -9,
+      "previousOrganizationRank": 12,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": -6,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 212,
+      "newDD": 221,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ps4",
+      "mlbamId": 829038,
+      "name": "Cris Rodriguez",
+      "organization": "Island",
+      "previousRank": 149,
+      "rank": 158,
+      "movement": -9,
+      "previousOrganizationRank": 5,
+      "organizationRank": 6,
+      "attribution": {
+        "sourceData": -6,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 213,
+      "newDD": 222,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05u6g",
+      "mlbamId": 701328,
+      "name": "Jackson Ferris",
+      "organization": "Island",
+      "previousRank": 158,
+      "rank": 159,
+      "movement": -1,
+      "previousOrganizationRank": 6,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 255,
+      "newDD": 251,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06am1",
+      "mlbamId": 804995,
+      "name": "Henry Godbout",
+      "organization": "Young Guns",
+      "previousRank": 167,
+      "rank": 160,
+      "movement": 7,
+      "previousOrganizationRank": 15,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": 11,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 260,
+      "newDD": 224,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qra",
+      "mlbamId": 809343,
+      "name": "Bryce Mayer",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 182,
+      "rank": 161,
+      "movement": 21,
+      "previousOrganizationRank": 15,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": 25,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 292,
+      "newDD": 230,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0622o",
+      "mlbamId": 800208,
+      "name": "Axiel Plaz",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 169,
+      "rank": 162,
+      "movement": 7,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 6,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 281,
+      "newDD": 276,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-072pa",
+      "mlbamId": 836601,
+      "name": "Diego Frontado",
+      "organization": "Shea Stadiums",
+      "previousRank": 159,
+      "rank": 163,
+      "movement": -4,
+      "previousOrganizationRank": 24,
+      "organizationRank": 24,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 238,
+      "newDD": 235,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06alq",
+      "mlbamId": 815814,
+      "name": "Billy Carlson",
+      "organization": "Flying Squirrels",
+      "previousRank": 160,
+      "rank": 164,
+      "movement": -4,
+      "previousOrganizationRank": 22,
+      "organizationRank": 21,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 239,
+      "newDD": 236,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05jri",
+      "mlbamId": 691730,
+      "name": "Alejandro Rosario",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 209,
+      "rank": 165,
+      "movement": 44,
+      "previousOrganizationRank": 11,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 48,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 4,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 421,
+      "newDD": 241,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-060m8",
+      "mlbamId": 701388,
+      "name": "Jurrangelo Cijntje",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 176,
+      "rank": 166,
+      "movement": 10,
+      "previousOrganizationRank": 11,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 8,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 301,
+      "newDD": 303,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ahe",
+      "mlbamId": 694580,
+      "name": "Kemp Alderman",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 177,
+      "rank": 167,
+      "movement": 10,
+      "previousOrganizationRank": 10,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 8,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 314,
+      "newDD": 314,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06lp4",
+      "mlbamId": 824026,
+      "name": "Kash Mayfield",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 145,
+      "rank": 168,
+      "movement": -23,
+      "previousOrganizationRank": 13,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": -27,
+        "weightAndCoverageMethod": 4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 227,
+      "newDD": 310,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-064wj",
+      "mlbamId": 828244,
+      "name": "Kruz Schoolcraft",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 172,
+      "rank": 169,
+      "movement": 3,
+      "previousOrganizationRank": 15,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 298,
+      "newDD": 301,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ro7",
+      "mlbamId": 829052,
+      "name": "Breyson Guedez",
+      "organization": "Flying Squirrels",
+      "previousRank": 164,
+      "rank": 170,
+      "movement": -6,
+      "previousOrganizationRank": 24,
+      "organizationRank": 22,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 241,
+      "newDD": 262,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06se8",
+      "mlbamId": 828084,
+      "name": "Daniel Pierce",
+      "organization": "Flying Squirrels",
+      "previousRank": 170,
+      "rank": 171,
+      "movement": -1,
+      "previousOrganizationRank": 25,
+      "organizationRank": 23,
+      "attribution": {
+        "sourceData": 5,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 267,
+      "newDD": 263,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06se7",
+      "mlbamId": 822676,
+      "name": "Alex Lodise",
+      "organization": "Flying Squirrels",
+      "previousRank": 157,
+      "rank": 172,
+      "movement": -15,
+      "previousOrganizationRank": 21,
+      "organizationRank": 24,
+      "attribution": {
+        "sourceData": -9,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 232,
+      "newDD": 265,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ftt",
+      "mlbamId": 806224,
+      "name": "Brady Smith",
+      "organization": "Flying Squirrels",
+      "previousRank": 173,
+      "rank": 173,
+      "movement": 0,
+      "previousOrganizationRank": 26,
+      "organizationRank": 25,
+      "attribution": {
+        "sourceData": 6,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 273,
+      "newDD": 267,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06vxu",
+      "mlbamId": 831384,
+      "name": "Josh Owens",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 174,
+      "rank": 174,
+      "movement": 0,
+      "previousOrganizationRank": 8,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 6,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 276,
+      "newDD": 269,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05rhb",
+      "mlbamId": 694230,
+      "name": "Hendry Mendez",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 175,
+      "rank": 175,
+      "movement": 0,
+      "previousOrganizationRank": 9,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": 6,
+        "weightAndCoverageMethod": -6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 277,
+      "newDD": 270,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06kza",
+      "mlbamId": 703610,
+      "name": "Justin Lamkin",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 179,
+      "rank": 176,
+      "movement": 3,
+      "previousOrganizationRank": 16,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 8,
+        "weightAndCoverageMethod": -5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 284,
+      "newDD": 279,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rvw",
+      "mlbamId": 829076,
+      "name": "Jhomnardo Reyes",
+      "organization": "Flying Squirrels",
+      "previousRank": 163,
+      "rank": 177,
+      "movement": -14,
+      "previousOrganizationRank": 23,
+      "organizationRank": 26,
+      "attribution": {
+        "sourceData": -10,
+        "weightAndCoverageMethod": -4,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 253,
+      "newDD": 280,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rgh",
+      "mlbamId": 829074,
+      "name": "Kevin Defrank",
+      "organization": "TheMissingSox",
+      "previousRank": 181,
+      "rank": 178,
+      "movement": 3,
+      "previousOrganizationRank": 21,
+      "organizationRank": 20,
+      "attribution": {
+        "sourceData": 5,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 290,
+      "newDD": 286,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-060la",
+      "mlbamId": 702518,
+      "name": "Jett Williams",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 153,
+      "rank": 179,
+      "movement": -26,
+      "previousOrganizationRank": 10,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": -24,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 221,
+      "newDD": 289,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0630n",
+      "mlbamId": 800406,
+      "name": "Aron Estrada",
+      "organization": "Island",
+      "previousRank": 166,
+      "rank": 180,
+      "movement": -14,
+      "previousOrganizationRank": 7,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": -12,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 259,
+      "newDD": 290,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-067zb",
+      "mlbamId": 702593,
+      "name": "Jace LaViolette",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 183,
+      "rank": 181,
+      "movement": 2,
+      "previousOrganizationRank": 16,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": 4,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 296,
+      "newDD": 293,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06op3",
+      "mlbamId": 827734,
+      "name": "Wei-En Lin",
+      "organization": "Shea Stadiums",
+      "previousRank": 168,
+      "rank": 182,
+      "movement": -14,
+      "previousOrganizationRank": 25,
+      "organizationRank": 25,
+      "attribution": {
+        "sourceData": -19,
+        "weightAndCoverageMethod": 5,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 289,
+      "newDD": 361,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06zql",
+      "mlbamId": 821648,
+      "name": "Wilberson De Pena",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 155,
+      "rank": 183,
+      "movement": -28,
+      "previousOrganizationRank": 14,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": -25,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 228,
+      "newDD": 297,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05jre",
+      "mlbamId": 690961,
+      "name": "Enrique Bradfield Jr.",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 184,
+      "rank": 184,
+      "movement": 0,
+      "previousOrganizationRank": 12,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06yjs",
+      "mlbamId": 703676,
+      "name": "Ethan Frey",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 185,
+      "rank": 185,
+      "movement": 0,
+      "previousOrganizationRank": 13,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 305,
+      "newDD": 306,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-07248",
+      "mlbamId": 836590,
+      "name": "Victor Valdez",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 186,
+      "rank": 186,
+      "movement": 0,
+      "previousOrganizationRank": 16,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 310,
+      "newDD": 309,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066az",
+      "mlbamId": 703445,
+      "name": "Adam Serwinowski",
+      "organization": "Island",
+      "previousRank": 187,
+      "rank": 187,
+      "movement": 0,
+      "previousOrganizationRank": 8,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 316,
+      "newDD": 318,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-064o6",
+      "mlbamId": 804541,
+      "name": "Gary Gill Hill",
+      "organization": "Sodo Mojo",
+      "previousRank": 188,
+      "rank": 188,
+      "movement": 0,
+      "previousOrganizationRank": 7,
+      "organizationRank": 7,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qwt",
+      "mlbamId": 800624,
+      "name": "Ben Jacobs",
+      "organization": "Flying Squirrels",
+      "previousRank": 180,
+      "rank": 189,
+      "movement": -9,
+      "previousOrganizationRank": 27,
+      "organizationRank": 27,
+      "attribution": {
+        "sourceData": -6,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 287,
+      "newDD": 322,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06hwt",
+      "mlbamId": 702650,
+      "name": "Michael Forret",
+      "organization": "TheMissingSox",
+      "previousRank": 143,
+      "rank": 190,
+      "movement": -47,
+      "previousOrganizationRank": 17,
+      "organizationRank": 21,
+      "attribution": {
+        "sourceData": -53,
+        "weightAndCoverageMethod": 6,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -5,
+        "weightAndCoverageMethod": 1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 217,
+      "newDD": 401,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05yib",
+      "mlbamId": 703185,
+      "name": "Nelson Rada",
+      "organization": "Island",
+      "previousRank": 189,
+      "rank": 191,
+      "movement": -2,
+      "previousOrganizationRank": 9,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 322,
+      "newDD": 326,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06krw",
+      "mlbamId": 803244,
+      "name": "Eliazar Dishmey",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 202,
+      "rank": 192,
+      "movement": 10,
+      "previousOrganizationRank": 15,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 13,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 398,
+      "newDD": 332,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06dmp",
+      "mlbamId": 801194,
+      "name": "Max Anderson",
+      "organization": "Young Guns",
+      "previousRank": 192,
+      "rank": 193,
+      "movement": -1,
+      "previousOrganizationRank": 16,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 340,
+      "newDD": 336,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066iq",
+      "mlbamId": 696292,
+      "name": "Ben Hess",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 190,
+      "rank": 194,
+      "movement": -4,
+      "previousOrganizationRank": 14,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 331,
+      "newDD": 341,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-066me",
+      "mlbamId": 806994,
+      "name": "Luis Guanipa",
+      "organization": "Flying Squirrels",
+      "previousRank": 194,
+      "rank": 195,
+      "movement": -1,
+      "previousOrganizationRank": 29,
+      "organizationRank": 28,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06625",
+      "mlbamId": 806959,
+      "name": "Joendry Vargas",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 196,
+      "rank": 196,
+      "movement": 0,
+      "previousOrganizationRank": 15,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c3v",
+      "mlbamId": 800393,
+      "name": "Yeremy Cabrera",
+      "organization": "Flying Squirrels",
+      "previousRank": 193,
+      "rank": 197,
+      "movement": -4,
+      "previousOrganizationRank": 28,
+      "organizationRank": 29,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 343,
+      "newDD": 363,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06r9b",
+      "mlbamId": 829059,
+      "name": "Johan De Los Santos",
+      "organization": "TheMissingSox",
+      "previousRank": 195,
+      "rank": 198,
+      "movement": -3,
+      "previousOrganizationRank": 22,
+      "organizationRank": 22,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 353,
+      "newDD": 369,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05yff",
+      "mlbamId": 701337,
+      "name": "Ethan Petry",
+      "organization": "Flying Squirrels",
+      "previousRank": 197,
+      "rank": 199,
+      "movement": -2,
+      "previousOrganizationRank": 30,
+      "organizationRank": 30,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 362,
+      "newDD": 375,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06fus",
+      "mlbamId": 806221,
+      "name": "Easton Shelton",
+      "organization": "Young Guns",
+      "previousRank": 198,
+      "rank": 200,
+      "movement": -2,
+      "previousOrganizationRank": 17,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qr6",
+      "mlbamId": 825582,
+      "name": "Nate George",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 171,
+      "rank": 201,
+      "movement": -30,
+      "previousOrganizationRank": 15,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": -28,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 268,
+      "newDD": 377,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05wy1",
+      "mlbamId": 694966,
+      "name": "Brayden Taylor",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 224,
+      "rank": 202,
+      "movement": 22,
+      "previousOrganizationRank": 17,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": 25,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 497,
+      "newDD": 504,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06cql",
+      "mlbamId": 806077,
+      "name": "Kendall George",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 199,
+      "rank": 203,
+      "movement": -4,
+      "previousOrganizationRank": 16,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 382,
+      "newDD": 394,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06rgw",
+      "mlbamId": 825646,
+      "name": "Juan Sanchez",
+      "organization": "Young Guns",
+      "previousRank": 200,
+      "rank": 204,
+      "movement": -4,
+      "previousOrganizationRank": 18,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 386,
+      "newDD": 398,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06cgg",
+      "mlbamId": 701771,
+      "name": "Billy Amick",
+      "organization": "Sodo Mojo",
+      "previousRank": 204,
+      "rank": 205,
+      "movement": -1,
+      "previousOrganizationRank": 8,
+      "organizationRank": 8,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06o0e",
+      "mlbamId": 701392,
+      "name": "Marco Dinges",
+      "organization": "Island",
+      "previousRank": 201,
+      "rank": 206,
+      "movement": -5,
+      "previousOrganizationRank": 11,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 391,
+      "newDD": 408,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06fwm",
+      "mlbamId": 675085,
+      "name": "Jonathon Long",
+      "organization": "Young Guns",
+      "previousRank": 206,
+      "rank": 207,
+      "movement": -1,
+      "previousOrganizationRank": 19,
+      "organizationRank": 19,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0769m",
+      "mlbamId": 837864,
+      "name": "Leanders Matos",
+      "organization": "Shea Stadiums",
+      "previousRank": 214,
+      "rank": 208,
+      "movement": 6,
+      "previousOrganizationRank": 26,
+      "organizationRank": 26,
+      "attribution": {
+        "sourceData": 9,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 432,
+      "newDD": 414,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-07262",
+      "mlbamId": 836591,
+      "name": "Juan Rijo",
+      "organization": "Sodo Mojo",
+      "previousRank": 232,
+      "rank": 209,
+      "movement": 23,
+      "previousOrganizationRank": 12,
+      "organizationRank": 9,
+      "attribution": {
+        "sourceData": 26,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 496,
+      "newDD": 415,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06r2u",
+      "mlbamId": 808087,
+      "name": "Junior Sanchez",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 203,
+      "rank": 210,
+      "movement": -7,
+      "previousOrganizationRank": 17,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": -4,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 399,
+      "newDD": 416,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05yed",
+      "mlbamId": 800724,
+      "name": "Eric Bitonti",
+      "organization": "Island",
+      "previousRank": 205,
+      "rank": 211,
+      "movement": -6,
+      "previousOrganizationRank": 12,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": -3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 401,
+      "newDD": 417,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06l3m",
+      "mlbamId": 701480,
+      "name": "Bryce Cunningham",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 218,
+      "rank": 212,
+      "movement": 6,
+      "previousOrganizationRank": 17,
+      "organizationRank": 19,
+      "attribution": {
+        "sourceData": 9,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 447,
+      "newDD": 418,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-0737o",
+      "mlbamId": 837869,
+      "name": "Jarvis Gomez",
+      "organization": "TheMissingSox",
+      "previousRank": 208,
+      "rank": 213,
+      "movement": -5,
+      "previousOrganizationRank": 23,
+      "organizationRank": 23,
+      "attribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05rbd",
+      "mlbamId": 694211,
+      "name": "Manuel Pena",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 211,
+      "rank": 214,
+      "movement": -3,
+      "previousOrganizationRank": 18,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06akw",
+      "mlbamId": 808706,
+      "name": "Asbel Gonzalez",
+      "organization": "Sodo Mojo",
+      "previousRank": 213,
+      "rank": 215,
+      "movement": -2,
+      "previousOrganizationRank": 9,
+      "organizationRank": 10,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qxu",
+      "mlbamId": 821197,
+      "name": "Juan Martinez",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 215,
+      "rank": 216,
+      "movement": -1,
+      "previousOrganizationRank": 18,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mne",
+      "mlbamId": 815380,
+      "name": "Luke Dickerson",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 210,
+      "rank": 217,
+      "movement": -7,
+      "previousOrganizationRank": 17,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": -4,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 424,
+      "newDD": 438,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06c8x",
+      "mlbamId": 820827,
+      "name": "Luke Sinnard",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 216,
+      "rank": 218,
+      "movement": -2,
+      "previousOrganizationRank": 19,
+      "organizationRank": 19,
+      "attribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": 430,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mpr",
+      "mlbamId": 804911,
+      "name": "Brendan Summerhill",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 212,
+      "rank": 219,
+      "movement": -7,
+      "previousOrganizationRank": 16,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": -4,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 1,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 430,
+      "newDD": 442,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mio",
+      "mlbamId": 699314,
+      "name": "David Davalillo",
+      "organization": "Young Guns",
+      "previousRank": 219,
+      "rank": 220,
+      "movement": -1,
+      "previousOrganizationRank": 20,
+      "organizationRank": 20,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062pp",
+      "mlbamId": 800060,
+      "name": "Xavier Isaac",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 217,
+      "rank": 221,
+      "movement": -4,
+      "previousOrganizationRank": 19,
+      "organizationRank": 19,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 445,
+      "newDD": 453,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-074bt",
+      "mlbamId": 837878,
+      "name": "Ronald Cardozo",
+      "organization": "TheMissingSox",
+      "previousRank": 221,
+      "rank": 222,
+      "movement": -1,
+      "previousOrganizationRank": 24,
+      "organizationRank": 24,
+      "attribution": {
+        "sourceData": 2,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06hoc",
+      "mlbamId": 804558,
+      "name": "Raudi Rodriguez",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 162,
+      "rank": 223,
+      "movement": -61,
+      "previousOrganizationRank": 14,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": -58,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -2,
+        "weightAndCoverageMethod": -1,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 245,
+      "newDD": 456,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06423",
+      "mlbamId": 800169,
+      "name": "Aroon Escobar",
+      "organization": "Sodo Mojo",
+      "previousRank": 220,
+      "rank": 224,
+      "movement": -4,
+      "previousOrganizationRank": 10,
+      "organizationRank": 11,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 453,
+      "newDD": 461,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06gx3",
+      "mlbamId": 695766,
+      "name": "Mason Molina",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 225,
+      "rank": 225,
+      "movement": 0,
+      "previousOrganizationRank": 18,
+      "organizationRank": 20,
+      "attribution": {
+        "sourceData": 3,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": -2,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06r9r",
+      "mlbamId": 829716,
+      "name": "Darell Morel",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 222,
+      "rank": 226,
+      "movement": -4,
+      "previousOrganizationRank": 12,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 457,
+      "newDD": 465,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06ps3",
+      "mlbamId": 829045,
+      "name": "Yorger Bautista",
+      "organization": "Sodo Mojo",
+      "previousRank": 223,
+      "rank": 227,
+      "movement": -4,
+      "previousOrganizationRank": 11,
+      "organizationRank": 12,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": -3,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 459,
+      "newDD": 466,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06zrf",
+      "mlbamId": 809093,
+      "name": "Aidan Cremarosa",
+      "organization": "Yoho and a Bottle of Rum",
+      "previousRank": 227,
+      "rank": 228,
+      "movement": -1,
+      "previousOrganizationRank": 18,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": -1,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 466,
+      "newDD": 471,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06z3m",
+      "mlbamId": 805517,
+      "name": "Jackson Steensma",
+      "organization": "Young Guns",
+      "previousRank": 229,
+      "rank": 229,
+      "movement": 0,
+      "previousOrganizationRank": 21,
+      "organizationRank": 21,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05zq5",
+      "mlbamId": 805792,
+      "name": "Charlee Soto",
+      "organization": "Young Guns",
+      "previousRank": 230,
+      "rank": 230,
+      "movement": 0,
+      "previousOrganizationRank": 22,
+      "organizationRank": 22,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 483,
+      "newDD": 486,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05tdk",
+      "mlbamId": 702258,
+      "name": "Druw Jones",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 231,
+      "rank": 231,
+      "movement": 0,
+      "previousOrganizationRank": 21,
+      "organizationRank": 21,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05ge1",
+      "mlbamId": 691775,
+      "name": "Ryan Clifford",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 207,
+      "rank": 232,
+      "movement": -25,
+      "previousOrganizationRank": 17,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": -25,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": 413,
+      "newDD": 501,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05u9j",
+      "mlbamId": 691765,
+      "name": "Jackson Baumeister",
+      "organization": "Island",
+      "previousRank": 233,
+      "rank": 233,
+      "movement": 0,
+      "previousOrganizationRank": 13,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06f1o",
+      "mlbamId": 807314,
+      "name": "Trevor Harrison",
+      "organization": "Sodo Mojo",
+      "previousRank": 234,
+      "rank": 234,
+      "movement": 0,
+      "previousOrganizationRank": 13,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06r2s",
+      "mlbamId": 824765,
+      "name": "Michael Martinez",
+      "organization": "Flying Squirrels",
+      "previousRank": 235,
+      "rank": 235,
+      "movement": 0,
+      "previousOrganizationRank": 31,
+      "organizationRank": 31,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06y9v",
+      "mlbamId": 815829,
+      "name": "Ryan Mitchell",
+      "organization": "Young Guns",
+      "previousRank": 236,
+      "rank": 236,
+      "movement": 0,
+      "previousOrganizationRank": 23,
+      "organizationRank": 23,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qvl",
+      "mlbamId": 827474,
+      "name": "Corey Cousin",
+      "organization": "Flying Squirrels",
+      "previousRank": 237,
+      "rank": 237,
+      "movement": 0,
+      "previousOrganizationRank": 32,
+      "organizationRank": 32,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-061mj",
+      "mlbamId": 800419,
+      "name": "Jeral Perez",
+      "organization": "Island",
+      "previousRank": 238,
+      "rank": 238,
+      "movement": 0,
+      "previousOrganizationRank": 14,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05t9f",
+      "mlbamId": 695481,
+      "name": "Jay Allen",
+      "organization": "Island",
+      "previousRank": 239,
+      "rank": 239,
+      "movement": 0,
+      "previousOrganizationRank": 15,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05ubi",
+      "mlbamId": 694385,
+      "name": "Brock Wilken",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 240,
+      "rank": 240,
+      "movement": 0,
+      "previousOrganizationRank": 22,
+      "organizationRank": 22,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06mnk",
+      "mlbamId": 815653,
+      "name": "Tyson Lewis",
+      "organization": "Cafécitos de Spokane",
+      "previousRank": 241,
+      "rank": 241,
+      "movement": 0,
+      "previousOrganizationRank": 20,
+      "organizationRank": 20,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06qhe",
+      "mlbamId": 829053,
+      "name": "Diego Tornes",
+      "organization": "Flying Squirrels",
+      "previousRank": 242,
+      "rank": 242,
+      "movement": 0,
+      "previousOrganizationRank": 33,
+      "organizationRank": 33,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062cy",
+      "mlbamId": 815819,
+      "name": "Sean Gamble",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 243,
+      "rank": 243,
+      "movement": 0,
+      "previousOrganizationRank": 18,
+      "organizationRank": 18,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-068nf",
+      "mlbamId": 813429,
+      "name": "Lucas Ramirez",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 244,
+      "rank": 244,
+      "movement": 0,
+      "previousOrganizationRank": 19,
+      "organizationRank": 19,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062e5",
+      "mlbamId": 701689,
+      "name": "Vance Honeycutt",
+      "organization": "Sodo Mojo",
+      "previousRank": 245,
+      "rank": 245,
+      "movement": 0,
+      "previousOrganizationRank": 14,
+      "organizationRank": 14,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": 503,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05u1y",
+      "mlbamId": 702253,
+      "name": "Cam Collier",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 246,
+      "rank": 246,
+      "movement": 0,
+      "previousOrganizationRank": 20,
+      "organizationRank": 20,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06icc",
+      "mlbamId": 815924,
+      "name": "Eduardo Beltre",
+      "organization": "Flying Squirrels",
+      "previousRank": 247,
+      "rank": 247,
+      "movement": 0,
+      "previousOrganizationRank": 34,
+      "organizationRank": 34,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05jqh",
+      "mlbamId": 694358,
+      "name": "Tekoah Roby",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 248,
+      "rank": 248,
+      "movement": 0,
+      "previousOrganizationRank": 20,
+      "organizationRank": 20,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06o09",
+      "mlbamId": 807485,
+      "name": "Davian Garcia",
+      "organization": "How Lowe Can You Go?",
+      "previousRank": 249,
+      "rank": 249,
+      "movement": 0,
+      "previousOrganizationRank": 13,
+      "organizationRank": 13,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-062yr",
+      "mlbamId": 800611,
+      "name": "Noble Meyer",
+      "organization": "The Sandlot Sluggers",
+      "previousRank": 250,
+      "rank": 250,
+      "movement": 0,
+      "previousOrganizationRank": 23,
+      "organizationRank": 23,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05jpx",
+      "mlbamId": 693311,
+      "name": "Tink Hence",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 251,
+      "rank": 251,
+      "movement": 0,
+      "previousOrganizationRank": 21,
+      "organizationRank": 21,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05ybz",
+      "mlbamId": 701679,
+      "name": "Brody Brecht",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 252,
+      "rank": 252,
+      "movement": 0,
+      "previousOrganizationRank": 22,
+      "organizationRank": 22,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06r8u",
+      "mlbamId": 829679,
+      "name": "Shotaro Morii",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 253,
+      "rank": 253,
+      "movement": 0,
+      "previousOrganizationRank": 23,
+      "organizationRank": 23,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06iby",
+      "mlbamId": 815919,
+      "name": "Branneli Franco",
+      "organization": "Island",
+      "previousRank": 254,
+      "rank": 254,
+      "movement": 0,
+      "previousOrganizationRank": 16,
+      "organizationRank": 16,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-07249",
+      "mlbamId": 836586,
+      "name": "Jeancer Custodio",
+      "organization": "Sodo Mojo",
+      "previousRank": 255,
+      "rank": 255,
+      "movement": 0,
+      "previousOrganizationRank": 15,
+      "organizationRank": 15,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-070bu",
+      "mlbamId": 834620,
+      "name": "CJ Hughes",
+      "organization": "Miller & Miller LLP",
+      "previousRank": 256,
+      "rank": 256,
+      "movement": 0,
+      "previousOrganizationRank": 21,
+      "organizationRank": 21,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05yat",
+      "mlbamId": 815839,
+      "name": "Quentin Young",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 257,
+      "rank": 257,
+      "movement": 0,
+      "previousOrganizationRank": 24,
+      "organizationRank": 24,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06jfn",
+      "mlbamId": 821757,
+      "name": "Esteban Mejia",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 258,
+      "rank": 258,
+      "movement": 0,
+      "previousOrganizationRank": 25,
+      "organizationRank": 25,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-05uec",
+      "mlbamId": 692414,
+      "name": "Yoniel Curet",
+      "organization": "Island",
+      "previousRank": 259,
+      "rank": 259,
+      "movement": 0,
+      "previousOrganizationRank": 17,
+      "organizationRank": 17,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    },
+    {
+      "playerId": "fantrax-06f1q",
+      "mlbamId": 803291,
+      "name": "Christian Oppor",
+      "organization": "Ohtani and the Bums",
+      "previousRank": 260,
+      "rank": 260,
+      "movement": 0,
+      "previousOrganizationRank": 26,
+      "organizationRank": 26,
+      "attribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "organizationAttribution": {
+        "sourceData": 0,
+        "weightAndCoverageMethod": 0,
+        "eligibility": 0,
+        "independentScoutingReassessment": 0
+      },
+      "previousDD": null,
+      "newDD": null,
+      "independentScoutingReassessment": false
+    }
+  ],
+  "organizations": [
+    {
+      "organization": "Yoho and a Bottle of Rum",
+      "organizationId": "friedl-on-the-needle",
+      "previousRank": 1,
+      "rank": 1,
+      "previousIndex": 100,
+      "index": 100,
+      "eligibleCount": 18
+    },
+    {
+      "organization": "Ohtani and the Bums",
+      "organizationId": "ohtani-and-the-bums",
+      "previousRank": 2,
+      "rank": 2,
+      "previousIndex": 98.8,
+      "index": 99.7,
+      "eligibleCount": 26
+    },
+    {
+      "organization": "Shea Stadiums",
+      "organizationId": "shea-stadiums",
+      "previousRank": 3,
+      "rank": 3,
+      "previousIndex": 94.8,
+      "index": 93.7,
+      "eligibleCount": 26
+    },
+    {
+      "organization": "TheMissingSox",
+      "organizationId": "themissingsox",
+      "previousRank": 6,
+      "rank": 4,
+      "previousIndex": 91.5,
+      "index": 91.9,
+      "eligibleCount": 24
+    },
+    {
+      "organization": "Young Guns",
+      "organizationId": "young-guns",
+      "previousRank": 4,
+      "rank": 5,
+      "previousIndex": 93.1,
+      "index": 91.6,
+      "eligibleCount": 23
+    },
+    {
+      "organization": "Flying Squirrels",
+      "organizationId": "flying-squirrels",
+      "previousRank": 5,
+      "rank": 6,
+      "previousIndex": 92.7,
+      "index": 91.2,
+      "eligibleCount": 34
+    },
+    {
+      "organization": "Miller & Miller LLP",
+      "organizationId": "miller-miller-llp",
+      "previousRank": 7,
+      "rank": 7,
+      "previousIndex": 89.2,
+      "index": 87.6,
+      "eligibleCount": 21
+    },
+    {
+      "organization": "Cafécitos de Spokane",
+      "organizationId": "caf-citos-de-spokane",
+      "previousRank": 8,
+      "rank": 8,
+      "previousIndex": 85.9,
+      "index": 85.8,
+      "eligibleCount": 20
+    },
+    {
+      "organization": "The Sandlot Sluggers",
+      "organizationId": "the-sandlot-sluggers",
+      "previousRank": 9,
+      "rank": 9,
+      "previousIndex": 80.6,
+      "index": 81.3,
+      "eligibleCount": 23
+    },
+    {
+      "organization": "Sodo Mojo",
+      "organizationId": "sodo-mojo",
+      "previousRank": 10,
+      "rank": 10,
+      "previousIndex": 72.3,
+      "index": 70.7,
+      "eligibleCount": 15
+    },
+    {
+      "organization": "Island",
+      "organizationId": "epskenes-island",
+      "previousRank": 11,
+      "rank": 11,
+      "previousIndex": 57.7,
+      "index": 57,
+      "eligibleCount": 17
+    },
+    {
+      "organization": "How Lowe Can You Go?",
+      "organizationId": "how-lowe-can-you-go",
+      "previousRank": 12,
+      "rank": 12,
+      "previousIndex": 56.5,
+      "index": 53.8,
+      "eligibleCount": 13
+    }
+  ]
+}

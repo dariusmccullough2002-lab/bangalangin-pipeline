@@ -1,3 +1,4 @@
+import {installDraftCapital} from './draft-capital.js';
 import {currentEdition as refreshOwnership} from '/current-ownership.js';
 import {packageReview,renderReview} from './valuation-review.js';
 import {activateHeaderNavigation} from '/header-navigation.js';
@@ -13,7 +14,7 @@ for(const menu of menus){
 document.addEventListener('click',event=>{for(const menu of menus)if(!menu.contains(event.target))menu.open=false;});
 document.addEventListener('keydown',event=>{if(event.key==='Escape')for(const menu of menus)if(menu.open){menu.open=false;menu.querySelector('summary').focus();}});
 try{
- const [current,archive,players]=await Promise.all(['/data/editions/october-2026.json','/data/editions/august-2026.json','/data/players.json'].map(async path=>{const response=await fetch(path);if(!response.ok)throw Error('Profile search unavailable');return response.json();}));
+ const [current,archive,players]=await Promise.all(['/data/editions/december-2026.json','/data/editions/august-2026.json','/data/players.json'].map(async path=>{const response=await fetch(path);if(!response.ok)throw Error('Profile search unavailable');return response.json();}));
  const orgs=await fetch('/data/organizations.json').then(r=>r.json());activateHomeSearch(document,await refreshOwnership(current,orgs),archive,players,'/');
 }catch{
  const form=document.querySelector('#profile-search-form');
@@ -25,6 +26,7 @@ try{
 const textNode=(tag,className,text)=>{const node=document.createElement(tag);node.className=className;node.textContent=text;return node;};
 // The packed analyzer initializes asynchronously; do not observe missing asset nodes.
 await new Promise(resolve=>{if(document.body.dataset.ready==='true'){resolve();return;}const observer=new MutationObserver(()=>{if(document.body.dataset.ready==='true'){observer.disconnect();resolve();}});observer.observe(document.body,{attributes:true,attributeFilter:['data-ready']});});
+try{window.PipelineDraftCapital=await installDraftCapital(DATA,{rerender:()=>render()});}catch(error){console.warn('Draft capital research unavailable',error);}
 const outcomes=document.querySelector('.outcomes');
 const originalOutcomes=[...outcomes.children];
 const analysis=textNode('section','trade-analysis','');analysis.setAttribute('aria-label','Trade analysis');

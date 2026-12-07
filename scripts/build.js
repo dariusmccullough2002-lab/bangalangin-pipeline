@@ -22,6 +22,8 @@ const {integrateSafeguards}=await import('./integrate-model-safeguards.mjs');
 integrateSafeguards(join(output,'trade-analyzer-beta/index.html'));
 const {integrateStrategyValues}=await import('./integrate-strategy-values.mjs');
 integrateStrategyValues(join(output,'trade-analyzer-beta/index.html'));
+const {integrateDecemberResearch}=await import('./integrate-december-research.mjs');
+integrateDecemberResearch(join(output,'trade-analyzer-beta/index.html'));
 
 const {correctDraftRules}=await import('./correct-draft-rules.mjs');
 correctDraftRules(output);

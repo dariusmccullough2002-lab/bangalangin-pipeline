@@ -21,7 +21,7 @@ test('domestic class separates public-input ranks, actual MLB picks and missing 
 test('international profiles preserve uncertainty and never convert expected agreements to signings',()=>{
  assert.equal(intl.players.length,19);assert.equal(new Set(intl.players.map(p=>p.id)).size,19);
  assert.deepEqual(intl.players.map(p=>p.pipelineRank),Array.from({length:19},(_,i)=>i+1));
- for(const p of intl.players.filter(p=>p.classYear===2027)){assert.equal(p.classYear,2027);assert.equal(p.officialOrganization,null);assert.ok(p.expectedOrganization);assert.match(p.signingStatus,/not official/);assert.equal(p.consensusRank,null);assert.equal(p.actualFypdPick,null);assert.equal(p.scoutingParagraphs.length,4);assert.ok(p.research.asOf>=intl.researchAsOf&&p.research.asOf<=intl.asOf);assert.ok(p.research.coverage);assert.ok(p.research.verifiedContext);assert.ok(p.research.limitations);for(const id of p.research.sourceIds)assert.ok(p.sourceIds.includes(id));assert.ok(!('seasonStats'in p));}
+ for(const p of intl.players.filter(p=>p.classYear===2027)){assert.equal(p.classYear,2027);assert.equal(p.officialOrganization,null);assert.ok(p.expectedOrganization);assert.match(p.signingStatus,/not official/);assert.ok(Number.isInteger(p.consensusRank));assert.equal(p.sourceRanks.ddDecemberDomesticFypd,109);assert.equal(p.actualFypdPick,null);assert.equal(p.scoutingParagraphs.length,4);assert.ok(p.research.asOf>=intl.researchAsOf&&p.research.asOf<=intl.asOf);assert.ok(p.research.coverage);assert.ok(p.research.verifiedContext);assert.ok(p.research.limitations);for(const id of p.research.sourceIds)assert.ok(p.sourceIds.includes(id));assert.ok(!('seasonStats'in p));}
  assert.equal(intl.players[0].name,'Alfredo Sena');
 });
 test('new publication datasets have no strategy fields or private notes',()=>{
@@ -40,7 +40,7 @@ test('Wentz shares the existing AFL identity and has one draft search result',as
  const afl=JSON.parse(await readFile('data/afl/full-2026.json','utf8'));
  const [{profile},{},{buildProfileIndex,findProfiles}]=await Promise.all([import('../amateurs.js'),import('../afl-board.js'),import('../home-search.js')]);
  const p=draft.players.find(p=>p.id==='dalton-wentz'),a=afl.players.find(a=>a.mlbamId===p.mlbamId);
- assert.equal(a.route,'#draft-player/dalton-wentz');assert.equal(a.hasExistingProfile,true);assert.equal(p.sourceRanks.mlbDraft,165);assert.equal(p.consensusRank,null);
+ assert.equal(a.route,'#draft-player/dalton-wentz');assert.equal(a.hasExistingProfile,true);assert.equal(p.sourceRanks.mlbDraft,165);assert.ok(Number.isInteger(p.consensusRank));assert.equal(p.sourceRanks.ddDecemberDomesticFypd,109);
  const app={innerHTML:'',querySelector:()=>null,querySelectorAll:()=>[]};profile(app,draft,'draft',p.id);
  assert.doesNotMatch(app.innerHTML,/Open AFL Profile/);
  const {aflCard}=await import('../afl.js');assert.match(aflCard(p,null,afl),/data-afl-id="807275"/);

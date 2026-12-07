@@ -1,5 +1,5 @@
 const banners={
- league:{eyebrow:'BANGALANGIN PIPELINE / NOVEMBER 2026',title:'League Top 100'},
+ league:{eyebrow:'BANGALANGIN PIPELINE / DECEMBER 2026',title:'League Top 100'},
  draft:{eyebrow:'THE NEXT GENERATION / DOMESTIC DRAFT',title:'2026 Draft Rankings'},
  international:{eyebrow:'THE NEXT INTERNATIONAL CLASS',title:'J15 Candidates'},
  dsl:{eyebrow:'DOMINICAN SUMMER LEAGUE / 2026',title:'2026 DSL Rankings'},

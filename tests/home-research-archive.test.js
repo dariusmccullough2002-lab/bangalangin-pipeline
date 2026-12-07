@@ -8,9 +8,9 @@ test('Research showcase keeps three direct tools, a dominant featured card and t
  assert.ok(html.includes('research-card-featured'));assert.ok(html.includes('CBS+'));assert.equal((html.match(/<svg/g)??[]).length,3);
  const app=read('app.js');assert.ok(app.indexOf('${homeFeature(currentEdition,homeInputs)}${homeResearch()}<section class="home-organizations">')>0);assert.ok(app.includes('homeFeatureCleanup=activateHomeFeature(app,homeInputs)'));
 });
-test('Explore contains exactly the seven requested entries and Archive has four accessible tabs',()=>{
+test('Explore includes future draft research and the existing entries and Archive has four accessible tabs',()=>{
  const nav=read('index.html').split('<summary>Explore</summary>')[1].split('</details>')[0];
- assert.deepEqual([...nav.matchAll(/<a[^>]*>(.*?)<\/a>/g)].map(m=>m[1]),['Knocking on the Door','Trade Analyzer (Beta)','Mock Draft Room','Arizona Fall League','Winter Ball Watch','Power Translation Lab','Archive']);
+ assert.deepEqual([...nav.matchAll(/<a[^>]*>(.*?)<\/a>/g)].map(m=>m[1]),['Future Draft Research','Knocking on the Door','Trade Analyzer (Beta)','Mock Draft Room','Arizona Fall League','Winter Ball Watch','Power Translation Lab','Archive']);
  assert.ok(!nav.includes('<details'));const shell=archiveShell();assert.equal((shell.match(/role="tab"/g)??[]).length,4);assert.equal((shell.match(/role="tabpanel"/g)??[]).length,4);
  for(const t of archiveTabs){assert.equal(archiveTabForRoute(t.legacy),t.id);assert.equal(archiveTabForRoute('archive',t.id),t.id);assert.ok(shell.includes('aria-controls="archive-panel-'+t.id+'"'));}
  assert.equal(archiveTabForRoute('archive'),'august');assert.equal(archiveTabForRoute('player','jacob-reimer'),null);
