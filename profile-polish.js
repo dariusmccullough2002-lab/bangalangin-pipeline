@@ -68,7 +68,7 @@ export function activateEntryHistory(app){
   const row=data?.entries?.[location.hash.slice(1).split('/').slice(0,2).join('/')]??data?.entries?.[app.querySelector('.profile')?.dataset.checkpointRoute];
   const sidebar=app.querySelector('.profile aside');
   if(!row||!sidebar||sidebar.querySelector('.player-entry')||app.querySelector('h1')?.textContent.trim()!==row.name)return;
-  sidebar.insertAdjacentHTML('afterbegin',entryHistoryHtml(row));
+  sidebar.insertAdjacentHTML('afterbegin',sidebar.closest('[data-compact-profile]')?'<details class="profile-disclosure"><summary>Entry into pro baseball</summary>'+entryHistoryHtml(row)+'</details>':entryHistoryHtml(row));
  };
  const observer=new MutationObserver(()=>{if(pending)return;pending=true;queueMicrotask(()=>{pending=false;render();});});
  observer.observe(app,{childList:true,subtree:true});
@@ -114,7 +114,7 @@ export function organizeProfileSections(app){
  const doorView=door?ensure('knocking-on-door','Knocking on the Door'):null;
  if(door&&door.parentElement!==doorView)doorView.append(door);
  // Move the specific sections before wrapping the remaining scouting content.
- for(const node of [...app.querySelectorAll('.development-checkpoint')])if(node.parentElement!==development)development.append(node);
+ for(const node of [...app.querySelectorAll('.development-checkpoint, .development-material')])if(node.parentElement!==development)development.append(node);
  for(const node of [...app.querySelectorAll('.metricssection')])if(!node.closest('aside')&&node.parentElement!==performance)performance.append(node);
  if(outcomes)for(const node of [...app.querySelectorAll('.draft-outcomes')])if(node.parentElement!==outcomes)outcomes.append(node);
  if(history&&history.parentElement!==historyView)historyView.append(history);

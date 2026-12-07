@@ -1166,3 +1166,11 @@ input::placeholder,textarea::placeholder{text-transform:capitalize}
  .professional-agreement-pill{margin-left:30px}
 }
 @media(prefers-reduced-motion:no-preference){.professional-agreement{animation:agreement-appear .25s ease-out}@keyframes agreement-appear{from{opacity:.5;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}}
+
+/* Compact professional profile disclosures follow the existing profile tabs. */
+.polished-profile .compact-profile details.profile-disclosure{margin:0;border-bottom:1px solid var(--line);padding:14px 0}
+.polished-profile .compact-profile details.profile-disclosure>summary{font-size:1rem;line-height:1.5;color:var(--green);font-weight:600;padding:4px 0}
+.compact-profile .profile-disclosure-body{padding:10px 0 4px}
+.compact-profile .profile-disclosure-body table{width:100%;font-size:.9375rem}
+.compact-profile .profile-disclosure-body table th,.compact-profile .profile-disclosure-body table td{padding:8px 12px;text-align:left}
+.compact-profile .profile-disclosure-body table td{font-variant-numeric:tabular-nums}

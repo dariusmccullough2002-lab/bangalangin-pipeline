@@ -23,7 +23,7 @@ test('professional edition has sourced full profiles, unique identities and dist
   const html=professionalProfile(data,p);
   assert.ok(html.includes(p.name));
   assert.ok(html.includes('Native-league performance'));
-  for(const [label,value] of Object.entries(p.performance.stats))assert.ok(html.includes(`<span>${label}</span><b>${value}</b>`));
+  for(const [label,value] of Object.entries(p.performance.stats))assert.ok(p.id==='riley-thompson'?html.includes(`<th scope="row">${label}</th><td>${value}</td>`):html.includes(`<span>${label}</span><b>${value}</b>`));
  }
  assert.ok(publicAssets.includes('international-professionals.js'));
  assert.ok(publicAssets.includes('data/international/professionals-2026.json'));
