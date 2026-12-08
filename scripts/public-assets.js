@@ -1,5 +1,6 @@
 // Only reviewed publication assets are included in a deployment.
 export const publicAssets=[
+ 'international-evidence.js','data/research/international-tracking-2026.json',
  'data/coverage-correction-audit.json','data/editions/december-2026-unadjusted.json','data/december-ranking-changes-initial.json',
  'trade-analyzer-beta/draft-capital.js','data/draft-capital-curves.json','data/december-tool-references.json',
  'future-draft.js','data/future-draft-research.json',

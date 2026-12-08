@@ -14567,17 +14567,17 @@
       "individualEditorialReview": true
     },
     "international-pro-player/teruaki-sato": {
-      "topic": "MLB fastball/slider access and third-base throws",
-      "question": "Can Sato reach his power against MLB velocity and away spin while making third-base throws consistently enough to retain the position?",
-      "positive": "Damage on MLB-quality strikes and accurate routine throws.",
-      "concern": "Chase and in-zone misses restrict the bat as defense pushes him down the spectrum.",
+      "topic": "MLB swing decisions and power access",
+      "question": "The reported82%in-zone contact is a stronger starting point than overall contact alone suggests, but35%chase remains a major translation risk. Judge whether MLB swing decisions preserve access to the reported power; no MLB contact outcome is guaranteed.",
+      "positive": "Several verified competitive samples show progress in the monitored traits while workload and recovery remain sustainable.",
+      "concern": "Role, health or pitch/contact translation fails to support the intended opportunity.",
       "name": "Teruaki Sato",
       "mlbamId": 831664,
-      "evidence": "Individually reviewed focus: MLB fastball/slider access and third-base throws. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
+      "evidence": "Additional attributed Clegg evidence is reported; no raw tracking audit or independent tool-grade change.",
       "baseline": "Official MLB signing recorded 2026-11-25. 6 years, $120 million guaranteed. Role: Corner outfield / designated hitter.",
       "evidenceDate": "2026-10-06",
-      "reviewedAsOf": "2026-12-06",
-      "window": "2027 spring training, first MLB usage and workload; the signing does not guarantee an assignment.",
+      "reviewedAsOf": "2026-12-08",
+      "window": "Spring training role decisions and multiple subsequent regular-season samples.",
       "status": "Officially signed \u2014 Chicago Cubs",
       "sources": [
         {
@@ -14611,20 +14611,79 @@
         }
       ],
       "researchBasis": "saved_player_evidence",
-      "individualEditorialReview": true
+      "individualEditorialReview": true,
+      "previousCheckpointDecember8": {
+        "topic": "MLB fastball/slider access and third-base throws",
+        "question": "Can Sato reach his power against MLB velocity and away spin while making third-base throws consistently enough to retain the position?",
+        "positive": "Damage on MLB-quality strikes and accurate routine throws.",
+        "concern": "Chase and in-zone misses restrict the bat as defense pushes him down the spectrum.",
+        "name": "Teruaki Sato",
+        "mlbamId": 831664,
+        "evidence": "Individually reviewed focus: MLB fastball/slider access and third-base throws. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
+        "baseline": "Official MLB signing recorded 2026-11-25. 6 years, $120 million guaranteed. Role: Corner outfield / designated hitter.",
+        "evidenceDate": "2026-10-06",
+        "reviewedAsOf": "2026-12-06",
+        "window": "2027 spring training, first MLB usage and workload; the signing does not guarantee an assignment.",
+        "status": "Officially signed \u2014 Chicago Cubs",
+        "sources": [
+          {
+            "id": "passan",
+            "label": "Jeff Passan / ESPN \u2014 syndicated by ABC30",
+            "url": "https://abc30.com/post/early-mlb-free-agency-intel-skubal-chisholm-arraez-more/19814719/",
+            "sourceDate": "2026-09-10",
+            "retrievedDate": "2026-10-06",
+            "context": "Reported expectations, not an official posting announcement."
+          },
+          {
+            "id": "sato-report",
+            "label": "Yuri Karasawa / Just Baseball \u2014 Sato scouting context",
+            "url": "https://www.justbaseball.com/international-baseball/teruaki-sato-looks-mlb-bound-in-superstar-form/",
+            "sourceDate": "2026-05-11",
+            "retrievedDate": "2026-10-06",
+            "context": ""
+          },
+          {
+            "id": "teruaki-sato-official",
+            "label": "NPB \u2014 official player/stat record",
+            "url": "https://npb.jp/bis/eng/players/41045153.html",
+            "sourceDate": null,
+            "retrievedDate": "2026-10-06",
+            "context": "Official league identity and performance, retrieved October 6, 2026."
+          },
+          {
+            "label": "Signing / arrival status audit",
+            "url": "https://www.mlb.com/news/teruaki-sato-cubs-contract",
+            "retrievedDate": "2026-12-06"
+          }
+        ],
+        "researchBasis": "saved_player_evidence",
+        "individualEditorialReview": true
+      },
+      "monitor": [
+        "Chase",
+        "Zone contact",
+        "Overall contact",
+        "Strikeouts",
+        "95+mphfastballs",
+        "Breaking-ball recognition",
+        "Hard hit",
+        "Barrels",
+        "Average EV",
+        "Defensive deployment"
+      ]
     },
     "international-pro-player/kaima-taira": {
-      "topic": "Starter workload with the full mix",
-      "question": "Can Taira sustain his broad repertoire and velocity through starter-length MLB workloads rather than assume his relief success transfers?",
-      "positive": "Distinct pitch roles and stable quality late in starts.",
-      "concern": "Availability or later-inning decay favors a shorter bullpen role.",
+      "topic": "Sustainable MLB starter stuff and workload",
+      "question": "Assess velocity, low release, extension and approach angle together. Eight reported offerings provide distinct bands; slider/sweeper and splitter/changeup remain separate. Starter recovery and sustained stuff matter more than repertoire count, and movement may change with the MLB baseball.",
+      "positive": "Several verified competitive samples show progress in the monitored traits while workload and recovery remain sustainable.",
+      "concern": "Role, health or pitch/contact translation fails to support the intended opportunity.",
       "name": "Kaima Taira",
       "mlbamId": 838343,
-      "evidence": "Individually reviewed focus: Starter workload with the full mix. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
+      "evidence": "Additional attributed Clegg evidence is reported; no raw tracking audit or independent tool-grade change.",
       "baseline": "Official MLB signing recorded 2026-11-27. 5 years, $80 million guaranteed. Role: Starting rotation candidate.",
       "evidenceDate": "2026-10-06",
-      "reviewedAsOf": "2026-12-06",
-      "window": "2027 spring training, first MLB usage and workload; the signing does not guarantee an assignment.",
+      "reviewedAsOf": "2026-12-08",
+      "window": "Spring training role decisions and multiple subsequent regular-season samples.",
       "status": "Officially signed \u2014 Toronto Blue Jays",
       "sources": [
         {
@@ -14666,7 +14725,76 @@
         }
       ],
       "researchBasis": "saved_player_evidence",
-      "individualEditorialReview": true
+      "individualEditorialReview": true,
+      "previousCheckpointDecember8": {
+        "topic": "Starter workload with the full mix",
+        "question": "Can Taira sustain his broad repertoire and velocity through starter-length MLB workloads rather than assume his relief success transfers?",
+        "positive": "Distinct pitch roles and stable quality late in starts.",
+        "concern": "Availability or later-inning decay favors a shorter bullpen role.",
+        "name": "Kaima Taira",
+        "mlbamId": 838343,
+        "evidence": "Individually reviewed focus: Starter workload with the full mix. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
+        "baseline": "Official MLB signing recorded 2026-11-27. 5 years, $80 million guaranteed. Role: Starting rotation candidate.",
+        "evidenceDate": "2026-10-06",
+        "reviewedAsOf": "2026-12-06",
+        "window": "2027 spring training, first MLB usage and workload; the signing does not guarantee an assignment.",
+        "status": "Officially signed \u2014 Toronto Blue Jays",
+        "sources": [
+          {
+            "id": "passan",
+            "label": "Jeff Passan / ESPN \u2014 syndicated by ABC30",
+            "url": "https://abc30.com/post/early-mlb-free-agency-intel-skubal-chisholm-arraez-more/19814719/",
+            "sourceDate": "2026-09-10",
+            "retrievedDate": "2026-10-06",
+            "context": "Reported expectations, not an official posting announcement."
+          },
+          {
+            "id": "npb-class",
+            "label": "Yuri Karasawa / Just Baseball \u2014 2026\u201327 candidate review",
+            "url": "https://www.justbaseball.com/international-baseball/evaluating-2026-27-npb-free-agent-class/",
+            "sourceDate": "2026-09-22",
+            "retrievedDate": "2026-10-06",
+            "context": "Statistics in this article are through September 20; profile stat cards use separately dated official records."
+          },
+          {
+            "id": "taira-report",
+            "label": "Brandon Tew / Prospects Live \u2014 Taira public introduction",
+            "url": "https://www.prospectslive.com/kaima-taira-npb-scouting-report/",
+            "sourceDate": "2026-08-26",
+            "retrievedDate": "2026-10-06",
+            "context": "Only the publicly accessible introduction was reviewed; the complete report requires a subscription."
+          },
+          {
+            "id": "kaima-taira-official",
+            "label": "NPB \u2014 official player/stat record",
+            "url": "https://npb.jp/bis/eng/players/31035136.html",
+            "sourceDate": null,
+            "retrievedDate": "2026-10-06",
+            "context": "Official league identity and performance, retrieved October 6, 2026."
+          },
+          {
+            "label": "Signing / arrival status audit",
+            "url": "https://www.mlb.com/bluejays/news/blue-jays-kaima-taira-free-agent-contract",
+            "retrievedDate": "2026-12-06"
+          }
+        ],
+        "researchBasis": "saved_player_evidence",
+        "individualEditorialReview": true
+      },
+      "monitor": [
+        "Late-inning fastball velocity",
+        "Between-start recovery",
+        "Release consistency",
+        "Extension",
+        "VAA",
+        "Splitter",
+        "Changeup",
+        "Secondary strikes",
+        "K-BB%",
+        "Efficiency",
+        "Third-time-through performance",
+        "Workload"
+      ]
     },
     "international-pro-player/hiroto-saiki": {
       "topic": "MLB chase against the fastball/splitter plan",
@@ -14755,17 +14883,17 @@
       "individualEditorialReview": true
     },
     "international-pro-player/hiromi-itoh": {
-      "topic": "Location and shape with modest current velocity",
-      "question": "Can Itoh place the riding fastball/splitter mix precisely enough to offset a lower fastball band against MLB hitters?",
-      "positive": "Competitive high-zone heater locations and deliberate splitter finishes.",
-      "concern": "Straight or misplaced fastballs get punished before the deep mix can work.",
+      "topic": "Command and splitter translation",
+      "question": "Strike throwing, splitter quality and established workload support a back-end starter path. Ordinary fastball velocity limits the strikeout ceiling relative to Taira; current official ERA remains3.18.",
+      "positive": "Several verified competitive samples show progress in the monitored traits while workload and recovery remain sustainable.",
+      "concern": "Role, health or pitch/contact translation fails to support the intended opportunity.",
       "name": "Hiromi Itoh",
       "mlbamId": 808955,
-      "evidence": "Individually reviewed focus: Location and shape with modest current velocity. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
+      "evidence": "Additional attributed Clegg evidence is reported; no raw tracking audit or independent tool-grade change.",
       "baseline": "Official MLB signing recorded 2026-12-01. 1 year, $8 million guaranteed. Role: Starting rotation candidate. Club option for 2028: $11 million, with $1 million buyout.",
       "evidenceDate": "2026-10-06",
-      "reviewedAsOf": "2026-12-06",
-      "window": "2027 spring training, first MLB usage and workload; the signing does not guarantee an assignment.",
+      "reviewedAsOf": "2026-12-08",
+      "window": "Spring training role decisions and multiple subsequent regular-season samples.",
       "status": "Officially signed \u2014 Chicago Cubs",
       "sources": [
         {
@@ -14799,7 +14927,63 @@
         }
       ],
       "researchBasis": "saved_player_evidence",
-      "individualEditorialReview": true
+      "individualEditorialReview": true,
+      "previousCheckpointDecember8": {
+        "topic": "Location and shape with modest current velocity",
+        "question": "Can Itoh place the riding fastball/splitter mix precisely enough to offset a lower fastball band against MLB hitters?",
+        "positive": "Competitive high-zone heater locations and deliberate splitter finishes.",
+        "concern": "Straight or misplaced fastballs get punished before the deep mix can work.",
+        "name": "Hiromi Itoh",
+        "mlbamId": 808955,
+        "evidence": "Individually reviewed focus: Location and shape with modest current velocity. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
+        "baseline": "Official MLB signing recorded 2026-12-01. 1 year, $8 million guaranteed. Role: Starting rotation candidate. Club option for 2028: $11 million, with $1 million buyout.",
+        "evidenceDate": "2026-10-06",
+        "reviewedAsOf": "2026-12-06",
+        "window": "2027 spring training, first MLB usage and workload; the signing does not guarantee an assignment.",
+        "status": "Officially signed \u2014 Chicago Cubs",
+        "sources": [
+          {
+            "id": "passan",
+            "label": "Jeff Passan / ESPN \u2014 syndicated by ABC30",
+            "url": "https://abc30.com/post/early-mlb-free-agency-intel-skubal-chisholm-arraez-more/19814719/",
+            "sourceDate": "2026-09-10",
+            "retrievedDate": "2026-10-06",
+            "context": "Reported expectations, not an official posting announcement."
+          },
+          {
+            "id": "itoh-report",
+            "label": "Shaun Kernahan / Three Quarter Slot \u2014 Itoh report",
+            "url": "https://threequarterslot.com/2026/03/31/international-prospect-hiromi-itoh-rhp-japan/",
+            "sourceDate": "2026-03-31",
+            "retrievedDate": "2026-10-06",
+            "context": ""
+          },
+          {
+            "id": "hiromi-itoh-official",
+            "label": "NPB \u2014 official player/stat record",
+            "url": "https://npb.jp/bis/eng/players/51355153.html",
+            "sourceDate": null,
+            "retrievedDate": "2026-10-06",
+            "context": "Official league identity and performance, retrieved October 6, 2026."
+          },
+          {
+            "label": "Signing / arrival status audit",
+            "url": "https://www.mlb.com/news/hiromi-itoh-deal-cubs",
+            "retrievedDate": "2026-12-06"
+          }
+        ],
+        "researchBasis": "saved_player_evidence",
+        "individualEditorialReview": true
+      },
+      "monitor": [
+        "Fastball velocity bands",
+        "Splitter chase/whiff",
+        "K-BB%",
+        "Home runs",
+        "Location",
+        "Lineup turns",
+        "Workload"
+      ]
     },
     "international-pro-player/roh-si-hwan": {
       "topic": "KBO power access against better spin",
@@ -14901,17 +15085,17 @@
       "individualEditorialReview": true
     },
     "international-pro-player/kona-takahashi": {
-      "topic": "Keep revised-mix results outside NPB",
-      "question": "Can Takahashi sustain the strikeout gains from his revised mix while preserving the ground-ball/control foundation?",
-      "positive": "More missed bats without a walk or home-run penalty against stronger hitters.",
-      "concern": "Modest strikeout upside and hittable contact keep the role near depth starter.",
+      "topic": "MLB role and splitter effectiveness",
+      "question": "Pipeline now projects a multi-inning reliever/swingman first, spot starts second, and a back-end starting role as upside. This is an independent fantasy opportunity review informed by Clegg, not an official Arizona assignment. Ground balls do not remove bat-missing and role risk.",
+      "positive": "Several verified competitive samples show progress in the monitored traits while workload and recovery remain sustainable.",
+      "concern": "Role, health or pitch/contact translation fails to support the intended opportunity.",
       "name": "Kona Takahashi",
       "mlbamId": 678537,
-      "evidence": "Individually reviewed focus: Keep revised-mix results outside NPB. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
+      "evidence": "Additional attributed Clegg evidence is reported; no raw tracking audit or independent tool-grade change.",
       "baseline": "Official MLB signing recorded 2026-11-28. 1 year, $3 million guaranteed. Role: Bulk innings / rotation depth.",
       "evidenceDate": "2026-10-06",
-      "reviewedAsOf": "2026-12-06",
-      "window": "2027 spring training, first MLB usage and workload; the signing does not guarantee an assignment.",
+      "reviewedAsOf": "2026-12-08",
+      "window": "Spring training role decisions and multiple subsequent regular-season samples.",
       "status": "Officially signed \u2014 Arizona Diamondbacks",
       "sources": [
         {
@@ -14945,7 +15129,64 @@
         }
       ],
       "researchBasis": "saved_player_evidence",
-      "individualEditorialReview": true
+      "individualEditorialReview": true,
+      "previousCheckpointDecember8": {
+        "topic": "Keep revised-mix results outside NPB",
+        "question": "Can Takahashi sustain the strikeout gains from his revised mix while preserving the ground-ball/control foundation?",
+        "positive": "More missed bats without a walk or home-run penalty against stronger hitters.",
+        "concern": "Modest strikeout upside and hittable contact keep the role near depth starter.",
+        "name": "Kona Takahashi",
+        "mlbamId": 678537,
+        "evidence": "Individually reviewed focus: Keep revised-mix results outside NPB. The saved player-specific scouting, outcome and performance material was re-read for this review. Public detail remains limited in places; the checkpoint does not assert unseen pitch shapes or an unreported mechanical diagnosis.",
+        "baseline": "Official MLB signing recorded 2026-11-28. 1 year, $3 million guaranteed. Role: Bulk innings / rotation depth.",
+        "evidenceDate": "2026-10-06",
+        "reviewedAsOf": "2026-12-06",
+        "window": "2027 spring training, first MLB usage and workload; the signing does not guarantee an assignment.",
+        "status": "Officially signed \u2014 Arizona Diamondbacks",
+        "sources": [
+          {
+            "id": "npb-class",
+            "label": "Yuri Karasawa / Just Baseball \u2014 2026\u201327 candidate review",
+            "url": "https://www.justbaseball.com/international-baseball/evaluating-2026-27-npb-free-agent-class/",
+            "sourceDate": "2026-09-22",
+            "retrievedDate": "2026-10-06",
+            "context": "Statistics in this article are through September 20; profile stat cards use separately dated official records."
+          },
+          {
+            "id": "kona-market",
+            "label": "AP / Yahoo \u2014 Takahashi posting window expired",
+            "url": "https://sports.yahoo.com/articles/pitcher-kona-takahashis-posting-period-233556866.html",
+            "sourceDate": "2026-01-04",
+            "retrievedDate": "2026-10-06",
+            "context": ""
+          },
+          {
+            "id": "kona-takahashi-official",
+            "label": "NPB \u2014 official player/stat record",
+            "url": "https://npb.jp/bis/eng/players/71075130.html",
+            "sourceDate": null,
+            "retrievedDate": "2026-10-06",
+            "context": "Official league identity and performance, retrieved October 6, 2026."
+          },
+          {
+            "label": "Signing / arrival status audit",
+            "url": "https://www.mlb.com/news/kona-takahashi-diamondbacks-deal",
+            "retrievedDate": "2026-12-06"
+          }
+        ],
+        "researchBasis": "saved_player_evidence",
+        "individualEditorialReview": true
+      },
+      "monitor": [
+        "Actual spring role",
+        "Splitter usage/whiff",
+        "Fastball effectiveness",
+        "Ground balls",
+        "K-BB%",
+        "Multi-inning workload",
+        "Starting opportunities",
+        "Leverage"
+      ]
     },
     "international-pro-player/carter-stewart-jr": {
       "topic": "Health and strike quality beyond raw shapes",
@@ -28236,16 +28477,16 @@
     },
     "international-player/kosei-hiroike": {
       "name": "Kosei Hiroike",
-      "topic": "Healthy starter workload and usable third pitch",
-      "question": "Can Hiroike sustain game velocity, strikes and slider quality through consecutive professional starts while developing a third pitch?",
+      "topic": "Professional starter audition",
+      "question": "The article corroborates the existing fastball-slider development case. Future95mph sitting velocity is an analyst projection, not a current measurement. Preserve the distinction between game and bullpen peaks, along with injury, workload and third-pitch uncertainty.",
       "baseline": "2026 league workload: 44 IP / 51 K; fall 25 IP over five starts and one relief outing. Prior forearm injury and prolonged recovery remain relevant; 96.9 mph was a bullpen peak.",
-      "positive": "Physical and contract are confirmed; multiple dated outings show stable game velocity, recovery between starts, competitive strike location and a third offering that works against opposite-handed hitters.",
-      "concern": "Recurring arm symptoms, declining velocity or ineffective secondary separation persist across outings; walks plus hit batters and inefficient counts undermine starter workload.",
-      "window": "Check contract/physical after the reported November 29 travel, then first assignment. Review several full professional outings and recovery cycles; do not promote from a single radar reading.",
+      "positive": "Several verified competitive samples show progress in the monitored traits while workload and recovery remain sustainable.",
+      "concern": "Role, health or pitch/contact translation fails to support the intended opportunity.",
+      "window": "First professional assignment, several outings and between-start recovery; signing completed November30.",
       "status": "Official signing \u2014 2026-11-30",
-      "evidence": "Final official collegiate records and first-person development reports support an initial starter audition. These are future checkpoints, not progress already achieved.",
+      "evidence": "Additional attributed Clegg evidence is reported; no raw tracking audit or independent tool-grade change.",
       "evidenceDate": "2026-11-24",
-      "reviewedAsOf": "2026-12-06",
+      "reviewedAsOf": "2026-12-08",
       "sources": [
         {
           "id": "hiroike-keio-bio",
@@ -28303,7 +28544,86 @@
           "retrievedDate": "2026-12-06"
         }
       ],
-      "individualEditorialReview": true
+      "individualEditorialReview": true,
+      "previousCheckpointDecember8": {
+        "name": "Kosei Hiroike",
+        "topic": "Healthy starter workload and usable third pitch",
+        "question": "Can Hiroike sustain game velocity, strikes and slider quality through consecutive professional starts while developing a third pitch?",
+        "baseline": "2026 league workload: 44 IP / 51 K; fall 25 IP over five starts and one relief outing. Prior forearm injury and prolonged recovery remain relevant; 96.9 mph was a bullpen peak.",
+        "positive": "Physical and contract are confirmed; multiple dated outings show stable game velocity, recovery between starts, competitive strike location and a third offering that works against opposite-handed hitters.",
+        "concern": "Recurring arm symptoms, declining velocity or ineffective secondary separation persist across outings; walks plus hit batters and inefficient counts undermine starter workload.",
+        "window": "Check contract/physical after the reported November 29 travel, then first assignment. Review several full professional outings and recovery cycles; do not promote from a single radar reading.",
+        "status": "Official signing \u2014 2026-11-30",
+        "evidence": "Final official collegiate records and first-person development reports support an initial starter audition. These are future checkpoints, not progress already achieved.",
+        "evidenceDate": "2026-11-24",
+        "reviewedAsOf": "2026-12-06",
+        "sources": [
+          {
+            "id": "hiroike-keio-bio",
+            "name": "Keio University \u2014 official Kosei Hiroike player profile",
+            "url": "https://baseball.sfc.keio.ac.jp/member/hiroike-kosei",
+            "date": null,
+            "retrievedDate": "2026-11-24",
+            "context": "Primary DOB, 180 cm / 85 kg and R/L throwing/batting identity. University statistics stop in spring 2026; final totals use Big6.",
+            "label": "Keio University \u2014 official Kosei Hiroike player profile",
+            "sourceDate": null
+          },
+          {
+            "id": "hiroike-big6-career",
+            "name": "Tokyo Big6 \u2014 official Hiroike career record",
+            "url": "https://big6scorebook.jp/member/20232010",
+            "date": "2026-11-08",
+            "retrievedDate": "2026-11-24",
+            "context": "Final league career and spring/fall totals; exhibition and national tournament innings are outside this league-only scope.",
+            "label": "Tokyo Big6 \u2014 official Hiroike career record",
+            "sourceDate": "2026-11-08"
+          },
+          {
+            "id": "hiroike-big6-fall",
+            "name": "Tokyo Big6 \u2014 final fall 2026 pitching statistics",
+            "url": "https://big6scorebook.jp/stats/season/pitching?season=%E7%A7%8B&sort=gsnc&year=2026",
+            "date": "2026-11-08",
+            "retrievedDate": "2026-11-24",
+            "context": "6 appearances, 5 starts, 25 IP, 104 batters faced, 32 K, 11 walks plus hit batters, 17 H, 2 HR, 8 ER. Derived rates use these denominators; \u56db\u6b7b\u7403 is not walks alone.",
+            "label": "Tokyo Big6 \u2014 final fall 2026 pitching statistics",
+            "sourceDate": "2026-11-08"
+          },
+          {
+            "id": "hiroike-keispo",
+            "name": "Keio Sports Press \u2014 pitch-development interview",
+            "url": "https://keispo.org/wordpress/117227/",
+            "date": "2026-11-05",
+            "retrievedDate": "2026-11-24",
+            "context": "Interview conducted October 24. Player-reported pitch design and tracking summaries, not independently retrieved raw tracking data.",
+            "label": "Keio Sports Press \u2014 pitch-development interview",
+            "sourceDate": "2026-11-05"
+          },
+          {
+            "id": "hiroike-player-blog",
+            "name": "Keio baseball / TokyoRocks \u2014 Hiroike first-person development history",
+            "url": "https://tokyo6s.com/blog/keio/2026/11/04/\u30e9\u30b9\u30c8\u30b7\u30fc\u30ba\u30f3\u306b\u61f8\u3051\u308b\u60f3\u3044\uff01\u305d\u306e10\uff1c\u5e83\u6c60\u6d69\u6210\uff1e/",
+            "date": "2026-11-04",
+            "retrievedDate": "2026-11-24",
+            "context": "First-person neck symptoms, forearm muscle injury and prolonged recovery; not a medical record or present clearance.",
+            "label": "Keio baseball / TokyoRocks \u2014 Hiroike first-person development history",
+            "sourceDate": "2026-11-04"
+          },
+          {
+            "label": "Official signing confirmation",
+            "url": "https://www.milb.com/player/845265",
+            "retrievedDate": "2026-12-06"
+          }
+        ],
+        "individualEditorialReview": true
+      },
+      "monitor": [
+        "Game velocity vs bullpen peak",
+        "Professional strikes",
+        "Slider misses",
+        "Third offering",
+        "Recovery between starts",
+        "Forearm health"
+      ]
     },
     "international-player/harris-miller-jackson": {
       "name": "Harris Miller Jackson",
@@ -29635,7 +29955,7 @@
       "individualEditorialReview": false
     }
   },
-  "latestSupplementAsOf": "2026-12-07",
+  "latestSupplementAsOf": "2026-12-08",
   "dsl2026Review": {
     "asOf": "2026-11-17",
     "players": 46,

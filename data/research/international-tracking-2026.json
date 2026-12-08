@@ -1,0 +1,679 @@
+{
+  "asOf": "2026-12-08",
+  "modelIntegration": "Research only; no TEO model ingestion",
+  "players": [
+    {
+      "id": "teruaki-sato",
+      "evidence": {
+        "asOf": "2026-12-08",
+        "source": {
+          "author": "Chris Clegg",
+          "publisher": "The Dynasty Dugout",
+          "title": "Evaluating Teruaki Sato, Kaima Taira, and Other NPB Signings for 2027 Fantasy Baseball",
+          "date": "2026-12-08",
+          "url": "https://www.thedynastydugout.com/",
+          "verification": "Imported from the user-supplied article handoff; exact article URL/full text and raw tracking data were not independently retrieved. Reported measurements, not independently audited tracking."
+        },
+        "reportedTables": [
+          {
+            "title": "New Quantitative Scouting Evidence",
+            "headers": [
+              "Metric",
+              "Reported 2026 NPB Value"
+            ],
+            "rows": [
+              [
+                "Average exit velocity",
+                "94 mph"
+              ],
+              [
+                "Maximum exit velocity",
+                "117 mph"
+              ],
+              [
+                "Overall contact rate",
+                "67%"
+              ],
+              [
+                "Zone-contact rate",
+                "82%"
+              ],
+              [
+                "Chase rate",
+                "35%"
+              ],
+              [
+                "Extra-base hit rate",
+                "50%"
+              ],
+              [
+                "Doubles",
+                "40"
+              ],
+              [
+                "Triples",
+                "3"
+              ],
+              [
+                "Home runs",
+                "39"
+              ]
+            ]
+          },
+          {
+            "title": "Comparison With Munetaka Murakami",
+            "headers": [
+              "Metric",
+              "Sato \u2014 2026 NPB",
+              "Murakami \u2014 Final NPB Season"
+            ],
+            "rows": [
+              [
+                "Average exit velocity",
+                "94 mph",
+                "91 mph"
+              ],
+              [
+                "Maximum exit velocity",
+                "117 mph",
+                "116.5 mph"
+              ],
+              [
+                "Overall contact",
+                "67%",
+                "64%"
+              ],
+              [
+                "Zone contact",
+                "82%",
+                "73%"
+              ]
+            ]
+          },
+          {
+            "title": "Murakami first MLB season comparison (reported)",
+            "headers": [
+              "Metric",
+              "Reported value"
+            ],
+            "rows": [
+              [
+                "HR",
+                "35"
+              ],
+              [
+                "K%",
+                "35%"
+              ],
+              [
+                "Overall contact",
+                "58%"
+              ],
+              [
+                "Zone contact",
+                "66%"
+              ],
+              [
+                "Average EV",
+                "94 mph"
+              ]
+            ]
+          }
+        ],
+        "externalProjection": {
+          "season": 2027,
+          "stats": {
+            "AVG": ".250",
+            "OBP": ".310",
+            "HR": 31,
+            "SB": 5
+          },
+          "type": "External editorial projection, not a Pipeline forecast",
+          "derivedFields": [],
+          "missingCategories": "Unprovided WHIP,walks,OPS,QA3andSVH7remain unavailable.",
+          "alternativeRanges": {
+            "AVG": ".240\u2013.250",
+            "OBP": ".310\u2013.320",
+            "HR": "28\u201335"
+          }
+        },
+        "independentInterpretation": "The reported 82%in-zone contact is a stronger starting point than overall contact alone suggests, but 35%chase remains a major translation risk. Judge whether MLB swing decisions preserve access to the reported power; no MLB contact outcome is guaranteed.",
+        "monitor": [
+          "Chase",
+          "Zone contact",
+          "Overall contact",
+          "Strikeouts",
+          "95+mphfastballs",
+          "Breaking-ball recognition",
+          "Hard hit",
+          "Barrels",
+          "Average EV",
+          "Defensive deployment"
+        ],
+        "teoComparable": false,
+        "teoReason": "NPB definitions/competition and missing required inputs prevent a comparable fitted MLB/MiLB TEO score.",
+        "statisticalDiscrepancy": {
+          "oldSnapshot": {
+            "season": 2026,
+            "asOf": "2026-10-06",
+            "sourceId": "teruaki-sato-official",
+            "stats": {
+              "G": "141",
+              "PA": "606",
+              "AVG": ".311",
+              "OBP": ".388",
+              "SLG": ".618",
+              "HR": "39",
+              "SB": "8",
+              "K": "161",
+              "BB": "68"
+            }
+          },
+          "resolution": "Current official final NPB record corroborates the reported .306/.383/.609 and 164 K. Prior saved snapshot had 141 G / 606 PA; final record 143 G / 614 PA. This establishes different observed snapshots, not the precise reason the earlier capture differed.",
+          "sourceUrl": "https://npb.jp/bis/eng/players/41045153.html"
+        }
+      }
+    },
+    {
+      "id": "kaima-taira",
+      "evidence": {
+        "asOf": "2026-12-08",
+        "source": {
+          "author": "Chris Clegg",
+          "publisher": "The Dynasty Dugout",
+          "title": "Evaluating Teruaki Sato, Kaima Taira, and Other NPB Signings for 2027 Fantasy Baseball",
+          "date": "2026-12-08",
+          "url": "https://www.thedynastydugout.com/",
+          "verification": "Imported from the user-supplied article handoff; exact article URL/full text and raw tracking data were not independently retrieved. Reported measurements, not independently audited tracking."
+        },
+        "reportedTables": [
+          {
+            "title": "New Performance Evidence",
+            "headers": [
+              "Metric",
+              "2026 NPB"
+            ],
+            "rows": [
+              [
+                "IP",
+                "146"
+              ],
+              [
+                "ERA",
+                "1.36"
+              ],
+              [
+                "FIP",
+                "2.28"
+              ],
+              [
+                "K%",
+                "Approximately 25%"
+              ],
+              [
+                "BB%",
+                "Approximately 7.9%"
+              ],
+              [
+                "K-BB%",
+                "Approximately 17.1%"
+              ]
+            ]
+          },
+          {
+            "title": "Delivery Characteristics",
+            "headers": [
+              "Metric",
+              "Reported Value"
+            ],
+            "rows": [
+              [
+                "Height",
+                "5'8\""
+              ],
+              [
+                "Weight",
+                "220 lbs"
+              ],
+              [
+                "Release height",
+                "4'9\""
+              ],
+              [
+                "Extension",
+                "6'9\""
+              ],
+              [
+                "Arm angle",
+                "25 degrees"
+              ],
+              [
+                "Four-seam VAA",
+                "-3.9 degrees"
+              ]
+            ]
+          },
+          {
+            "title": "Expanded Pitch Arsenal",
+            "headers": [
+              "Pitch",
+              "Velocity",
+              "Characteristics"
+            ],
+            "rows": [
+              [
+                "Four-seam fastball",
+                "95\u201396 mph",
+                "14 inches IVB, 10 inches arm-side movement, -3.9 VAA"
+              ],
+              [
+                "Cutter",
+                "91 mph",
+                "Shorter movement profile"
+              ],
+              [
+                "Sinker",
+                "94 mph",
+                "Supplemental moving fastball"
+              ],
+              [
+                "Sweeper",
+                "80\u201382 mph",
+                "Approximately 14 inches of glove-side sweep with depth"
+              ],
+              [
+                "Slider",
+                "85\u201387 mph",
+                "More traditional slider shape"
+              ],
+              [
+                "Curveball",
+                "Mid-70s",
+                "Greater vertical depth than sweeper"
+              ],
+              [
+                "Splitter",
+                "85 mph",
+                "Late depth, approximately 14 inches arm-side fade"
+              ],
+              [
+                "Changeup",
+                "Upper-80s",
+                "More vertical carry than splitter, approximately 16 inches fade"
+              ]
+            ]
+          },
+          {
+            "title": "Reported Pitch Usage",
+            "headers": [
+              "Pitch",
+              "Usage"
+            ],
+            "rows": [
+              [
+                "Four-seam fastball",
+                "35%"
+              ],
+              [
+                "Cutter",
+                "17%"
+              ],
+              [
+                "Sinker",
+                "5%"
+              ],
+              [
+                "Remaining five offerings combined",
+                "43%"
+              ]
+            ]
+          }
+        ],
+        "externalProjection": {
+          "season": 2027,
+          "stats": {
+            "IP": 150,
+            "ERA": 3.7,
+            "K": 150,
+            "K/9": 9
+          },
+          "type": "External editorial projection, not a Pipeline forecast",
+          "derivedFields": [
+            "K/9"
+          ],
+          "missingCategories": "Unprovided WHIP,walks,OPS,QA3andSVH7remain unavailable."
+        },
+        "independentInterpretation": "Assess velocity, low release, extension and approach angle together. Eight reported offerings provide distinct bands; slider/sweeper and splitter/changeup remain separate. Starter recovery and sustained stuff matter more than repertoire count, and movement may change with the MLB baseball.",
+        "monitor": [
+          "Late-inning fastball velocity",
+          "Between-start recovery",
+          "Release consistency",
+          "Extension",
+          "VAA",
+          "Splitter",
+          "Changeup",
+          "Secondary strikes",
+          "K-BB%",
+          "Efficiency",
+          "Third-time-through performance",
+          "Workload"
+        ],
+        "teoComparable": false,
+        "teoReason": "NPB definitions/competition and missing required inputs prevent a comparable fitted MLB/MiLB TEO score.",
+        "statisticalDiscrepancy": null
+      }
+    },
+    {
+      "id": "hiromi-itoh",
+      "evidence": {
+        "asOf": "2026-12-08",
+        "source": {
+          "author": "Chris Clegg",
+          "publisher": "The Dynasty Dugout",
+          "title": "Evaluating Teruaki Sato, Kaima Taira, and Other NPB Signings for 2027 Fantasy Baseball",
+          "date": "2026-12-08",
+          "url": "https://www.thedynastydugout.com/",
+          "verification": "Imported from the user-supplied article handoff; exact article URL/full text and raw tracking data were not independently retrieved. Reported measurements, not independently audited tracking."
+        },
+        "reportedTables": [
+          {
+            "title": "New Pitch Characteristics",
+            "headers": [
+              "Metric",
+              "Reported Value"
+            ],
+            "rows": [
+              [
+                "Release height",
+                "5'6\""
+              ],
+              [
+                "Fastball velocity",
+                "89\u201392 mph"
+              ],
+              [
+                "Fastball movement",
+                "Solid vertical ride"
+              ],
+              [
+                "Fastball VAA",
+                "Relatively flat"
+              ],
+              [
+                "Splitter velocity",
+                "85\u201387 mph"
+              ],
+              [
+                "Splitter fade",
+                "Approximately 14 inches"
+              ],
+              [
+                "Slider velocity",
+                "82 mph"
+              ],
+              [
+                "Curveball velocity",
+                "80 mph"
+              ],
+              [
+                "Distinct pitch shapes",
+                "Approximately 10"
+              ]
+            ]
+          }
+        ],
+        "externalProjection": {
+          "season": 2027,
+          "stats": {
+            "IP": 160,
+            "ERA": 4.2,
+            "K": 140,
+            "K/9": 7.88
+          },
+          "type": "External editorial projection, not a Pipeline forecast",
+          "derivedFields": [
+            "K/9"
+          ],
+          "missingCategories": "Unprovided WHIP,walks,OPS,QA3andSVH7remain unavailable."
+        },
+        "independentInterpretation": "Strike throwing, splitter quality and established workload support a back-end starter path. Ordinary fastball velocity limits the strikeout ceiling relative to Taira; current official ERA remains 3.18.",
+        "monitor": [
+          "Fastball velocity bands",
+          "Splitter chase/whiff",
+          "K-BB%",
+          "Home runs",
+          "Location",
+          "Lineup turns",
+          "Workload"
+        ],
+        "teoComparable": false,
+        "teoReason": "NPB definitions/competition and missing required inputs prevent a comparable fitted MLB/MiLB TEO score.",
+        "statisticalDiscrepancy": {
+          "officialERA": "3.18",
+          "reportedERA": "3.23",
+          "resolution": "Unresolved; retain official final regular-season value. Cause has not been established.",
+          "sourceUrl": "https://npb.jp/bis/eng/players/51355153.html"
+        }
+      }
+    },
+    {
+      "id": "kona-takahashi",
+      "evidence": {
+        "asOf": "2026-12-08",
+        "source": {
+          "author": "Chris Clegg",
+          "publisher": "The Dynasty Dugout",
+          "title": "Evaluating Teruaki Sato, Kaima Taira, and Other NPB Signings for 2027 Fantasy Baseball",
+          "date": "2026-12-08",
+          "url": "https://www.thedynastydugout.com/",
+          "verification": "Imported from the user-supplied article handoff; exact article URL/full text and raw tracking data were not independently retrieved. Reported measurements, not independently audited tracking."
+        },
+        "reportedTables": [
+          {
+            "title": "New Performance Evidence",
+            "headers": [
+              "Metric",
+              "Reported 2026 NPB Value"
+            ],
+            "rows": [
+              [
+                "IP",
+                "Approximately 138"
+              ],
+              [
+                "ERA",
+                "2.54"
+              ],
+              [
+                "FIP",
+                "3.71"
+              ],
+              [
+                "Ground-ball rate",
+                "59%"
+              ],
+              [
+                "K%",
+                "Approximately 21%"
+              ],
+              [
+                "BB%",
+                "8.5%"
+              ]
+            ]
+          },
+          {
+            "title": "Expanded Pitch Arsenal",
+            "headers": [
+              "Pitch",
+              "Velocity",
+              "Characteristics"
+            ],
+            "rows": [
+              [
+                "Four-seam fastball",
+                "94 mph",
+                "Ordinary shape; limited swing-and-miss"
+              ],
+              [
+                "Splitter",
+                "Upper-80s",
+                "Nearly zero IVB, substantial depth and fade"
+              ],
+              [
+                "Gyro slider",
+                "Mid-to-upper-80s",
+                "Shorter gyro movement"
+              ],
+              [
+                "Sweeper",
+                "Low-80s",
+                "More than 10 inches glove-side movement"
+              ],
+              [
+                "Sinker",
+                "Not supplied",
+                "Supplemental fastball"
+              ],
+              [
+                "Cutter",
+                "Upper-80s",
+                "Shorter breaking shape"
+              ],
+              [
+                "Curveball",
+                "Mid-70s",
+                "Larger breaking shape"
+              ]
+            ]
+          }
+        ],
+        "externalProjection": {
+          "season": 2027,
+          "stats": {
+            "IP": 80,
+            "ERA": 4.5,
+            "K": 60,
+            "K/9": 6.75
+          },
+          "type": "External editorial projection, not a Pipeline forecast",
+          "derivedFields": [
+            "K/9"
+          ],
+          "missingCategories": "Unprovided WHIP,walks,OPS,QA3andSVH7remain unavailable."
+        },
+        "independentInterpretation": "Pipeline now projects a multi-inning reliever/swingman first, spot starts second, and a back-end starting role as upside. This is an independent fantasy opportunity review informed by Clegg, not an official Arizona assignment. Ground balls do not remove bat-missing and role risk.",
+        "monitor": [
+          "Actual spring role",
+          "Splitter usage/whiff",
+          "Fastball effectiveness",
+          "Ground balls",
+          "K-BB%",
+          "Multi-inning workload",
+          "Starting opportunities",
+          "Leverage"
+        ],
+        "teoComparable": false,
+        "teoReason": "NPB definitions/competition and missing required inputs prevent a comparable fitted MLB/MiLB TEO score.",
+        "statisticalDiscrepancy": null
+      }
+    },
+    {
+      "id": "kosei-hiroike",
+      "evidence": {
+        "asOf": "2026-12-08",
+        "source": {
+          "author": "Chris Clegg",
+          "publisher": "The Dynasty Dugout",
+          "title": "Evaluating Teruaki Sato, Kaima Taira, and Other NPB Signings for 2027 Fantasy Baseball",
+          "date": "2026-12-08",
+          "url": "https://www.thedynastydugout.com/",
+          "verification": "Imported from the user-supplied article handoff; exact article URL/full text and raw tracking data were not independently retrieved. Reported measurements, not independently audited tracking."
+        },
+        "reportedTables": [
+          {
+            "title": "New Scouting Evidence",
+            "headers": [
+              "Pitch",
+              "New Information"
+            ],
+            "rows": [
+              [
+                "Fastball",
+                "Strong vertical ride"
+              ],
+              [
+                "Fastball projection",
+                "Potential to eventually sit closer to 95 mph"
+              ],
+              [
+                "Slider",
+                "Low-to-mid-80s velocity"
+              ],
+              [
+                "Slider development",
+                "Significant improvement in bat-missing ability during 2026"
+              ],
+              [
+                "Forkball",
+                "Flashes promising quality"
+              ],
+              [
+                "Cutter",
+                "Supplemental developmental offering"
+              ]
+            ]
+          },
+          {
+            "title": "Updated Pitch Arsenal",
+            "headers": [
+              "Pitch",
+              "Velocity",
+              "Evaluation"
+            ],
+            "rows": [
+              [
+                "Fastball",
+                "92\u201393 mph",
+                "Reported strong ride; potential future velocity growth"
+              ],
+              [
+                "Slider",
+                "Low-to-mid-80s",
+                "Improved shape and bat-missing performance"
+              ],
+              [
+                "Forkball",
+                "Not verified",
+                "Promising flashes; consistency unproven"
+              ],
+              [
+                "Cutter",
+                "Not verified",
+                "Supplemental offering"
+              ],
+              [
+                "Two-seam fastball",
+                "Not verified",
+                "Previously documented developmental offering"
+              ]
+            ]
+          }
+        ],
+        "externalProjection": null,
+        "independentInterpretation": "The article corroborates the existing fastball-slider development case. Future 95 mph sitting velocity is an analyst projection, not a current measurement. Preserve the distinction between game and bullpen peaks, along with injury, workload and third-pitch uncertainty.",
+        "monitor": [
+          "Game velocity vs bullpen peak",
+          "Professional strikes",
+          "Slider misses",
+          "Third offering",
+          "Recovery between starts",
+          "Forearm health"
+        ],
+        "teoComparable": false,
+        "teoReason": "NPB definitions/competition and missing required inputs prevent a comparable fitted MLB/MiLB TEO score.",
+        "statisticalDiscrepancy": null
+      }
+    }
+  ]
+}
