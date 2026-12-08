@@ -1,3 +1,5 @@
+> Historical initial release. The missing-source normalization described below was superseded by the coverage safeguard. See data/coverage-correction-audit.json and the active December methodology page.
+
 # December 2026 ranking refresh
 
 As of December 7,2026. Complete subscriber sources and private team research are retained outside the public publication.

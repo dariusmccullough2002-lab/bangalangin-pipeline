@@ -1,5 +1,6 @@
 // Only reviewed publication assets are included in a deployment.
 export const publicAssets=[
+ 'data/coverage-correction-audit.json','data/editions/december-2026-unadjusted.json','data/december-ranking-changes-initial.json',
  'trade-analyzer-beta/draft-capital.js','data/draft-capital-curves.json','data/december-tool-references.json',
  'future-draft.js','data/future-draft-research.json',
  'data/editions/december-2026.json','data/december-ranking-changes.json','data/ranking-source-config.json',

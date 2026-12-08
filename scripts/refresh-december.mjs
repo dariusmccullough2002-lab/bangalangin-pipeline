@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {rankEquivalent as legacyRank} from './ranking-model.js';
-import {weightedRank,availableWeights,fypdRank} from './december-consensus.js';
+import {weightedRank,availableWeights,fypdRank,anchoredRank,prospectWeights} from './december-consensus.js';
 import {scoreFarms} from './farm-model.js';
 import {applyCurrentEdition} from '../current-ownership.js';
 const [privateDir,officialPath]=process.argv.slice(2);
@@ -25,11 +25,11 @@ for(const p of edition.rankings){
  const d=dd.get(p.mlbamId),r={...p.sourceRanks,dd:d?.rank??null},before={...p.sourceRanks};
  p.previousDecemberRefresh={leagueRank:p.leagueRank,organizationRank:p.organizationRank,sourceRanks:before,orderingScore:p.orderingScore};
  p.sourceRanks=r;p.ddTier=d?.tier??null;p.sourceEvidenceCount=Object.values(r).filter(Number.isFinite).length;
- p.externalConsensusScore=weightedRank(r,config.prospects.weights);p.effectiveExternalWeights=availableWeights(r,config.prospects.weights);
+ p.externalConsensusScore=weightedRank(r,config.prospects.weights);p.effectiveExternalWeights={...prospectWeights};
  const anchored=Number.isFinite(p.modelRankEquivalent)&&p.modelRankEquivalent>0;
  p.independentScoutingMultiplier=anchored?(p.orderingScore??p.modelRankEquivalent)/p.modelRankEquivalent:null;
  p.sourceOnlyOrderingScore=anchored?(legacyRank(r)??p.modelRankEquivalent)*p.independentScoutingMultiplier:p.orderingScore;
- p.orderingScore=anchored?(p.externalConsensusScore??p.modelRankEquivalent)*p.independentScoutingMultiplier:p.orderingScore;
+ p.orderingScore=anchoredRank(p.orderingScore??p.modelRankEquivalent,before,r);p.sourceOnlyOrderingScore=p.orderingScore;
  p.modelRankEquivalent=p.externalConsensusScore;
  p.rankingBasis=anchored?'60% DD / 40% alternative external consensus; prior independent scouting adjustment retained':'Independent supplemental placement retained; external coverage displayed separately';
  p.rankingNote=anchored?'Available-weight publication consensus refreshed December 7; no tool grade changes.':'Existing independent editorial anchor retained. Newly available source coverage does not silently replace the scouting evaluation.';

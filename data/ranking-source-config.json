@@ -9,7 +9,9 @@
       "ba": 0.05
     },
     "ddSourceDate": "2026-12-05",
-    "entries": 505
+    "entries": 505,
+    "missingRankPolicy": "Fixed weights; zero innovation for absent/noncomparable ranks. Prior Pipeline editorial composite remains anchored; new source coverage requires review.",
+    "formula": "priorScore*exp(sum(fixedWeight*log(newRank/oldRank))) for matched observed ranks only"
   },
   "fypd": {
     "weights": {
@@ -26,8 +28,8 @@
     "entries": 528,
     "separateFromProspectConsensus": true
   },
-  "missingRankPolicy": "null; renormalize positive available publication weights. A source omission never establishes eligibility or a scouting downgrade.",
-  "formula": "exp(sum(available normalized weight * log(rank)))",
+  "missingRankPolicy": "Prospect rankings: fixed weights with prior evaluation retained for absent/noncomparable observations. FYPD retains its separate70/30available-weight policy.",
+  "formula": "priorScore*exp(sum(fixedWeight*log(newRank/oldRank))) for matched observed ranks only",
   "independentScouting": "Preserve dated scouting grades, qualitative reports and existing editorial adjustments. Publication movement alone does not alter grades.",
   "rawSourcePolicy": "Complete subscriber inputs and identity audits remain private. Public outputs are Pipeline-derived ranks and methodology."
 }
