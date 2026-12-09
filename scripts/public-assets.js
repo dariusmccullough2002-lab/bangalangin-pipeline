@@ -3,7 +3,7 @@ export const publicAssets=[
  'international-evidence.js','data/research/international-tracking-2026.json',
  'data/coverage-correction-audit.json','data/editions/december-2026-unadjusted.json','data/december-ranking-changes-initial.json',
  'trade-analyzer-beta/draft-capital.js','data/draft-capital-curves.json','data/december-tool-references.json',
- 'future-draft.js','future-draft.css','data/future-draft-research.json',
+ 'future-draft.js','future-player.js','future-draft.css','data/future-draft-research.json','data/future-draft-profiles.json',
  'data/editions/december-2026.json','data/december-ranking-changes.json','data/ranking-source-config.json',
  'published-scouting-grades.js',
  'home-research.js','archive.js',
