@@ -2,8 +2,8 @@
   "asOf": "2026-11-20",
   "method": "Individually written development plans informed by retrieved published scouting and dated player evidence. Signals describe what to verify, not changes already achieved. No automatic ranking/projection update.",
   "audit": {
-    "profileEntries": 789,
-    "uniquePlayers": 741,
+    "profileEntries": 790,
+    "uniquePlayers": 742,
     "individualEditorialPlans": 732,
     "publishedPlayerReportsRetrieved": 399,
     "additionalAflOverviewsUsed": 171,
@@ -27510,11 +27510,11 @@
       "baseline": "Romero-attributed reporting describes a large-framed catcher with power, arm strength and defensive promise; an exhibition homer is a single event.",
       "positive": "Repeated full-game looks support catching fundamentals, and competitive at-bats show power without obvious spin-related contact loss.",
       "concern": "Catching consistency erodes under workload or game contact falls short of the strength-based power projection.",
-      "window": "Next dated competitive game report or full-game look; confirm signing status separately, then evaluate the first professional sample.",
+      "window": "Next dated competitive game report or full-game look; evaluate receiving, blocking and power against spin in his first professional sample.",
       "status": "Baseline checkpoint \u2014 game evidence pending",
-      "evidence": "Editorial development plan based on the dated scouting and identity evidence already documented in this profile. The signals above are future evaluation criteria, not improvements already observed or a new independent scouting report.",
+      "evidence": "Editorial development plan based on the dated scouting and identity evidence already documented in this profile. The signals above are future evaluation criteria, not improvements already observed or a new independent scouting report. December 9 signing completion is now reported by Romero; this is a transaction update, not new game-performance evidence.",
       "evidenceDate": "2026-10-30",
-      "reviewedAsOf": "2026-11-20",
+      "reviewedAsOf": "2026-12-09",
       "sources": [
         {
           "id": "romero-calderon-20261030",
@@ -27547,6 +27547,22 @@
           "url": "https://www.si.com/mlb/braves/onsi/braves-agree-to-deal-with-international-catching-prospect",
           "context": "Embeds Romero October 30 report: power, hitting ability, arm, defense and leadership; agreement pending physical. No independent numerical grades.",
           "label": "SI / Harrison Smajovits \u2014 Calder\u00f3n reported agreement and attributed scouting"
+        },
+        {
+          "id": "romero-calderon-20261209",
+          "name": "Francys Romero \u2014 Anthony Calder\u00f3n completed Braves signing",
+          "date": "2026-12-09",
+          "url": "https://x.com/FrancysRomero/status/2130692221867340193",
+          "context": "Romero reports the completed Atlanta signing on December 9 for $350,000; age 17, Cuban catcher, Alex Sanchez Academy. Original post embedded in the dated Swing Completo report. Reporter confirmation, not a separately located club transaction record.",
+          "label": "Francys Romero \u2014 Anthony Calder\u00f3n completed Braves signing"
+        },
+        {
+          "id": "calderon-swingcompleto-20261209",
+          "name": "Swing Completo \u2014 Calder\u00f3n signing confirmation quoting Romero",
+          "date": "2026-12-09",
+          "url": "https://swingcompleto.com/en/mlb/17-year-old-cuban-prospect-signs-with-atlanta-for-a-350000-bonus-20261209-0001.html",
+          "context": "Dated December 9 account embeds Romero\u2019s completed-signing report, distinct from the October 30 agreement pending a physical.",
+          "label": "Swing Completo \u2014 Calder\u00f3n signing confirmation quoting Romero"
         }
       ],
       "researchBasis": "saved_player_evidence",
@@ -29953,6 +29969,36 @@
       "status": "Evidence gap \u2014 research request, not an individual scouting assessment",
       "researchBasis": "official_identity_only",
       "individualEditorialReview": false
+    },
+    "international-player/anier-quinones": {
+      "name": "Anier Qui\u00f1ones",
+      "mlbamId": 845280,
+      "topic": "Strike throwing, secondary repertoire and workload",
+      "question": "Can Qui\u00f1ones maintain his reported fastball velocity while throwing competitive strikes and developing a usable secondary pitch?",
+      "baseline": "Official Reds signing and no listed professional statistics; Romero reports 90\u201393 mph. No verified secondary or control evaluation.",
+      "positive": "Dated competitive innings establish strike throwing, a usable secondary pitch and sustained fastball velocity.",
+      "concern": "Walks, workload-related velocity loss or lack of a reliable secondary limit the development path.",
+      "window": "First professional competitive innings or a dated full-repertoire scouting report.",
+      "status": "Baseline checkpoint \u2014 game evidence pending",
+      "evidence": "Official transaction verifies entry; qualitative development criteria are editorial questions, not observed improvement or numerical grades.",
+      "evidenceDate": "2026-12-07",
+      "reviewedAsOf": "2026-12-09",
+      "sources": [
+        {
+          "label": "MiLB \u2014 Anier Quinones official player and transaction record",
+          "url": "https://www.milb.com/player/anier-quinones-845280"
+        },
+        {
+          "label": "Francys Romero \u2014 Anier Qui\u00f1ones Reds signing and scouting report",
+          "url": "https://x.com/FrancysRomero/status/2129978093980753964"
+        },
+        {
+          "label": "Greg Kuffner / SI \u2014 Reds sign Anier Qui\u00f1ones",
+          "url": "https://www.si.com/mlb/reds/onsi/cincinnati-reds-sign-intriguing-international-pitching-prospect-01m9aydx3bx0"
+        }
+      ],
+      "researchBasis": "saved_player_evidence",
+      "individualEditorialReview": true
     }
   },
   "latestSupplementAsOf": "2026-12-08",

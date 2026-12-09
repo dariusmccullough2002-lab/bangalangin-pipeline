@@ -1,7 +1,7 @@
 {
   "id": "international-2027-october",
   "title": "J15 Candidates",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "status": "Provisional amateur evaluation",
   "methodology": "Independent editorial scouting and dynasty comparison: contact, decisions, usable impact, athleticism, position, pitcher/catcher development and evidence quality. BA bonus rank informs market awareness separately and does not determine talent. Supplied ranks are retained as researchTalentRank/researchDynastyRank; effective ranks incorporate reviewed omitted and mixed-period prospects. All prior profiles and ranks are retained in history.",
   "sources": [
@@ -1248,6 +1248,41 @@
       "sourceDate": "2026-11-05",
       "retrievedDate": "2026-12-06",
       "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "romero-calderon-20261209",
+      "name": "Francys Romero \u2014 Anthony Calder\u00f3n completed Braves signing",
+      "date": "2026-12-09",
+      "url": "https://x.com/FrancysRomero/status/2130692221867340193",
+      "context": "Romero reports the completed Atlanta signing on December 9 for $350,000; age 17, Cuban catcher, Alex Sanchez Academy. Original post embedded in the dated Swing Completo report. Reporter confirmation, not a separately located club transaction record."
+    },
+    {
+      "id": "calderon-swingcompleto-20261209",
+      "name": "Swing Completo \u2014 Calder\u00f3n signing confirmation quoting Romero",
+      "date": "2026-12-09",
+      "url": "https://swingcompleto.com/en/mlb/17-year-old-cuban-prospect-signs-with-atlanta-for-a-350000-bonus-20261209-0001.html",
+      "context": "Dated December 9 account embeds Romero\u2019s completed-signing report, distinct from the October 30 agreement pending a physical."
+    },
+    {
+      "id": "quinones-milb-20261207",
+      "name": "MiLB \u2014 Anier Quinones official player and transaction record",
+      "date": "2026-12-07",
+      "url": "https://www.milb.com/player/anier-quinones-845280",
+      "context": "Official December 7 Reds minor league signing, MLBAM 845280, born September 30, 2008 in Guines, Cuba; R/R; listed 6-foot-5, 200 pounds; no professional statistics."
+    },
+    {
+      "id": "romero-quinones-20261207",
+      "name": "Francys Romero \u2014 Anier Qui\u00f1ones Reds signing and scouting report",
+      "date": "2026-12-07",
+      "url": "https://x.com/FrancysRomero/status/2129978093980753964",
+      "context": "Original report linked by SI: $70,000 bonus, 90\u201393 mph fastball, reported 6-foot-3 frame, four years training in the Dominican Republic with Ronald P\u00e9rez, Fray Cueto and Chiqui Mej\u00edas Academy. Height differs from official player listing."
+    },
+    {
+      "id": "quinones-si-20261208",
+      "name": "Greg Kuffner / SI \u2014 Reds sign Anier Qui\u00f1ones",
+      "date": "2026-12-08",
+      "url": "https://www.si.com/mlb/reds/onsi/cincinnati-reds-sign-intriguing-international-pitching-prospect-01m9aydx3bx0",
+      "context": "Dated account relaying Romero\u2019s bonus, velocity, height and academy reporting; no numerical secondary-pitch or command grades."
     }
   ],
   "players": [
@@ -7550,16 +7585,16 @@
       "pipelineRank": 29,
       "tier": "Wide-range developmental upside \u00b7 provisional",
       "expectedOrganization": "ATL",
-      "officialOrganization": null,
-      "signingStatus": "Reported agreement \u2014 physical pending",
-      "reportedBonusExpectation": "$350,000 (reported)",
+      "officialOrganization": "ATL",
+      "signingStatus": "Official signing reported \u2014 December 9, 2026",
+      "reportedBonusExpectation": "$350,000 (Romero, December 9, 2026)",
       "age": 17,
       "scoutingParagraphs": [
-        "Francys Romero reported October 30, 2026 that Cuban catcher Anthony Calder\u00f3n, age 17, agreed to sign with Atlanta for $350,000, pending a physical. This is not an official signing confirmation.",
+        "Francys Romero reported that Anthony Calder\u00f3n completed his signing with Atlanta on December 9, 2026 for a $350,000 bonus. The Cuban catcher was reported as 17. This updates the October 30 agreement that had been pending a physical.",
         "A May 20 Romero report lists Calder\u00f3n at 6-foot-4, with a strong frame, power and advanced defensive tools; Alex Sanchez Academy training. Romero also reported an October 1 exhibition home run against the Dominican Republic U18 team. Both are attributed amateur observations, not professional production.",
         "Romero highlighted power, hitting ability, leadership behind the plate, defense and arm strength. These are attributed scouting descriptions, not verified grades.",
         "An everyday MLB catcher is a possible upside outcome if both the bat and catching skills translate. Current evidence does not support a reliable starter probability, ETA or numerical production projection.",
-        "The October 30 reporting combines a power/arm/defensive-catching hypothesis with a reported pending physical. A May 20 Romero post describes his frame and defensive tools; an October 1 exhibition homer supplies only a single game event. The independent Pipeline comparison weighs catching development and contact uncertainty rather than treating a reported agreement as an official signing.",
+        "The December 9 report reiterates hitting ability, power potential, defense and catching instincts, with training at Alex Sanchez Academy. It confirms acquisition progress without supplying a new professional performance sample or numerical tool evaluation. Pipeline retains his existing independent scouting placement; the bonus does not determine talent rank.",
         "Pipeline development watch: Watch receiving and blocking over full games, plus whether his reported strength translates into power against breaking pitches. A current weight is still unverified."
       ],
       "sourceRanks": {},
@@ -7567,14 +7602,16 @@
         "romero-calderon-20261030",
         "romero-calderon-may2026",
         "calderon-oct2026-battery",
-        "calderon-si-20261030"
+        "calderon-si-20261030",
+        "romero-calderon-20261209",
+        "calderon-swingcompleto-20261209"
       ],
-      "profileContext": "Added October 31 from a reported current-period agreement. Not categorized as a 2027 J15 signing. Ranked in the cross-period international talent board; the original signing-period and official-status distinctions are preserved.",
+      "profileContext": "Current 2026 international signing period; completed signing reported December 9. Retained at #29 on the cross-period international talent board. Signing confirmation does not by itself establish 2027 fantasy-league eligibility.",
       "research": {
-        "asOf": "2026-11-01",
-        "coverage": "Oct 30 reporter post plus dated secondary reporting and earlier scouting",
-        "verifiedContext": "Reported Cuban catcher, 17, Atlanta, $350,000, physical pending.",
-        "limitations": "No verified weight, DOB, official contract, professional statistics or numerical tool grades; physical pending. Bio audit November 8 \u2014 Still unverified: weight. No estimates have been substituted for missing bio facts.",
+        "asOf": "2026-12-09",
+        "coverage": "December 9 completed-signing report, earlier agreement and attributed amateur scouting",
+        "verifiedContext": "Romero reports a completed Atlanta signing on December 9, 2026, $350,000 bonus; Cuban catcher, reported age 17.",
+        "limitations": "No independently located club transaction record, verified weight, DOB, professional statistics or numerical tool grades. Scouting descriptions remain attributed to reporting.",
         "rankingReview": "Ranked within the displayed agreement-backed board after source review; mixed signing periods retained. No missing source rank, pitch grade, or contract confirmation inferred."
       },
       "riskLevel": "Very high",
@@ -7604,10 +7641,10 @@
       "throws": "R",
       "ageEvidence": {
         "reportedAge": 17,
-        "asOf": "2026-10-30",
-        "source": "Francys Romero: Anthony Calder\u00f3n Braves agreement",
-        "sourceUrl": "https://x.com/FrancysRomero/status/2116155162351788456",
-        "retrievedDate": "2026-11-03",
+        "asOf": "2026-12-09",
+        "source": "Francys Romero \u2014 Anthony Calder\u00f3n completed Braves signing",
+        "sourceUrl": "https://x.com/FrancysRomero/status/2130692221867340193",
+        "retrievedDate": "2026-12-09",
         "note": "Age in dated reporting; birth date not established, so not presented as a current exact age."
       },
       "bioCompleteness": {
@@ -7706,16 +7743,31 @@
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
       "researchAsOf": "2026-11-25",
-      "statusReviewedAsOf": "2026-12-06",
+      "statusReviewedAsOf": "2026-12-09",
       "statusAudit": {
-        "asOf": "2026-12-06",
-        "outcome": "Reported signing / agreement retained; primary completion not located",
+        "asOf": "2026-12-09",
+        "outcome": "Completed Braves signing reported by Francys Romero; prior physical-pending status superseded.",
         "sourceUrls": [
-          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+          "https://x.com/FrancysRomero/status/2130692221867340193",
+          "https://swingcompleto.com/en/mlb/17-year-old-cuban-prospect-signs-with-atlanta-for-a-350000-bonus-20261209-0001.html"
         ],
-        "method": "ID/nonempty alias screening against all MLB transactions October 1\u2013December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
-        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
-      }
+        "method": "Matched full player name, Cuban nationality, catcher position, reported age, Atlanta destination and $350,000 bonus to the existing profile.",
+        "limitation": "Reporter confirmation is identified separately from a club transaction record. No independent scouting reassessment."
+      },
+      "signingDate": "2026-12-09",
+      "signingBonus": null,
+      "signingEvidence": {
+        "status": "reported-signed",
+        "sourceIds": [
+          "romero-calderon-20261209",
+          "calderon-swingcompleto-20261209"
+        ],
+        "reportedAt": "2026-12-09",
+        "clubRecordVerified": false,
+        "note": "Completed signing reported by Francys Romero; no separate club transaction record located in this review."
+      },
+      "leagueEligibilityNote": "Completed 2026-period signing reported December 9. Excluded by default pending confirmation of 2027 league entry and current ownership; signing completion alone does not settle fantasy eligibility.",
+      "reportedSigningBonusUSD": 350000
     },
     {
       "id": "cristian-oscar-lias-bieneme",
@@ -18175,6 +18227,88 @@
         "method": "ID/nonempty alias screening against all MLB transactions October 1\u2013December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
         "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
       }
+    },
+    {
+      "id": "anier-quinones",
+      "name": "Anier Qui\u00f1ones",
+      "aliases": [
+        "Anier Quinones"
+      ],
+      "mlbamId": 845280,
+      "position": "RHP",
+      "type": "P",
+      "playerType": "Cuban international amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "signingClass": 2026,
+      "actualSigningPeriod": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 secondary-pitch and control evidence pending",
+      "expectedOrganization": "CIN",
+      "officialOrganization": "CIN",
+      "signingStatus": "Official signing \u2014 December 7, 2026",
+      "signingDate": "2026-12-07",
+      "reportedBonusExpectation": "$70,000 (Romero, December 7, 2026)",
+      "reportedSigningBonusUSD": 70000,
+      "signingBonus": null,
+      "country": "Cuba",
+      "birthDate": "2008-09-30",
+      "bats": "R",
+      "throws": "R",
+      "measurements": {
+        "height": "6' 5\"",
+        "weightLb": 200,
+        "source": "MiLB official player record",
+        "sourceDate": "2026-12-09",
+        "sourceUrl": "https://www.milb.com/player/anier-quinones-845280"
+      },
+      "measurementDiscrepancy": {
+        "reportedHeight": "6' 3\"",
+        "officialHeight": "6' 5\"",
+        "note": "MiLB listing used for displayed measurements; Romero-reported height retained as conflicting evidence."
+      },
+      "sourceRanks": {},
+      "sourceIds": [
+        "quinones-milb-20261207",
+        "romero-quinones-20261207",
+        "quinones-si-20261208"
+      ],
+      "scoutingParagraphs": [
+        "Cincinnati signed Cuban right-hander Anier Qui\u00f1ones to a minor league contract on December 7, 2026, according to MiLB. Francys Romero reported a $70,000 bonus. This is a current-2026-period signing; fantasy draft eligibility remains a separate league decision.",
+        "Romero reports a fastball generally at 90\u201393 mph and four years of preparation in the Dominican Republic with Ronald P\u00e9rez, Fray Cueto and Chiqui Mej\u00edas Academy. The velocity is reporter-supplied, without verified pitch-tracking shape, spin or movement data.",
+        "MiLB identifies him as born September 30, 2008, batting and throwing right-handed. Its listed dimensions are 6-foot-5 and 200 pounds; the scouting report described him as 6-foot-3. The official listing is displayed while the discrepancy remains documented.",
+        "Pipeline development priorities: establish strike throwing over competitive innings, identify the secondary repertoire, and evaluate whether the fastball holds its reported velocity under workload. Additional velocity is a development possibility, not a measured improvement.",
+        "No professional statistics are currently listed by MiLB. Without secondary-pitch quality, command or workload evidence, there is insufficient support for a numerical tool grade, starter probability, MLB ETA or precise talent placement. The signing bonus does not supply that missing evidence."
+      ],
+      "profileContext": "Added December 9 after official transaction and identity verification. Unranked while secondary-pitch and control evidence is pending; no missing-source penalty or bonus-based talent rank assigned.",
+      "research": {
+        "asOf": "2026-12-09",
+        "coverage": "Official MiLB identity/transaction plus Romero-attributed scouting and bonus reporting",
+        "verifiedContext": "MiLB confirms Cincinnati signing December 7, 2026; MLBAM 845280. Reported fastball 90\u201393 mph and $70,000 bonus are attributed separately.",
+        "limitations": "No professional statistics, verified secondary repertoire, command grades or pitch tracking. Official height differs from the reported scouting height."
+      },
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-09",
+        "rationale": "Unranked pending secondary-pitch, strike-throwing and competitive workload evidence. Confirmed signing and reported fastball velocity alone do not establish cross-player talent placement.",
+        "basis": "Independent evidence review; no external rank or numerical grade inferred from bonus or absent coverage.",
+        "confidence": "Low",
+        "evidenceDate": "2026-12-07"
+      },
+      "statusReviewedAsOf": "2026-12-09",
+      "statusAudit": {
+        "asOf": "2026-12-09",
+        "outcome": "Official MiLB transaction confirms December 7 Cincinnati signing.",
+        "sourceUrls": [
+          "https://www.milb.com/player/anier-quinones-845280"
+        ],
+        "method": "Matched full name, pitcher handedness, Cuban birthplace and signing club to MLBAM 845280."
+      },
+      "fypdEligibility": "provisional",
+      "leagueEligibilityNote": "Excluded by default pending 2027 league eligibility, current ownership and an independent draft valuation review. Current-period signing is confirmed; fantasy availability is separate.",
+      "simulatorResearchOnly": true
     }
   ],
   "researchAsOf": "2026-12-01",

@@ -19780,6 +19780,66 @@
         "retrievedDate": "2026-12-07",
         "publicationDate": null
       }
+    },
+    "international-player/anthony-calderon": {
+      "name": "Anthony Calder\u00f3n",
+      "mlbamId": null,
+      "checked": "2026-12-09",
+      "sources": [
+        {
+          "label": "Francys Romero \u2014 Anthony Calder\u00f3n completed Braves signing",
+          "url": "https://x.com/FrancysRomero/status/2130692221867340193"
+        },
+        {
+          "label": "Swing Completo \u2014 Calder\u00f3n signing confirmation quoting Romero",
+          "url": "https://swingcompleto.com/en/mlb/17-year-old-cuban-prospect-signs-with-atlanta-for-a-350000-bonus-20261209-0001.html"
+        }
+      ],
+      "kind": "signing",
+      "summary": "Signed with the Atlanta Braves on December 9, 2026, according to Francys Romero.",
+      "team": "Atlanta Braves",
+      "signingDate": "2026-12-09",
+      "method": "International free-agent signing",
+      "country": "Cuba",
+      "signingBonusUsd": 350000,
+      "bonusStatus": "Reported by Francys Romero",
+      "bonusSource": {
+        "label": "Francys Romero \u2014 Anthony Calder\u00f3n completed Braves signing",
+        "url": "https://x.com/FrancysRomero/status/2130692221867340193"
+      },
+      "detail": "Current 2026 signing period. Reporter-confirmed completion supersedes the October agreement pending a physical. A separate club transaction record and 2027 fantasy-league eligibility are not established by this report."
+    },
+    "international-player/anier-quinones": {
+      "name": "Anier Qui\u00f1ones",
+      "mlbamId": 845280,
+      "checked": "2026-12-09",
+      "sources": [
+        {
+          "label": "MiLB \u2014 Anier Quinones official player and transaction record",
+          "url": "https://www.milb.com/player/anier-quinones-845280"
+        },
+        {
+          "label": "Francys Romero \u2014 Anier Qui\u00f1ones Reds signing and scouting report",
+          "url": "https://x.com/FrancysRomero/status/2129978093980753964"
+        },
+        {
+          "label": "Greg Kuffner / SI \u2014 Reds sign Anier Qui\u00f1ones",
+          "url": "https://www.si.com/mlb/reds/onsi/cincinnati-reds-sign-intriguing-international-pitching-prospect-01m9aydx3bx0"
+        }
+      ],
+      "kind": "signing",
+      "summary": "Signed by the Cincinnati Reds on December 7, 2026.",
+      "team": "Cincinnati Reds",
+      "signingDate": "2026-12-07",
+      "method": "International free-agent signing",
+      "country": "Cuba",
+      "signingBonusUsd": 70000,
+      "bonusStatus": "Reported by Francys Romero; amount not confirmed by the official transaction",
+      "bonusSource": {
+        "label": "Francys Romero \u2014 Anier Qui\u00f1ones Reds signing and scouting report",
+        "url": "https://x.com/FrancysRomero/status/2129978093980753964"
+      },
+      "detail": "Official signing date and identity from MiLB. Reported 90\u201393 mph fastball; MiLB lists 6-foot-5, versus 6-foot-3 in scouting reporting."
     }
   },
   "bonusMethod": "Draft amounts use the official signingBonus field, never slot value. Other amounts are attributed MLB Pipeline reports with player-specific evidence; multi-player paragraphs were resolved individually. Missing bonuses remain unverified; missing is not zero. Unsigned agreement expectations are not paid bonuses."
