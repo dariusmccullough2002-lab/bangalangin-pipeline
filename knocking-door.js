@@ -65,7 +65,7 @@ function offseasonReview(p){
 function refreshSummary(data){
  const r=data.refresh;if(!r)return '';
  const entry=p=>`<a href="#october-player/${esc(p.playerId)}">${esc(p.name)}</a>`;
- return `<details class="door-method"><summary>December refresh · ${r.added.length} added, ${r.removed.length} removed <span>+</span></summary><div><p>${r.retained} prior members retained; ${r.currentCount} players now on the watch.</p><h3>Added</h3><p>${r.added.map(entry).join(' · ')}</p><h3>Removed from this watch</h3>${r.removed.map(p=>`<p><strong>${entry(p)}</strong> — ${esc(p.reason)}</p>`).join('')}<p>Profiles stay available. Watch membership controls the page, profile chapter and ribbon together.</p></div></details>`;
+ return `<details class="door-method"><summary>December refresh · ${r.added.length} added, ${r.removed.length} removed <span>+</span></summary><div><p>${r.retained} prior members retained; ${r.currentCount} players now on the watch.</p>${r.followupChanges?`<h3>Latest adjustment</h3><p>${esc(r.followupChanges.restored)} restored; ${esc(r.followupChanges.removed)} removed. ${esc(r.followupChanges.reason)}</p>`:''}<h3>Added</h3><p>${r.added.map(entry).join(' · ')}</p><h3>Removed from this watch</h3>${r.removed.map(p=>`<p><strong>${entry(p)}</strong> — ${esc(p.reason)}</p>`).join('')}<p>Profiles stay available. Watch membership controls the page, profile chapter and ribbon together.</p></div></details>`;
 }
 function reportedUpdate(p){
  const u=p.sourceUpdate;if(!u)return '';

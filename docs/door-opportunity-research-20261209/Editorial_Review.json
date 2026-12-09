@@ -4,11 +4,6 @@
   "selection": "45 conditional arrival cases grouped by route. No rank cutoff or numerical debut probabilities.",
   "removed": [
     {
-      "name": "Leo De Vries",
-      "reason": "Move from the immediate arrival shortlist to recovery monitoring after shoulder surgery. This is a timing and evidence decision; his talent ranking is unchanged.",
-      "sourceUrl": "https://www.mlb.com/news/leo-de-vries-successful-shoulder-surgery"
-    },
-    {
       "name": "Eli Willits",
       "reason": "Only 17 saved Double-A PA; sustained advanced-level preparation is a clearer next step than a specific 2027 MLB opening. Talent ranking is unchanged.",
       "sourceUrl": "https://statsapi.mlb.com/api/v1/people/816113/stats?stats=season&group=hitting,pitching&season=2026&sportId=11"
@@ -763,25 +758,6 @@
       ]
     },
     {
-      "name": "Wei-En Lin",
-      "path": "rotation",
-      "role": "Young Triple-A left-handed depth",
-      "need": "The Athletics have Severino, Lopez, Morales, Hoglund, Jump and Perkins ahead in the current pitching picture; Springs has joined Tampa Bay.",
-      "opportunity": "His low-walk advanced sample offers a depth route, but 53 all-level innings leave a workload test before a lasting rotation assignment.",
-      "checkpoints": [
-        "Build innings without losing strike quality.",
-        "Sustain secondary execution against repeat looks."
-      ],
-      "depthNames": [
-        "Luis Severino",
-        "Jacob Lopez",
-        "Luis Morales",
-        "Gunnar Hoglund",
-        "Gage Jump",
-        "Jack Perkins"
-      ]
-    },
-    {
       "name": "Jurrangelo Cijntje",
       "path": "development",
       "role": "Advanced starting depth with strike-throwing work",
@@ -855,6 +831,25 @@
         "Brandon Young",
         "Michael Forret"
       ]
+    },
+    {
+      "name": "Leo De Vries",
+      "path": "development",
+      "role": "2027 infield debut watch as baseball activity resumes",
+      "need": "Jacob Wilson holds shortstop, while Max Muncy, Zack Gelof and Isiah Kiner-Falefa occupy other infield routes. De Vries' advanced Double-A foundation keeps a later-2027 opportunity relevant as his shoulder rehabilitation progresses.",
+      "opportunity": "A return to baseball activity around spring preparation is a checkpoint, separate from full-game clearance. A 2027 debut remains plausible if he rebuilds healthy game repetitions and earns an infield assignment; the return date is not a guaranteed MLB arrival.",
+      "checkpoints": [
+        "Confirm progression into hitting, throwing and then full competitive games after shoulder rehabilitation.",
+        "Sustain advanced offensive production and routine infield throws before a later-2027 call-up decision."
+      ],
+      "depthNames": [
+        "Jacob Wilson",
+        "Max Muncy",
+        "Zack Gelof",
+        "Isiah Kiner-Falefa",
+        "Darell Hernaiz",
+        "Joshua Kuroda-Grauer"
+      ]
     }
   ],
   "healthAndContextSources": [
@@ -878,5 +873,11 @@
       "date": "2026-11-18",
       "url": "https://www.mlb.com/rays/news/rays-catching-picture-after-trading-nick-fortes"
     }
-  ]
+  ],
+  "followupChanges": {
+    "asOf": "2026-12-09",
+    "restored": "Leo De Vries",
+    "removed": "Wei-En Lin",
+    "reason": "De Vries remains a plausible 2027 debut as he resumes baseball activity; Lin's workload and development path make a 2027 arrival less likely. The watch remains at 45."
+  }
 }

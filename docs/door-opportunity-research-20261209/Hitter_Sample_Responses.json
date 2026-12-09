@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-09T18:24:50.590960+00:00",
+  "retrievedAt": "2026-12-09T18:35:43.385908+00:00",
   "responses": {
     "702652-2026-AA": {
       "url": "https://statsapi.mlb.com/api/v1/people/702652/stats?stats=season&group=hitting&season=2026&sportId=12&gameType=R",
@@ -2987,6 +2987,86 @@
                   "id": 11,
                   "link": "/api/v1/sports/11",
                   "abbreviation": "AAA"
+                },
+                "gameType": "R"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "815888-2026-AA": {
+      "url": "https://statsapi.mlb.com/api/v1/people/815888/stats?stats=season&group=hitting&season=2026&sportId=12&gameType=R",
+      "data": {
+        "copyright": "Copyright 2026 MLB Advanced Media, L.P.  Use of any content on this page acknowledges agreement to the terms posted here http://gdx.mlb.com/components/copyright.txt",
+        "stats": [
+          {
+            "type": {
+              "displayName": "season"
+            },
+            "group": {
+              "displayName": "hitting"
+            },
+            "exemptions": [],
+            "splits": [
+              {
+                "season": "2026",
+                "stat": {
+                  "age": 19,
+                  "gamesPlayed": 93,
+                  "groundOuts": 85,
+                  "airOuts": 89,
+                  "runs": 63,
+                  "doubles": 21,
+                  "triples": 1,
+                  "homeRuns": 13,
+                  "strikeOuts": 91,
+                  "baseOnBalls": 49,
+                  "intentionalWalks": 3,
+                  "hits": 107,
+                  "hitByPitch": 5,
+                  "avg": ".290",
+                  "atBats": 369,
+                  "obp": ".378",
+                  "slg": ".458",
+                  "ops": ".836",
+                  "caughtStealing": 5,
+                  "stolenBases": 34,
+                  "stolenBasePercentage": ".872",
+                  "caughtStealingPercentage": ".128",
+                  "groundIntoDoublePlay": 5,
+                  "numberOfPitches": 1675,
+                  "plateAppearances": 428,
+                  "totalBases": 169,
+                  "rbi": 55,
+                  "leftOnBase": 152,
+                  "sacBunts": 0,
+                  "sacFlies": 3,
+                  "babip": ".351",
+                  "groundOutsToAirouts": "0.96",
+                  "catchersInterference": 2,
+                  "atBatsPerHomeRun": "28.38"
+                },
+                "team": {
+                  "id": 237,
+                  "name": "Midland RockHounds",
+                  "link": "/api/v1/teams/237"
+                },
+                "player": {
+                  "id": 815888,
+                  "fullName": "Leo De Vries",
+                  "link": "/api/v1/people/815888",
+                  "nameSlug": "leo-de-vries-815888"
+                },
+                "league": {
+                  "id": 109,
+                  "name": "Texas League",
+                  "link": "/api/v1/league/109"
+                },
+                "sport": {
+                  "id": 12,
+                  "link": "/api/v1/sports/12",
+                  "abbreviation": "AA"
                 },
                 "gameType": "R"
               }

@@ -1,0 +1,196 @@
+{
+  "asOf": "2026-12-09",
+  "affiliateMatches": [
+    {
+      "id": 804530,
+      "name": "Joseph Dzierwa",
+      "number": "32",
+      "source": "https://statsapi.mlb.com/api/v1/teams/418/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 418
+    },
+    {
+      "id": 805207,
+      "name": "Caden Bodine",
+      "number": "18",
+      "source": "https://statsapi.mlb.com/api/v1/teams/234/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 234
+    },
+    {
+      "id": 701388,
+      "name": "Jurrangelo Cijntje",
+      "number": "50",
+      "source": "https://statsapi.mlb.com/api/v1/teams/235/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 235
+    },
+    {
+      "id": 805127,
+      "name": "Devin Taylor",
+      "number": "26",
+      "source": "https://statsapi.mlb.com/api/v1/teams/400/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 400
+    },
+    {
+      "id": 827734,
+      "name": "Wei-En Lin",
+      "number": null,
+      "source": "https://statsapi.mlb.com/api/v1/teams/400/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 400
+    },
+    {
+      "id": 703680,
+      "name": "Brandon Compton",
+      "number": "10",
+      "source": "https://statsapi.mlb.com/api/v1/teams/564/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 564
+    },
+    {
+      "id": 703448,
+      "name": "Cam Cannarella",
+      "number": "1",
+      "source": "https://statsapi.mlb.com/api/v1/teams/564/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 564
+    },
+    {
+      "id": 814409,
+      "name": "Seaver King",
+      "number": "5",
+      "source": "https://statsapi.mlb.com/api/v1/teams/534/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 534
+    },
+    {
+      "id": 809343,
+      "name": "Bryce Mayer",
+      "number": "39",
+      "source": "https://statsapi.mlb.com/api/v1/teams/5434/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "teamId": 5434
+    }
+  ],
+  "publishedNumbers": [
+    {
+      "id": 694230,
+      "number": "14",
+      "team": "Gigantes del Cibao",
+      "source": "https://statsapi.mlb.com/api/v1/people/694230?hydrate=currentTeam",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 699314,
+      "number": "72",
+      "team": "Texas Rangers",
+      "source": "https://statsapi.mlb.com/api/v1/people/699314?hydrate=currentTeam",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 701328,
+      "number": "29",
+      "team": "Oklahoma City Comets",
+      "source": "https://statsapi.mlb.com/api/v1/game/815330/boxscore",
+      "gameDate": "2026-09-16",
+      "reviewedAsOf": "2026-12-09",
+      "context": "Last verified 2026 Triple-A game uniform number; not a promised future MLB number."
+    },
+    {
+      "id": 701388,
+      "number": "50",
+      "team": "affiliate-235",
+      "source": "https://statsapi.mlb.com/api/v1/teams/235/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 702518,
+      "number": "46",
+      "team": "afl-544",
+      "source": "https://statsapi.mlb.com/api/v1/teams/544/roster?rosterType=fullRoster&season=2026&hydrate=person"
+    },
+    {
+      "id": 702650,
+      "number": "36",
+      "team": "Norfolk Tides",
+      "source": "https://statsapi.mlb.com/api/v1/game/816006/boxscore",
+      "gameDate": "2026-09-04",
+      "reviewedAsOf": "2026-12-09",
+      "context": "Last verified 2026 Triple-A game uniform number; not a promised future MLB number."
+    },
+    {
+      "id": 702679,
+      "number": "1",
+      "team": "afl-527",
+      "source": "https://statsapi.mlb.com/api/v1/teams/527/roster?rosterType=fullRoster&season=2026&hydrate=person"
+    },
+    {
+      "id": 703448,
+      "number": "1",
+      "team": "affiliate-564",
+      "source": "https://statsapi.mlb.com/api/v1/teams/564/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 703680,
+      "number": "10",
+      "team": "affiliate-564",
+      "source": "https://statsapi.mlb.com/api/v1/teams/564/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 800060,
+      "number": "22",
+      "team": "Durham Bulls",
+      "source": "https://statsapi.mlb.com/api/v1/game/815479/boxscore",
+      "gameDate": "2026-09-18",
+      "reviewedAsOf": "2026-12-09",
+      "context": "Last verified 2026 Triple-A game uniform number; not a promised future MLB number."
+    },
+    {
+      "id": 800473,
+      "number": "4",
+      "team": "Syracuse Mets",
+      "source": "https://statsapi.mlb.com/api/v1/game/815628/boxscore",
+      "gameDate": "2026-09-20",
+      "reviewedAsOf": "2026-12-09",
+      "context": "Last verified 2026 Triple-A game uniform number; not a promised future MLB number."
+    },
+    {
+      "id": 800522,
+      "number": "10",
+      "team": "Leones del Caracas",
+      "source": "https://statsapi.mlb.com/api/v1/people/800522?hydrate=currentTeam",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 804530,
+      "number": "32",
+      "team": "affiliate-418",
+      "source": "https://statsapi.mlb.com/api/v1/teams/418/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 805127,
+      "number": "26",
+      "team": "affiliate-400",
+      "source": "https://statsapi.mlb.com/api/v1/teams/400/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 805207,
+      "number": "18",
+      "team": "affiliate-234",
+      "source": "https://statsapi.mlb.com/api/v1/teams/234/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 809343,
+      "number": "39",
+      "team": "affiliate-5434",
+      "source": "https://statsapi.mlb.com/api/v1/teams/5434/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    {
+      "id": 814409,
+      "number": "5",
+      "team": "affiliate-534",
+      "source": "https://statsapi.mlb.com/api/v1/teams/534/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    }
+  ],
+  "note": "Official current affiliate/MLB, winter or AFL roster numbers where available; last verified game number otherwise. These dress organization jersey concepts and are not asserted as future MLB assignments."
+}

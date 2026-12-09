@@ -17,7 +17,7 @@ test('all 45 current members have verified identity, debut screening and current
 test('all additions receive ribbons and chapters; all removals lose both while retaining normal profiles',async()=>{
  const fetch=globalThis.fetch;globalThis.fetch=async url=>({ok:true,json:async()=>read(String(url).replace(/^\//,''))});try{await loadDoorWatch();}finally{globalThis.fetch=fetch;}
  const profiles=read('data/editions/december-2026.json').rankings;
- assert.equal(watch.refresh.added.length,18);assert.equal(watch.refresh.removed.length,3);assert.equal(watch.refresh.retained,27);
+ assert.equal(watch.refresh.added.length,17);assert.equal(watch.refresh.removed.length,2);assert.equal(watch.refresh.retained,28);
  for(const row of watch.refresh.added){const p=profiles.find(p=>p.playerId===row.playerId);assert.ok(p);assert.ok(doorProfileRibbon(p));const h=doorProfilePage(p);assert.match(h,/OFFSEASON OPPORTUNITY REVIEW/);assert.match(h,/See all 45 players/);assert.doesNotMatch(h,/October 27 player check/);}
  for(const row of watch.refresh.removed){const p=profiles.find(p=>p.playerId===row.playerId);assert.ok(p,row.name);assert.equal(doorProfileRibbon(p),'');assert.equal(doorProfilePage(p),'');}
  assert.deepEqual(old.players.filter(p=>!watch.players.some(x=>x.mlbamId===p.mlbamId)).map(p=>p.name).sort(),watch.refresh.removed.map(p=>p.name).sort());
@@ -28,4 +28,11 @@ test('offseason narratives distinguish specific openings from crowded routes',()
  assert.ok(p('Jaxon Wiggins').incumbents.includes('Hiromi Itoh'));assert.ok(p('Jaxon Wiggins').incumbents.includes('Trevor Rogers'));
  assert.ok(!p('Aidan Miller').incumbents.includes('Alec Bohm'));assert.match(p('Aidan Miller').need,/Kansas City/);
  assert.ok(!p('Max Anderson').incumbents.includes('Gleyber Torres'));assert.ok(p('Enrique Bradfield Jr.').incumbents.includes('Luis Robert Jr.'));
+});
+
+test('De Vries replaces Lin and every newcomer has a sourced jersey number',async()=>{
+ const fetch=globalThis.fetch;globalThis.fetch=async url=>({ok:true,json:async()=>read(String(url).replace(/^\//,''))});try{await loadDoorWatch();}finally{globalThis.fetch=fetch;}
+ const deVries=watch.players.find(p=>p.mlbamId===815888);assert.ok(deVries);assert.equal(watch.players.find(p=>p.mlbamId===827734),undefined);
+ assert.ok(doorProfileRibbon({mlbamId:815888}));assert.ok(doorProfilePage({mlbamId:815888}));assert.equal(doorProfileRibbon({mlbamId:827734}),'');assert.equal(doorProfilePage({mlbamId:827734}),'');
+ const jerseys=read('data/homepage-jerseys.json');for(const p of watch.refresh.added){const j=jerseys.players[String(p.mlbamId)];assert.match(j.number,/^\d{1,3}$/,p.name);assert.ok(j.source.startsWith('https://statsapi.mlb.com/'),p.name);const html=doorProfilePage(p);assert.ok(html.includes('>'+j.number+'<'),p.name);}
 });

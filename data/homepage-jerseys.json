@@ -1455,7 +1455,106 @@
       "source": "https://statsapi.mlb.com/api/v1/teams/670/roster?rosterType=fullRoster&season=2026&hydrate=person",
       "retrievedDate": "2026-11-24",
       "numberContext": "Verified winter-league roster number on an MLB-organization jersey concept"
+    },
+    "804530": {
+      "number": "32",
+      "team": "affiliate-418",
+      "source": "https://statsapi.mlb.com/api/v1/teams/418/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "805207": {
+      "number": "18",
+      "team": "affiliate-234",
+      "source": "https://statsapi.mlb.com/api/v1/teams/234/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "701388": {
+      "number": "50",
+      "team": "affiliate-235",
+      "source": "https://statsapi.mlb.com/api/v1/teams/235/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "805127": {
+      "number": "26",
+      "team": "affiliate-400",
+      "source": "https://statsapi.mlb.com/api/v1/teams/400/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "703680": {
+      "number": "10",
+      "team": "affiliate-564",
+      "source": "https://statsapi.mlb.com/api/v1/teams/564/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "703448": {
+      "number": "1",
+      "team": "affiliate-564",
+      "source": "https://statsapi.mlb.com/api/v1/teams/564/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "814409": {
+      "number": "5",
+      "team": "affiliate-534",
+      "source": "https://statsapi.mlb.com/api/v1/teams/534/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "809343": {
+      "number": "39",
+      "team": "affiliate-5434",
+      "source": "https://statsapi.mlb.com/api/v1/teams/5434/roster?rosterType=fullRoster&season=2026&hydrate=person",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "800522": {
+      "number": "10",
+      "team": "Leones del Caracas",
+      "source": "https://statsapi.mlb.com/api/v1/people/800522?hydrate=currentTeam",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "699314": {
+      "number": "72",
+      "team": "Texas Rangers",
+      "source": "https://statsapi.mlb.com/api/v1/people/699314?hydrate=currentTeam",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "694230": {
+      "number": "14",
+      "team": "Gigantes del Cibao",
+      "source": "https://statsapi.mlb.com/api/v1/people/694230?hydrate=currentTeam",
+      "reviewedAsOf": "2026-12-09"
+    },
+    "702650": {
+      "number": "36",
+      "team": "Norfolk Tides",
+      "source": "https://statsapi.mlb.com/api/v1/game/816006/boxscore",
+      "gameDate": "2026-09-04",
+      "reviewedAsOf": "2026-12-09",
+      "context": "Last verified 2026 Triple-A game uniform number; not a promised future MLB number."
+    },
+    "800473": {
+      "number": "4",
+      "team": "Syracuse Mets",
+      "source": "https://statsapi.mlb.com/api/v1/game/815628/boxscore",
+      "gameDate": "2026-09-20",
+      "reviewedAsOf": "2026-12-09",
+      "context": "Last verified 2026 Triple-A game uniform number; not a promised future MLB number."
+    },
+    "800060": {
+      "number": "22",
+      "team": "Durham Bulls",
+      "source": "https://statsapi.mlb.com/api/v1/game/815479/boxscore",
+      "gameDate": "2026-09-18",
+      "reviewedAsOf": "2026-12-09",
+      "context": "Last verified 2026 Triple-A game uniform number; not a promised future MLB number."
+    },
+    "701328": {
+      "number": "29",
+      "team": "Oklahoma City Comets",
+      "source": "https://statsapi.mlb.com/api/v1/game/815330/boxscore",
+      "gameDate": "2026-09-16",
+      "reviewedAsOf": "2026-12-09",
+      "context": "Last verified 2026 Triple-A game uniform number; not a promised future MLB number."
     }
   },
-  "winterSpotlightReviewedAsOf": "2026-11-24"
+  "winterSpotlightReviewedAsOf": "2026-11-24",
+  "doorWatchReviewedAsOf": "2026-12-09"
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "minimumPA": 40,
-  "retrievedAt": "2026-12-09T18:24:50.590960+00:00",
+  "retrievedAt": "2026-12-09T18:35:43.385908+00:00",
   "method": "Highest 2026 level with at least 40 PA; otherwise highest 2025 level with at least 40 PA. Rates recomputed from underlying counts, not averaged. AFL handled separately by the tile renderer.",
   "players": {
     "702652": {
@@ -1201,6 +1201,46 @@
         "level": "AAA",
         "season": 2026,
         "sourceUrl": "https://statsapi.mlb.com/api/v1/people/800522/stats?stats=season&group=hitting&season=2026&sportId=11&gameType=R"
+      },
+      "substantial": true
+    },
+    "815888": {
+      "name": "Leo De Vries",
+      "highest": {
+        "pa": 428,
+        "ab": 369,
+        "hits": 107,
+        "bb": 49,
+        "hbp": 5,
+        "sf": 3,
+        "totalBases": 169,
+        "k": 91,
+        "avg": ".290",
+        "obp": ".378",
+        "slg": ".458",
+        "hr": 13,
+        "sb": 34,
+        "level": "AA",
+        "season": 2026,
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/815888/stats?stats=season&group=hitting&season=2026&sportId=12&gameType=R"
+      },
+      "display": {
+        "pa": 428,
+        "ab": 369,
+        "hits": 107,
+        "bb": 49,
+        "hbp": 5,
+        "sf": 3,
+        "totalBases": 169,
+        "k": 91,
+        "avg": ".290",
+        "obp": ".378",
+        "slg": ".458",
+        "hr": 13,
+        "sb": 34,
+        "level": "AA",
+        "season": 2026,
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/815888/stats?stats=season&group=hitting&season=2026&sportId=12&gameType=R"
       },
       "substantial": true
     }

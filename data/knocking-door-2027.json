@@ -1573,311 +1573,6 @@
       }
     },
     {
-      "why": "The saved 2026 regular season contains 53.0 innings, 54 strikeouts and 17 walks, with a 3.23 ERA. Counts describe performance, not measured pitch quality. The advanced assignment makes a conditional arrival case worth tracking alongside the role-specific competition.",
-      "observed": "The dated FanGraphs evaluation records FV 45 and selected tools: Fastball 55/60, Slider 50/55, Command 30/50. These remain historical observations, not newly measured grades.",
-      "scoutUrl": "https://blogs.fangraphs.com/athletics-top-36-prospects/",
-      "scoutDate": "2026-04-10",
-      "sourceLabel": "FanGraphs",
-      "name": "Wei-En Lin",
-      "path": "rotation",
-      "role": "Young Triple-A left-handed depth",
-      "teamId": 133,
-      "incumbents": [
-        "Luis Severino",
-        "Jacob Lopez",
-        "Luis Morales",
-        "Gunnar Hoglund",
-        "Gage Jump",
-        "Jack Perkins"
-      ],
-      "need": "The Athletics have Severino, Lopez, Morales, Hoglund, Jump and Perkins ahead in the current pitching picture; Springs has joined Tampa Bay.",
-      "opportunity": "His low-walk advanced sample offers a depth route, but 53 all-level innings leave a workload test before a lasting rotation assignment.",
-      "checkpoint": "Build innings without losing strike quality. Sustain secondary execution against repeat looks.",
-      "monitor": "Build innings without losing strike quality. Sustain secondary execution against repeat looks. Review dated game evidence; do not infer uncollected pitch or batted-ball measurements.",
-      "window": "2027 \u00b7 health, readiness and roster need dependent",
-      "playerId": "fantrax-06op3",
-      "mlbamId": 827734,
-      "mlbOrg": "ATH",
-      "position": "P",
-      "type": "P",
-      "level": "AAA",
-      "leagueRank": 181,
-      "rankAsOf": "2026-12-07",
-      "organization": "Shea Stadiums",
-      "ownershipAsOf": "2026-11-23",
-      "stats": {
-        "group": "pitching",
-        "outs": 159,
-        "ip": "53.0",
-        "battersFaced": 214,
-        "strikeOuts": 54,
-        "walks": 17,
-        "earnedRuns": 19,
-        "homeRuns": 2,
-        "starts": 12,
-        "era": 3.23,
-        "kPercent": 25.2,
-        "bbPercent": 7.9,
-        "kMinusBB": 17.3
-      },
-      "statsDate": "2026-10-06",
-      "statsUrl": "https://statsapi.mlb.com/api/v1/people/827734/stats?stats=season&group=hitting,pitching&season=2026&sportId=11",
-      "levelSplits": [
-        {
-          "level": "AAA",
-          "team": "Las Vegas Aviators",
-          "group": "pitching",
-          "k": 1,
-          "bb": 4,
-          "ip": "1.2",
-          "era": "43.20",
-          "battersFaced": 15
-        }
-      ],
-      "allLevelSplits": [
-        {
-          "level": "AAA",
-          "team": "Las Vegas Aviators",
-          "group": "pitching",
-          "k": 1,
-          "bb": 4,
-          "ip": "1.2",
-          "era": "43.20",
-          "battersFaced": 15
-        },
-        {
-          "level": "AA",
-          "team": "Midland RockHounds",
-          "group": "pitching",
-          "k": 53,
-          "bb": 13,
-          "ip": "51.1",
-          "era": "1.93",
-          "battersFaced": 199
-        }
-      ],
-      "rosterUrl": "https://statsapi.mlb.com/api/v1/teams/133/roster?rosterType=40Man&hydrate=person(stats(group=[hitting,pitching,fielding],type=[season],season=2026))",
-      "incumbentEvidence": [
-        {
-          "id": 622663,
-          "name": "Luis Severino",
-          "position": "P",
-          "type": "P",
-          "status": "Active",
-          "scope": "MLB",
-          "levels": [],
-          "stats": {
-            "pitching": {
-              "gamesPlayed": 12,
-              "gamesStarted": 12,
-              "inningsPitched": "62.2",
-              "outs": 188,
-              "era": "4.16",
-              "strikeOuts": 65,
-              "baseOnBalls": 31,
-              "battersFaced": 271
-            }
-          },
-          "fielding": [
-            {
-              "position": "P",
-              "games": 12
-            }
-          ],
-          "on40Man": true,
-          "profileRoute": null,
-          "competitionOrder": 1,
-          "competitionRole": "Editorial role competitor"
-        },
-        {
-          "id": 682052,
-          "name": "Jacob Lopez",
-          "position": "P",
-          "type": "P",
-          "status": "Active",
-          "scope": "MLB",
-          "levels": [],
-          "stats": {
-            "pitching": {
-              "gamesPlayed": 27,
-              "gamesStarted": 24,
-              "inningsPitched": "123.1",
-              "outs": 370,
-              "era": "5.47",
-              "strikeOuts": 112,
-              "baseOnBalls": 58,
-              "battersFaced": 551
-            }
-          },
-          "fielding": [
-            {
-              "position": "P",
-              "games": 27
-            }
-          ],
-          "on40Man": true,
-          "profileRoute": null,
-          "competitionOrder": 2,
-          "competitionRole": "Editorial role competitor"
-        },
-        {
-          "id": 806960,
-          "name": "Luis Morales",
-          "position": "P",
-          "type": "P",
-          "status": "Active",
-          "scope": "MLB",
-          "levels": [],
-          "stats": {
-            "pitching": {
-              "gamesPlayed": 5,
-              "gamesStarted": 2,
-              "inningsPitched": "16.0",
-              "outs": 48,
-              "era": "13.50",
-              "strikeOuts": 13,
-              "baseOnBalls": 14,
-              "battersFaced": 90
-            }
-          },
-          "fielding": [
-            {
-              "position": "P",
-              "games": 5
-            }
-          ],
-          "on40Man": true,
-          "profileRoute": null,
-          "competitionOrder": 3,
-          "competitionRole": "Editorial role competitor"
-        },
-        {
-          "id": 680684,
-          "name": "Gunnar Hoglund",
-          "position": "P",
-          "type": "P",
-          "status": "Active",
-          "scope": "MLB",
-          "levels": [],
-          "stats": {},
-          "fielding": [],
-          "on40Man": true,
-          "profileRoute": null,
-          "competitionOrder": 4,
-          "competitionRole": "Editorial role competitor"
-        },
-        {
-          "id": 695611,
-          "name": "Gage Jump",
-          "position": "P",
-          "type": "P",
-          "status": "Active",
-          "scope": "MLB",
-          "levels": [],
-          "stats": {
-            "pitching": {
-              "gamesPlayed": 20,
-              "gamesStarted": 20,
-              "inningsPitched": "98.2",
-              "outs": 296,
-              "era": "5.47",
-              "strikeOuts": 108,
-              "baseOnBalls": 46,
-              "battersFaced": 437
-            }
-          },
-          "fielding": [
-            {
-              "position": "P",
-              "games": 20
-            }
-          ],
-          "on40Man": true,
-          "profileRoute": null,
-          "competitionOrder": 5,
-          "competitionRole": "Editorial role competitor"
-        },
-        {
-          "id": 678022,
-          "name": "Jack Perkins",
-          "position": "P",
-          "type": "P",
-          "status": "Active",
-          "scope": "MLB",
-          "levels": [],
-          "stats": {
-            "hitting": {
-              "plateAppearances": 0,
-              "ops": "0.000",
-              "homeRuns": 0,
-              "stolenBases": 0
-            },
-            "pitching": {
-              "gamesPlayed": 37,
-              "gamesStarted": 17,
-              "inningsPitched": "121.0",
-              "outs": 363,
-              "era": "6.10",
-              "strikeOuts": 140,
-              "baseOnBalls": 51,
-              "battersFaced": 541
-            }
-          },
-          "fielding": [
-            {
-              "position": "P",
-              "games": 37
-            }
-          ],
-          "on40Man": true,
-          "profileRoute": null,
-          "competitionOrder": 6,
-          "competitionRole": "Editorial role competitor"
-        }
-      ],
-      "debutCheckDate": "2026-12-09",
-      "mlbDebutDate": null,
-      "birthDate": "2005-11-04",
-      "publishedEta": "2027",
-      "etaContext": "Saved source ETA; not a calibrated debut forecast.",
-      "depthReviewedAsOf": "2026-12-09",
-      "depthSourceUrls": [
-        "https://statsapi.mlb.com/api/v1/teams/133/roster?rosterType=40Man&hydrate=person(stats(group=[hitting,pitching,fielding],type=[season],season=2026))",
-        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/28/2026&endDate=12/09/2026&sportId=1"
-      ],
-      "depthScope": "Up to six relevant current 40-man role competitors, individually selected in editorial order. New signees may have no 2026 MLB usage; missing statistics are not zero. Known MiLB-only counts are explicitly labeled.",
-      "depthMinimumGames": null,
-      "depthPositions": [
-        "P"
-      ],
-      "depthSelection": "role-review",
-      "depthMaximumPlayers": 6,
-      "depthSeason": 2026,
-      "depthEligibleCompetitors": 6,
-      "depthOrdering": {
-        "asOf": "2026-12-09",
-        "basis": "Editorial role overlap; this is not a projected starting lineup, exhaustive roster or numerical promotion queue."
-      },
-      "research": {
-        "reviewedAsOf": "2026-12-09",
-        "assessment": "The saved 2026 regular season contains 53.0 innings, 54 strikeouts and 17 walks, with a 3.23 ERA. Counts describe performance, not measured pitch quality. The Athletics have Severino, Lopez, Morales, Hoglund, Jump and Perkins ahead in the current pitching picture; Springs has joined Tampa Bay. The arrival assessment weighs actual role access separately from talent rank and does not treat an incumbent departure as an assigned job.",
-        "firstRole": "His low-walk advanced sample offers a depth route, but 53 all-level innings leave a workload test before a lasting rotation assignment.",
-        "checkpoints": [
-          "Build innings without losing strike quality.",
-          "Sustain secondary execution against repeat looks."
-        ]
-      },
-      "offseasonUpdate": {
-        "asOf": "2026-12-09",
-        "summary": "The Athletics have Severino, Lopez, Morales, Hoglund, Jump and Perkins ahead in the current pitching picture; Springs has joined Tampa Bay.",
-        "interpretation": "His low-walk advanced sample offers a depth route, but 53 all-level innings leave a workload test before a lasting rotation assignment.",
-        "sourceUrls": [
-          "https://statsapi.mlb.com/api/v1/teams/133/roster?rosterType=40Man&hydrate=person(stats(group=[hitting,pitching,fielding],type=[season],season=2026))",
-          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/28/2026&endDate=12/09/2026&sportId=1"
-        ]
-      }
-    },
-    {
       "why": "The saved 2026 regular season contains 131.0 innings, 149 strikeouts and 30 walks, with a 2.27 ERA. Counts describe performance, not measured pitch quality. The advanced assignment makes a conditional arrival case worth tracking alongside the role-specific competition.",
       "observed": "The dated FanGraphs evaluation records FV 45 and selected tools: Fastball 50/50, Changeup 55/60, Command 35/60. These remain historical observations, not newly measured grades.",
       "scoutUrl": "https://blogs.fangraphs.com/baltimore-orioles-top-63-prospects/",
@@ -14731,6 +14426,377 @@
           "https://statsapi.mlb.com/api/v1/transactions?startDate=10/28/2026&endDate=12/09/2026&sportId=1"
         ]
       }
+    },
+    {
+      "name": "Leo De Vries",
+      "path": "development",
+      "role": "2027 infield debut watch as baseball activity resumes",
+      "teamId": 133,
+      "incumbents": [
+        "Jacob Wilson",
+        "Max Muncy",
+        "Zack Gelof",
+        "Isiah Kiner-Falefa",
+        "Darell Hernaiz",
+        "Joshua Kuroda-Grauer"
+      ],
+      "why": "His Double-A record supports the talent case. Recovery now comes first; a saved ETA and prospect rank do not establish readiness for normal hitting and throwing.",
+      "opportunity": "A return to baseball activity around spring preparation is a checkpoint, separate from full-game clearance. A 2027 debut remains plausible if he rebuilds healthy game repetitions and earns an infield assignment; the return date is not a guaranteed MLB arrival.",
+      "observed": "FanGraphs sees broad offensive potential but inconsistent accuracy on deeper shortstop throws, and identifies third base as a possible alternative behind Wilson.",
+      "checkpoint": "Confirm progression into hitting, throwing and then full competitive games after shoulder rehabilitation. Sustain advanced offensive production and routine infield throws before a later-2027 call-up decision.",
+      "monitor": "Confirm progression into hitting, throwing and then full competitive games after shoulder rehabilitation. Sustain advanced offensive production and routine infield throws before a later-2027 call-up decision. Review dated game evidence; do not infer uncollected pitch or batted-ball measurements.",
+      "scoutUrl": "https://blogs.fangraphs.com/athletics-top-36-prospects/",
+      "scoutDate": "2026-04-10",
+      "window": "2027 \u00b7 health, readiness and roster need dependent",
+      "need": "Jacob Wilson holds shortstop, while Max Muncy, Zack Gelof and Isiah Kiner-Falefa occupy other infield routes. De Vries' advanced Double-A foundation keeps a later-2027 opportunity relevant as his shoulder rehabilitation progresses.",
+      "research": {
+        "reviewedAsOf": "2026-12-09",
+        "assessment": "Across the saved 2026 regular-season levels, he produced 13 homers and 34 steals in 428 PA, with a 21.3% strikeout rate and 11.4% walk rate. These are all-level totals, not a Triple-A-only line. Jacob Wilson holds shortstop, while Max Muncy, Zack Gelof and Isiah Kiner-Falefa occupy other infield routes. De Vries' advanced Double-A foundation keeps a later-2027 opportunity relevant as his shoulder rehabilitation progresses. The arrival assessment weighs actual role access separately from talent rank and does not treat an incumbent departure as an assigned job.",
+        "firstRole": "A return to baseball activity around spring preparation is a checkpoint, separate from full-game clearance. A 2027 debut remains plausible if he rebuilds healthy game repetitions and earns an infield assignment; the return date is not a guaranteed MLB arrival.",
+        "checkpoints": [
+          "Confirm progression into hitting, throwing and then full competitive games after shoulder rehabilitation.",
+          "Sustain advanced offensive production and routine infield throws before a later-2027 call-up decision."
+        ]
+      },
+      "sourceUpdate": {
+        "name": "Leo De Vries",
+        "date": "2026-09-23",
+        "url": "https://www.mlb.com/milb/midland/news/leo-de-vries-texas-league-all-star",
+        "finding": "Midland confirmed right-shoulder labrum surgery and an expected eight-month recovery."
+      },
+      "playerId": "fantrax-067yc",
+      "mlbamId": 815888,
+      "mlbOrg": "ATH",
+      "position": "SS",
+      "age": 20,
+      "type": "H",
+      "level": "AA",
+      "leagueRank": 4,
+      "organization": "Shea Stadiums",
+      "stats": {
+        "group": "hitting",
+        "pa": 428,
+        "ab": 369,
+        "hits": 107,
+        "totalBases": 169,
+        "homeRuns": 13,
+        "stolenBases": 34,
+        "strikeOuts": 91,
+        "walks": 49,
+        "avg": 0.29,
+        "obp": 0.378,
+        "slg": 0.458,
+        "iso": 0.168,
+        "kPercent": 21.3,
+        "bbPercent": 11.4,
+        "bbK": 0.54
+      },
+      "statsDate": "2026-10-06",
+      "statsUrl": "https://statsapi.mlb.com/api/v1/people/815888/stats?stats=season&group=hitting,pitching&season=2026&sportId=11",
+      "levelSplits": [
+        {
+          "level": "AA",
+          "team": "Midland RockHounds",
+          "group": "hitting",
+          "k": 91,
+          "bb": 49,
+          "pa": 428,
+          "avg": ".290",
+          "slg": ".458",
+          "hr": 13,
+          "sb": 34
+        }
+      ],
+      "allLevelSplits": [
+        {
+          "level": "AA",
+          "team": "Midland RockHounds",
+          "group": "hitting",
+          "k": 91,
+          "bb": 49,
+          "pa": 428,
+          "avg": ".290",
+          "slg": ".458",
+          "hr": 13,
+          "sb": 34
+        }
+      ],
+      "rosterUrl": "https://statsapi.mlb.com/api/v1/teams/133/roster?rosterType=40Man&hydrate=person(stats(group=[hitting,pitching,fielding],type=[season],season=2026))",
+      "incumbentEvidence": [
+        {
+          "id": 805779,
+          "name": "Jacob Wilson",
+          "position": "SS",
+          "type": "H",
+          "status": "Active",
+          "scope": "MLB",
+          "levels": [],
+          "stats": {
+            "hitting": {
+              "plateAppearances": 337,
+              "ops": "0.685",
+              "homeRuns": 7,
+              "stolenBases": 4
+            }
+          },
+          "fielding": [
+            {
+              "position": "DH",
+              "games": 5
+            },
+            {
+              "position": "SS",
+              "games": 75
+            }
+          ],
+          "on40Man": true,
+          "profileRoute": null,
+          "competitionOrder": 1,
+          "competitionRole": "Editorial role competitor"
+        },
+        {
+          "id": 691777,
+          "name": "Max Muncy",
+          "position": "3B",
+          "type": "H",
+          "status": "Active",
+          "scope": "MLB",
+          "levels": [],
+          "stats": {
+            "hitting": {
+              "plateAppearances": 284,
+              "ops": "0.682",
+              "homeRuns": 9,
+              "stolenBases": 3
+            }
+          },
+          "fielding": [
+            {
+              "position": "DH",
+              "games": 22
+            },
+            {
+              "position": "3B",
+              "games": 56
+            },
+            {
+              "position": "LF",
+              "games": 4
+            },
+            {
+              "position": "SS",
+              "games": 1
+            }
+          ],
+          "on40Man": true,
+          "profileRoute": null,
+          "competitionOrder": 2,
+          "competitionRole": "Editorial role competitor"
+        },
+        {
+          "id": 680869,
+          "name": "Zack Gelof",
+          "position": "3B",
+          "type": "H",
+          "status": "Active",
+          "scope": "MLB",
+          "levels": [],
+          "stats": {
+            "hitting": {
+              "plateAppearances": 435,
+              "ops": "0.796",
+              "homeRuns": 22,
+              "stolenBases": 16
+            }
+          },
+          "fielding": [
+            {
+              "position": "3B",
+              "games": 70
+            },
+            {
+              "position": "LF",
+              "games": 17
+            },
+            {
+              "position": "CF",
+              "games": 16
+            },
+            {
+              "position": "DH",
+              "games": 2
+            },
+            {
+              "position": "2B",
+              "games": 19
+            },
+            {
+              "position": "RF",
+              "games": 4
+            }
+          ],
+          "on40Man": true,
+          "profileRoute": null,
+          "competitionOrder": 3,
+          "competitionRole": "Editorial role competitor"
+        },
+        {
+          "id": 643396,
+          "name": "Isiah Kiner-Falefa",
+          "position": "2B",
+          "type": "H",
+          "status": "Active",
+          "scope": "MLB",
+          "levels": [],
+          "stats": {
+            "hitting": {
+              "plateAppearances": 183,
+              "ops": "0.633",
+              "homeRuns": 2,
+              "stolenBases": 8
+            }
+          },
+          "fielding": [
+            {
+              "position": "3B",
+              "games": 8
+            },
+            {
+              "position": "1B",
+              "games": 1
+            },
+            {
+              "position": "DH",
+              "games": 1
+            },
+            {
+              "position": "SS",
+              "games": 19
+            },
+            {
+              "position": "2B",
+              "games": 43
+            }
+          ],
+          "on40Man": true,
+          "profileRoute": null,
+          "competitionOrder": 4,
+          "competitionRole": "Editorial role competitor"
+        },
+        {
+          "id": 687231,
+          "name": "Darell Hernaiz",
+          "position": "SS",
+          "type": "H",
+          "status": "Active",
+          "scope": "MLB",
+          "levels": [],
+          "stats": {
+            "hitting": {
+              "plateAppearances": 157,
+              "ops": "0.594",
+              "homeRuns": 1,
+              "stolenBases": 3
+            }
+          },
+          "fielding": [
+            {
+              "position": "3B",
+              "games": 14
+            },
+            {
+              "position": "RF",
+              "games": 1
+            },
+            {
+              "position": "SS",
+              "games": 31
+            },
+            {
+              "position": "2B",
+              "games": 12
+            }
+          ],
+          "on40Man": true,
+          "profileRoute": null,
+          "competitionOrder": 5,
+          "competitionRole": "Editorial role competitor"
+        },
+        {
+          "id": 811965,
+          "name": "Joshua Kuroda-Grauer",
+          "position": "3B",
+          "type": "H",
+          "status": "Active",
+          "scope": "MLB",
+          "levels": [],
+          "stats": {
+            "hitting": {
+              "plateAppearances": 74,
+              "ops": "0.899",
+              "homeRuns": 1,
+              "stolenBases": 0
+            }
+          },
+          "fielding": [
+            {
+              "position": "3B",
+              "games": 11
+            },
+            {
+              "position": "SS",
+              "games": 4
+            },
+            {
+              "position": "2B",
+              "games": 7
+            }
+          ],
+          "on40Man": true,
+          "profileRoute": null,
+          "competitionOrder": 6,
+          "competitionRole": "Editorial role competitor"
+        }
+      ],
+      "debutCheckDate": "2026-12-09",
+      "mlbDebutDate": null,
+      "sourceLabel": "FanGraphs scouting report",
+      "publishedEta": "2027",
+      "etaContext": "Saved source ETA; not a calibrated debut forecast.",
+      "birthDate": "2006-10-11",
+      "depthReviewedAsOf": "2026-12-09",
+      "depthScope": "Up to six relevant current 40-man role competitors, individually selected in editorial order. New signees may have no 2026 MLB usage; missing statistics are not zero. Known MiLB-only counts are explicitly labeled.",
+      "depthPositions": [
+        "SS"
+      ],
+      "depthMinimumGames": null,
+      "depthSeason": 2026,
+      "depthOrdering": {
+        "asOf": "2026-12-09",
+        "basis": "Editorial role overlap; this is not a projected starting lineup, exhaustive roster or numerical promotion queue."
+      },
+      "depthEligibleCompetitors": 6,
+      "depthMaximumPlayers": 6,
+      "depthDHEligibility": {
+        "minimumGames": 6,
+        "basis": "Editorial impact-power bat projection from the existing profile; DH is a plausible offensive route."
+      },
+      "rankAsOf": "2026-12-07",
+      "ownershipAsOf": "2026-11-23",
+      "depthSourceUrls": [
+        "https://statsapi.mlb.com/api/v1/teams/133/roster?rosterType=40Man&hydrate=person(stats(group=[hitting,pitching,fielding],type=[season],season=2026))",
+        "https://statsapi.mlb.com/api/v1/transactions?startDate=10/28/2026&endDate=12/09/2026&sportId=1"
+      ],
+      "depthSelection": "role-review",
+      "offseasonUpdate": {
+        "asOf": "2026-12-09",
+        "summary": "Jacob Wilson holds shortstop, while Max Muncy, Zack Gelof and Isiah Kiner-Falefa occupy other infield routes. De Vries' advanced Double-A foundation keeps a later-2027 opportunity relevant as his shoulder rehabilitation progresses.",
+        "interpretation": "A return to baseball activity around spring preparation is a checkpoint, separate from full-game clearance. A 2027 debut remains plausible if he rebuilds healthy game repetitions and earns an infield assignment; the return date is not a guaranteed MLB arrival.",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/teams/133/roster?rosterType=40Man&hydrate=person(stats(group=[hitting,pitching,fielding],type=[season],season=2026))",
+          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/28/2026&endDate=12/09/2026&sportId=1"
+        ]
+      }
     }
   ],
   "bioAudit": {
@@ -14749,7 +14815,7 @@
     "asOf": "2026-12-09",
     "previousCount": 30,
     "currentCount": 45,
-    "retained": 27,
+    "retained": 28,
     "added": [
       {
         "name": "Michael Forret",
@@ -14762,12 +14828,6 @@
         "mlbamId": 699314,
         "playerId": "fantrax-06mio",
         "reason": "Texas added Shota Imanaga and retains deGrom, Eovaldi, Gore, Leiter and Rocker, making the primary rotation competitive. A recall without a game appearance is not an MLB debut. Davalillo remains a possible depth call, with control against Triple-A hitters the key test."
-      },
-      {
-        "name": "Wei-En Lin",
-        "mlbamId": 827734,
-        "playerId": "fantrax-06op3",
-        "reason": "The Athletics have Severino, Lopez, Morales, Hoglund, Jump and Perkins ahead in the current pitching picture; Springs has joined Tampa Bay. His low-walk advanced sample offers a depth route, but 53 all-level innings leave a workload test before a lasting rotation assignment."
       },
       {
         "name": "Joseph Dzierwa",
@@ -14862,13 +14922,6 @@
     ],
     "removed": [
       {
-        "name": "Leo De Vries",
-        "reason": "Move from the immediate arrival shortlist to recovery monitoring after shoulder surgery. This is a timing and evidence decision; his talent ranking is unchanged.",
-        "sourceUrl": "https://www.mlb.com/news/leo-de-vries-successful-shoulder-surgery",
-        "mlbamId": 815888,
-        "playerId": "fantrax-067yc"
-      },
-      {
         "name": "Eli Willits",
         "reason": "Only 17 saved Double-A PA; sustained advanced-level preparation is a clearer next step than a specific 2027 MLB opening. Talent ranking is unchanged.",
         "sourceUrl": "https://statsapi.mlb.com/api/v1/people/816113/stats?stats=season&group=hitting,pitching&season=2026&sportId=11",
@@ -14884,6 +14937,12 @@
       }
     ],
     "ribbonPolicy": "Membership is the single source for page cards, profile sections and ribbons. Removed profiles remain available without arrival-watch promotion.",
-    "independentRankingsAndGradesChanged": false
+    "independentRankingsAndGradesChanged": false,
+    "followupChanges": {
+      "asOf": "2026-12-09",
+      "restored": "Leo De Vries",
+      "removed": "Wei-En Lin",
+      "reason": "De Vries remains a plausible 2027 debut as he resumes baseball activity; Lin's workload and development path make a 2027 arrival less likely. The watch remains at 45."
+    }
   }
 }
