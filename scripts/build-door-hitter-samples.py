@@ -1,7 +1,7 @@
 """Build display-only hitter samples. --refresh collects official counts; default replays frozen responses."""
 import argparse,concurrent.futures,datetime,json,pathlib,urllib.request
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-D=ROOT/'docs/door-opportunity-research-20261027'
+D=ROOT/'docs/door-opportunity-research-20261209'
 RAW=D/'Hitter_Sample_Responses.json'
 args=argparse.ArgumentParser();args.add_argument('--refresh',action='store_true');refresh=args.parse_args().refresh
 watch=json.loads((ROOT/'data/knocking-door-2027.json').read_text())

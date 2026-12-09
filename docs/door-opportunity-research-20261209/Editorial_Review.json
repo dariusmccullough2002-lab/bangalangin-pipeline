@@ -1,0 +1,882 @@
+{
+  "asOf": "2026-12-09",
+  "scope": "2027 debut watch from the existing league prospect/profile universe; not a universal ranking of every minor leaguer.",
+  "selection": "45 conditional arrival cases grouped by route. No rank cutoff or numerical debut probabilities.",
+  "removed": [
+    {
+      "name": "Leo De Vries",
+      "reason": "Move from the immediate arrival shortlist to recovery monitoring after shoulder surgery. This is a timing and evidence decision; his talent ranking is unchanged.",
+      "sourceUrl": "https://www.mlb.com/news/leo-de-vries-successful-shoulder-surgery"
+    },
+    {
+      "name": "Eli Willits",
+      "reason": "Only 17 saved Double-A PA; sustained advanced-level preparation is a clearer next step than a specific 2027 MLB opening. Talent ranking is unchanged.",
+      "sourceUrl": "https://statsapi.mlb.com/api/v1/people/816113/stats?stats=season&group=hitting,pitching&season=2026&sportId=11"
+    },
+    {
+      "name": "Kemp Alderman",
+      "reason": "Retain his normal profile but prioritize Cannarella and Compton for this finite watch after comparing the advanced offensive evidence and crowded Miami outfield. Removal is not a new scouting downgrade.",
+      "sourceUrl": "https://statsapi.mlb.com/api/v1/people/694580/stats?stats=season&group=hitting,pitching&season=2026&sportId=11"
+    }
+  ],
+  "players": [
+    {
+      "name": "Ryan Sloan",
+      "path": "rotation",
+      "role": "Rotation depth; possible Double-A jump",
+      "need": "Seattle's current rotation includes Gilbert, Kirby, Woo, Hancock and Kade Anderson. Bryce Miller's departure reduces one layer of competition.",
+      "opportunity": "A spot start can come before a permanent rotation place; an opening still depends on need and sustained starter execution.",
+      "checkpoints": [
+        "Hold secondary-pitch quality deeper into starts.",
+        "Keep the low-walk foundation against advanced hitters."
+      ],
+      "depthNames": [
+        "Logan Gilbert",
+        "George Kirby",
+        "Bryan Woo",
+        "Emerson Hancock",
+        "Kade Anderson"
+      ]
+    },
+    {
+      "name": "Liam Doyle",
+      "path": "rotation",
+      "role": "Starting depth with a possible shorter first role",
+      "need": "St. Louis has Liberatore, Pallante, McGreevy and Canning plus upper-level alternatives; there is no assigned vacancy.",
+      "opportunity": "A rotation audition or shorter assignment is plausible after more advanced strikes, rather than an automatic Opening Day place.",
+      "checkpoints": [
+        "Make the breaker usable for both strikes and chase.",
+        "Reduce hitter-friendly counts across consecutive outings."
+      ],
+      "depthNames": [
+        "Matthew Liberatore",
+        "Andre Pallante",
+        "Michael McGreevy",
+        "Griffin Canning",
+        "Quinn Mathews",
+        "Richard Fitts"
+      ]
+    },
+    {
+      "name": "Jamie Arnold",
+      "path": "development",
+      "role": "Health clearance, then rotation depth",
+      "need": "The Athletics retain Severino, Lopez, Morales, Hoglund and Jump. Jeffrey Springs is now with Tampa Bay.",
+      "opportunity": "A return to normal throwing and game work must precede a rotation audition; the September facial-fracture report did not establish a return date.",
+      "checkpoints": [
+        "Verify a normal competitive workload after the facial injury.",
+        "Earn fastball strikes without overusing the slider to rescue counts."
+      ],
+      "depthNames": [
+        "Luis Severino",
+        "Jacob Lopez",
+        "Luis Morales",
+        "Gunnar Hoglund",
+        "Gage Jump",
+        "Jack Perkins"
+      ]
+    },
+    {
+      "name": "Carlos Lagrange",
+      "path": "rotation",
+      "role": "Bullpen route alongside a longer-term starter path",
+      "need": "Luis Gil left the Yankees, but Cole, Fried, Rod\u00f3n, Warren and Schlittler remain, with Schmidt and Weathers among alternatives.",
+      "opportunity": "The previously reported relief experiment remains a narrower route than immediately winning a rotation job; Gil's exit does not give him a guaranteed spot.",
+      "checkpoints": [
+        "Repeat strikes and recovery on a relief schedule.",
+        "Evaluate changeup use separately if stretched back out."
+      ],
+      "depthNames": [
+        "Gerrit Cole",
+        "Max Fried",
+        "Carlos Rod\u00f3n",
+        "Will Warren",
+        "Cam Schlittler",
+        "Paul Blackburn"
+      ]
+    },
+    {
+      "name": "Jack Wenninger",
+      "path": "development",
+      "role": "Triple-A depth behind a reinforced rotation",
+      "need": "The Mets added Tarik Skubal and Riley Thompson; McLean, Tong, Senga, Manaea and Megill remain on the current roster.",
+      "opportunity": "Depth starts require both an actual need and better strike throwing; the offseason additions make an immediate rotation claim harder.",
+      "checkpoints": [
+        "Make the breaker a repeatable strike and finishing option.",
+        "Lower free passes over multiple Triple-A starts."
+      ],
+      "depthNames": [
+        "Tarik Skubal",
+        "Nolan McLean",
+        "Jonah Tong",
+        "Kodai Senga",
+        "Sean Manaea",
+        "Riley Thompson"
+      ]
+    },
+    {
+      "name": "Andrew Fischer",
+      "path": "lane",
+      "role": "Left-handed corner-infield power option",
+      "need": "Jake Bauers has left Milwaukee for Boston. Vaughn remains at first, while Ortiz, Hamilton, Adams and Made overlap in the corner-infield queue.",
+      "opportunity": "The departure creates a real competition, not three separate jobs for Fischer, Burke and Adams. Third-base competence preserves more routes.",
+      "checkpoints": [
+        "Improve contact against changeups in the strike zone.",
+        "Make routine third-base decisions dependable."
+      ],
+      "depthNames": [
+        "Andrew Vaughn",
+        "Joey Ortiz",
+        "David Hamilton",
+        "Luke Adams",
+        "Christian Yelich"
+      ]
+    },
+    {
+      "name": "Luke Adams",
+      "path": "lane",
+      "role": "Corner-infield reserve or first-base share",
+      "need": "Bauers' departure removes a first-base competitor, and Adams is on the 40-man roster. Vaughn is also right-handed, so the platoon fit is imperfect.",
+      "opportunity": "A corner-infield role is plausible if the bat produces enough damage and third base remains usable; a roster spot does not guarantee starts.",
+      "checkpoints": [
+        "Turn hittable strikes into meaningful damage.",
+        "Demonstrate reliable third-base innings."
+      ],
+      "depthNames": [
+        "Andrew Vaughn",
+        "Joey Ortiz",
+        "David Hamilton",
+        "Christian Yelich"
+      ]
+    },
+    {
+      "name": "Jesus Made",
+      "path": "lane",
+      "role": "Advanced infield bat seeking a defensive assignment",
+      "need": "Turang remains at second and Ortiz, Hamilton, Pratt, Williams and Adams share the infield picture. Bauers' exit changes first base rather than opening shortstop.",
+      "opportunity": "A reshuffle or corner-infield opportunity can precede an everyday shortstop job; several prospects are competing for the same plate appearances.",
+      "checkpoints": [
+        "Sustain contact quality against better execution.",
+        "Make routine footwork and throws consistent."
+      ],
+      "depthNames": [
+        "Brice Turang",
+        "Joey Ortiz",
+        "David Hamilton",
+        "Cooper Pratt",
+        "Jett Williams",
+        "Luke Adams"
+      ]
+    },
+    {
+      "name": "Sebastian Walcott",
+      "path": "lane",
+      "role": "Bat-first infield opportunity after defensive readiness",
+      "need": "Seager and Jung remain, while the current Rangers roster now includes Mullins and Nimmo in the outfield mix. No unclaimed everyday assignment is evident.",
+      "opportunity": "A debut needs a usable defensive home and enough healthy advanced work; DH at-bats also compete with established hitters.",
+      "checkpoints": [
+        "Show repeated defensive innings and normal recovery.",
+        "Prove the bat over a substantial advanced-level sample."
+      ],
+      "depthNames": [
+        "Corey Seager",
+        "Josh Jung",
+        "Cody Freeman",
+        "Ezequiel Duran",
+        "Brandon Nimmo",
+        "Jake Burger"
+      ]
+    },
+    {
+      "name": "Caleb Bonemer",
+      "path": "lane",
+      "role": "Third-base or flexible infield competition",
+      "need": "Murakami occupies first while Colson Montgomery, Meidroth and Vargas remain in the infield. Acu\u00f1a and Bergolla add alternatives.",
+      "opportunity": "Third base or a versatile reserve path is easier to justify than assuming the shortstop job opens; the 37-homer season still needs to translate.",
+      "checkpoints": [
+        "Handle fastballs up and away without losing spin coverage.",
+        "Improve routine throwing reliability."
+      ],
+      "depthNames": [
+        "Miguel Vargas",
+        "Colson Montgomery",
+        "Chase Meidroth",
+        "Luisangel Acu\u00f1a",
+        "Graham Pauley",
+        "William Bergolla Jr."
+      ]
+    },
+    {
+      "name": "Charlie Condon",
+      "path": "lane",
+      "role": "Corner bat competing for regular at-bats",
+      "need": "Colorado's current roster includes McCarthy and Castro alongside Beck, Moniak, Rumfield and Karros; first base and the corners remain shared competitions.",
+      "opportunity": "A corner-outfield or first-base share is possible if his impact outweighs contact and defensive limitations. Coors does not itself create a roster opening.",
+      "checkpoints": [
+        "Recognize spin without losing hard-fastball coverage.",
+        "Show workable corner defense across regular innings."
+      ],
+      "depthNames": [
+        "Jordan Beck",
+        "Mickey Moniak",
+        "Jake McCarthy",
+        "TJ Rumfield",
+        "Kyle Karros",
+        "Troy Johnston"
+      ]
+    },
+    {
+      "name": "Ralphy Velazquez",
+      "path": "lane",
+      "role": "Left-handed first-base or corner-outfield bat",
+      "need": "Manzardo and Kayfus remain at first, while Cleveland also has Kwan, DeLauter and Jo Adell in the outfield mix. Fry is no longer on the current 40-man roster.",
+      "opportunity": "A first-base opportunity depends on out-hitting existing options; an outfield route requires actual defensive trust.",
+      "checkpoints": [
+        "Maintain damage against advanced pitching.",
+        "Establish reliable positioning and routes if used outside first base."
+      ],
+      "depthNames": [
+        "Kyle Manzardo",
+        "CJ Kayfus",
+        "Steven Kwan",
+        "Chase DeLauter",
+        "Jo Adell",
+        "Angel Mart\u00ednez"
+      ]
+    },
+    {
+      "name": "Franklin Arias",
+      "path": "lane",
+      "role": "Shortstop depth with a possible infield reshuffle",
+      "need": "Boston retains Story and has Durbin, Mead and Monasterio in the infield. Bauers' addition affects first base rather than clearing shortstop.",
+      "opportunity": "Arias can force a decision with the bat and glove, but a reserve assignment or injury opening may come before an everyday shortstop role.",
+      "checkpoints": [
+        "Keep contact quality against stronger velocity.",
+        "Turn defensive polish into dependable full-game shortstop work."
+      ],
+      "depthNames": [
+        "Trevor Story",
+        "Caleb Durbin",
+        "Curtis Mead",
+        "Andruw Monasterio",
+        "Nick Sogard"
+      ]
+    },
+    {
+      "name": "Theo Gillen",
+      "path": "lane",
+      "role": "Outfield opportunity with a larger advanced sample",
+      "need": "Cedric Mullins has moved to Texas. Simpson, Melton, DeLuca, Suwinski and Mesa remain among Tampa Bay's outfield options.",
+      "opportunity": "A departure helps the competition, but Gillen still needs a larger upper-level body of work and a defensive role rather than a rank-based promotion.",
+      "checkpoints": [
+        "Reduce timing-related misses on strikes.",
+        "Show dependable center-field routes in competitive games."
+      ],
+      "depthNames": [
+        "Chandler Simpson",
+        "Jacob Melton",
+        "Jonny DeLuca",
+        "Jack Suwinski",
+        "Victor Mesa Jr.",
+        "Richie Palacios"
+      ]
+    },
+    {
+      "name": "Nelson Rada",
+      "path": "lane",
+      "role": "Center-field defense and reserve-outfield route",
+      "need": "Rada is already on the Angels' 40-man roster. Trout, Siri, Josh Lowe and Teodosio remain alternatives for outfield work.",
+      "opportunity": "Defense and running can earn a narrower first role before the bat supports everyday work; the 40-man place is logistical progress rather than a promised call-up.",
+      "checkpoints": [
+        "Sustain walks without passing up hittable pitches.",
+        "Add enough line-drive damage to avoid an offense-only bench risk."
+      ],
+      "depthNames": [
+        "Mike Trout",
+        "Jose Siri",
+        "Josh Lowe",
+        "Bryce Teodosio",
+        "Gustavo Campero",
+        "Raudi Rodriguez"
+      ]
+    },
+    {
+      "name": "Max Anderson",
+      "path": "lane",
+      "role": "Second-base depth in a crowded infield",
+      "need": "Gleyber Torres has signed with Philadelphia, but Detroit still has Keith, Hao-Yu Lee, McGonigle, Ha-Seong Kim and B\u00e1ez. A departed second baseman does not leave the spot vacant.",
+      "opportunity": "The bat could earn a second-base share or reserve opportunity if it beats the existing alternatives; defensive flexibility remains important.",
+      "checkpoints": [
+        "Handle firm velocity without a late load.",
+        "Keep production while demonstrating a second usable defensive assignment."
+      ],
+      "depthNames": [
+        "Colt Keith",
+        "Hao-Yu Lee",
+        "Kevin McGonigle",
+        "Ha-Seong Kim",
+        "Javier B\u00e1ez",
+        "Zach McKinstry"
+      ]
+    },
+    {
+      "name": "Parks Harber",
+      "path": "lane",
+      "role": "Third-base depth behind established corner bats",
+      "need": "Chapman holds third, while Devers and Eldridge overlap at first and DH. Schmitt and Mayer add infield flexibility.",
+      "opportunity": "A reserve or injury-replacement route is more realistic than treating an incumbent's old OPS as an available job.",
+      "checkpoints": [
+        "Cover spin down and away without opening early.",
+        "Maintain damage against high-end velocity."
+      ],
+      "depthNames": [
+        "Matt Chapman",
+        "Casey Schmitt",
+        "Rafael Devers",
+        "Bryce Eldridge",
+        "Marcelo Mayer"
+      ]
+    },
+    {
+      "name": "James Tibbs III",
+      "path": "lane",
+      "role": "Corner-outfield depth behind a full lineup",
+      "need": "Tucker, Teoscar Hern\u00e1ndez, Pages and De Paula remain, with Freeman and Ohtani occupying first base and DH; Royce Lewis adds another bat.",
+      "opportunity": "A transaction or injury is a more plausible opening than an immediate everyday promotion. The new bat depth reinforces that distinction.",
+      "checkpoints": [
+        "Keep damage against strong left-handers and velocity.",
+        "Make corner defense reliable enough for a reserve assignment."
+      ],
+      "depthNames": [
+        "Kyle Tucker",
+        "Teoscar Hern\u00e1ndez",
+        "Andy Pages",
+        "Josue De Paula",
+        "Alex Call",
+        "Royce Lewis"
+      ]
+    },
+    {
+      "name": "Enrique Bradfield Jr.",
+      "path": "lane",
+      "role": "Defense-and-speed reserve candidate",
+      "need": "Baltimore retained Luis Robert Jr. and has Cowser, Beavers and O'Neill among the outfield options. Bradfield's 40-man selection helps access, not playing-time certainty.",
+      "opportunity": "Center-field defense and running can create a bench route even with a crowded starting group; a full-time role needs more offensive impact.",
+      "checkpoints": [
+        "Improve damage on lower and softer pitches.",
+        "Sustain availability and productive contact over regular starts."
+      ],
+      "depthNames": [
+        "Luis Robert Jr.",
+        "Colton Cowser",
+        "Dylan Beavers",
+        "Tyler O'Neill",
+        "Christian Franklin"
+      ]
+    },
+    {
+      "name": "Blake Burke",
+      "path": "development",
+      "role": "Left-handed first-base competition",
+      "need": "Bauers is now with Boston, leaving Vaughn as Milwaukee's main current first-base incumbent. Adams and Fischer also compete for corner-infield at-bats.",
+      "opportunity": "The roster change makes Burke relevant, but his weak saved Triple-A production still requires improvement before a bat-only promotion case is convincing.",
+      "checkpoints": [
+        "Reach elevated velocity without losing slower-pitch coverage.",
+        "Show usable production against left-handers."
+      ],
+      "depthNames": [
+        "Andrew Vaughn",
+        "Luke Adams",
+        "Christian Yelich",
+        "Joey Ortiz",
+        "David Hamilton"
+      ]
+    },
+    {
+      "name": "Alfredo Duno",
+      "path": "development",
+      "role": "Catching development behind a renewed veteran tandem",
+      "need": "Cincinnati re-signed Stephenson and retains Trevino, with Banfield also on the 40-man roster.",
+      "opportunity": "An injury-driven catching need is possible, but receiving and regular development work may matter more than sitting on the MLB bench.",
+      "checkpoints": [
+        "Make receiving dependable across repeated starts.",
+        "Improve contact against elevated fastballs."
+      ],
+      "depthNames": [
+        "Tyler Stephenson",
+        "Jose Trevino",
+        "Will Banfield"
+      ]
+    },
+    {
+      "name": "Mike Sirota",
+      "path": "development",
+      "role": "Flexible outfield depth with contact work remaining",
+      "need": "Pages, Tucker, Teoscar Hern\u00e1ndez and De Paula crowd the Dodgers' outfield; Edman and Call offer additional coverage.",
+      "opportunity": "A center-capable reserve route is narrower than a regular corner job, and his nine saved Triple-A PA do not establish readiness.",
+      "checkpoints": [
+        "Time hittable pitches more consistently.",
+        "Show reliable center-field routes and sustained availability."
+      ],
+      "depthNames": [
+        "Andy Pages",
+        "Kyle Tucker",
+        "Teoscar Hern\u00e1ndez",
+        "Josue De Paula",
+        "Tommy Edman",
+        "Alex Call"
+      ]
+    },
+    {
+      "name": "Rainiel Rodriguez",
+      "path": "development",
+      "role": "Catching bat with a possible future third-base route",
+      "need": "Gorman has left the Cardinals, reducing one third-base hurdle. Saggese and Jordan remain there; Pag\u00e9s, Crooks, Bernal and Herrera crowd the catching picture.",
+      "opportunity": "The third-base idea broadens a future route, but no professional experience there should be assumed. Catching and first base remain separate competitions.",
+      "checkpoints": [
+        "Handle outer-half spin without excessive popups.",
+        "Show receiving quality or actual game repetitions at a new position."
+      ],
+      "depthNames": [
+        "Pedro Pag\u00e9s",
+        "Jimmy Crooks",
+        "Leo Bernal",
+        "Iv\u00e1n Herrera",
+        "Thomas Saggese",
+        "Blaze Jordan"
+      ]
+    },
+    {
+      "name": "Aidan Miller",
+      "path": "development",
+      "role": "Third-base opportunity after a healthy fall",
+      "need": "Bohm is now with Kansas City and Torres has joined Philadelphia at second. Turner remains at shortstop; Stott and Whitcomb offer other infield options.",
+      "opportunity": "His Fall League return strengthens the health case, while third base offers a more concrete route than displacing Turner. Sustained preparation still matters after the lost regular season.",
+      "checkpoints": [
+        "Carry healthy fall availability into a normal spring workload.",
+        "Translate contact and routine third-base throws against stronger competition."
+      ],
+      "depthNames": [
+        "Shay Whitcomb",
+        "Bryson Stott",
+        "Trea Turner",
+        "Otto Kemp",
+        "Gleyber Torres"
+      ]
+    },
+    {
+      "name": "Jarlin Susana",
+      "path": "development",
+      "role": "Managed pitching innings with a shorter-role option",
+      "need": "Washington added Nick Pivetta and has Cavalli, Irvin, Lord and other younger arms. Susana's 40-man place helps access but does not settle workload or role.",
+      "opportunity": "Shorter assignments or managed depth innings could precede a regular starting job; use the Fall League as a separate sample.",
+      "checkpoints": [
+        "Repeat healthy outings and normal recovery.",
+        "Throw competitive strikes with a usable third pitch when stretched out."
+      ],
+      "depthNames": [
+        "Nick Pivetta",
+        "Cade Cavalli",
+        "Jake Irvin",
+        "Brad Lord",
+        "DJ Herz",
+        "Connelly Early"
+      ]
+    },
+    {
+      "name": "Jaxon Wiggins",
+      "path": "development",
+      "role": "Depth innings behind a rebuilt Cubs rotation",
+      "need": "Chicago added Hiromi Itoh and Trevor Rogers, while Steele, Horton, Cabrera and Assad remain. Those additions materially raise the near-term competition.",
+      "opportunity": "An injury opening or shorter role is more plausible than a guaranteed rotation job; health and strike throwing must improve together.",
+      "checkpoints": [
+        "Sustain healthy outings with fewer free passes.",
+        "Make the breaker usable early in counts and as a finisher."
+      ],
+      "depthNames": [
+        "Hiromi Itoh",
+        "Trevor Rogers",
+        "Justin Steele",
+        "Cade Horton",
+        "Edward Cabrera",
+        "Javier Assad"
+      ]
+    },
+    {
+      "name": "Brandon Clarke",
+      "path": "development",
+      "role": "Advanced strikes before a St. Louis audition",
+      "need": "Liberatore, Pallante, McGreevy, Canning and other upper-level arms compete in St. Louis. No open rotation assignment is established.",
+      "opportunity": "A shorter first role remains possible if his health and fastball control permit; a Double-A label by itself does not establish readiness.",
+      "checkpoints": [
+        "Repeat competitive fastball strikes across outings.",
+        "Build a stable workload without assuming health from one appearance."
+      ],
+      "depthNames": [
+        "Matthew Liberatore",
+        "Andre Pallante",
+        "Michael McGreevy",
+        "Griffin Canning",
+        "Quinn Mathews",
+        "Richard Fitts"
+      ]
+    },
+    {
+      "name": "Caden Bodine",
+      "path": "lane",
+      "role": "Backup-catching competition with everyday upside",
+      "need": "Fortes has been traded to Boston. Liam Hicks and Kenny Piper remain on Tampa Bay's 40-man roster; Levins is additional minor-league depth.",
+      "opportunity": "An actual catching competition is a stronger route than most bats here have. Bodine still needs a roster decision and defensive trust rather than an automatic starting assignment.",
+      "checkpoints": [
+        "Keep the exceptional contact foundation against advanced execution.",
+        "Demonstrate game calling, receiving and workload under regular catching use."
+      ],
+      "depthNames": [
+        "Liam Hicks",
+        "Kenny Piper"
+      ]
+    },
+    {
+      "name": "Jefferson Rojas",
+      "path": "lane",
+      "role": "Middle-infield depth behind established starters",
+      "need": "The Mets have Lindor and Semien in the middle infield, Bichette and Baty at third, and Mauricio as another flexible option.",
+      "opportunity": "His advanced bat can support a reserve or injury-replacement case, but 27 all-level homers do not erase a crowded defensive assignment.",
+      "checkpoints": [
+        "Maintain contact and impact against Triple-A and MLB-quality pitching.",
+        "Show dependable play at multiple infield positions."
+      ],
+      "depthNames": [
+        "Francisco Lindor",
+        "Marcus Semien",
+        "Bo Bichette",
+        "Brett Baty",
+        "Ronny Mauricio",
+        "Jorge Polanco"
+      ]
+    },
+    {
+      "name": "Demetrio Crisantes",
+      "path": "lane",
+      "role": "Contact-oriented infield reserve possibility",
+      "need": "Marte, Perdomo and Arenado occupy the main Arizona infield positions. Fernandez, Torin and Groover supply alternatives.",
+      "opportunity": "A flexible reserve or injury replacement is more plausible than an immediate second-base takeover; his 40-man place removes only one procedural hurdle.",
+      "checkpoints": [
+        "Sustain strike-zone contact against better pitch execution.",
+        "Demonstrate enough defensive flexibility for a reserve role."
+      ],
+      "depthNames": [
+        "Ketel Marte",
+        "Geraldo Perdomo",
+        "Nolan Arenado",
+        "Jose Fernandez",
+        "Cristofer Torin",
+        "LuJames Groover"
+      ]
+    },
+    {
+      "name": "Jett Williams",
+      "path": "lane",
+      "role": "Speed and multi-position depth",
+      "need": "Milwaukee has Turang, Ortiz, Pratt and Adams in the infield, plus Mitchell, Chourio and Frelick in the outfield. Bauers' departure does not directly open Williams' positions.",
+      "opportunity": "His 40-man place and Triple-A experience support an injury or utility route, while the saved .384 slugging leaves an everyday offensive test.",
+      "checkpoints": [
+        "Turn selective counts into more damage on strikes.",
+        "Show usable defensive coverage across the actual positions assigned."
+      ],
+      "depthNames": [
+        "Brice Turang",
+        "Joey Ortiz",
+        "Cooper Pratt",
+        "Garrett Mitchell",
+        "Sal Frelick",
+        "Luke Adams"
+      ]
+    },
+    {
+      "name": "Seaver King",
+      "path": "lane",
+      "role": "Versatile infield opportunity after Triple-A production",
+      "need": "Abrams remains at short, House at third, and Nu\u00f1ez and Vivas provide alternatives. Washington also has several first-base and outfield options.",
+      "opportunity": "An infield reshuffle or reserve role could create a path, but no position switch by an incumbent is assumed.",
+      "checkpoints": [
+        "Sustain the advanced-level contact and power balance.",
+        "Earn defensive trust at more than one infield spot."
+      ],
+      "depthNames": [
+        "CJ Abrams",
+        "Brady House",
+        "Nasim Nu\u00f1ez",
+        "Jorbit Vivas",
+        "Yohandy Morales",
+        "Nate Furman"
+      ]
+    },
+    {
+      "name": "Brandon Compton",
+      "path": "development",
+      "role": "Power bat with a contact hurdle",
+      "need": "Miami retains Stowers, Caissie, Hern\u00e1ndez, Marsee and Conine, while Cannarella is another advanced outfielder and Grichuk has joined the roster.",
+      "opportunity": "The 36 all-level homers create interest, but the 33.7% strikeout rate and 67 Triple-A PA make better contact a prerequisite rather than a guaranteed call-up.",
+      "checkpoints": [
+        "Reduce empty swings without giving away the power.",
+        "Maintain production against Triple-A sequencing over a larger sample."
+      ],
+      "depthNames": [
+        "Kyle Stowers",
+        "Owen Caissie",
+        "Heriberto Hern\u00e1ndez",
+        "Jakob Marsee",
+        "Griffin Conine",
+        "Randal Grichuk"
+      ]
+    },
+    {
+      "name": "Cam Cannarella",
+      "path": "lane",
+      "role": "Center-field or fourth-outfielder competition",
+      "need": "Marsee occupies center in Miami, with Caissie, Stowers and Hern\u00e1ndez among the other outfield options. Conine and Ruiz also compete for use.",
+      "opportunity": "A center-capable reserve role is a narrower opening than a regular corner job. His 206 Triple-A PA provide more direct evidence than a token promotion.",
+      "checkpoints": [
+        "Keep contact and walks against advanced pitching.",
+        "Demonstrate enough center-field value to win a reserve assignment."
+      ],
+      "depthNames": [
+        "Jakob Marsee",
+        "Owen Caissie",
+        "Kyle Stowers",
+        "Heriberto Hern\u00e1ndez",
+        "Griffin Conine",
+        "Esteury Ruiz"
+      ]
+    },
+    {
+      "name": "Devin Taylor",
+      "path": "lane",
+      "role": "Advanced corner-outfield bat",
+      "need": "Butler and Soderstrom cover the Athletics' corners, Clarke handles center, and Rooker occupies DH. Bolte and Eaton add competition.",
+      "opportunity": "An injury or a corner-outfield share is the practical opening; his full-season production and 68 Triple-A PA need to survive better pitching.",
+      "checkpoints": [
+        "Reduce strikeouts against advanced velocity.",
+        "Provide reliable corner defense with enough impact for the role."
+      ],
+      "depthNames": [
+        "Lawrence Butler",
+        "Tyler Soderstrom",
+        "Denzel Clarke",
+        "Brent Rooker",
+        "Henry Bolte",
+        "Nate Eaton"
+      ]
+    },
+    {
+      "name": "Xavier Isaac",
+      "path": "development",
+      "role": "Power-first first-base or DH depth",
+      "need": "Aranda and Yandy D\u00edaz remain the main first-base/DH alternatives for Tampa Bay. Isaac is now on the current 40-man roster.",
+      "opportunity": "A bat-first opportunity requires an opening and better contact; high walks and power do not guarantee enough MLB contact to hold the role.",
+      "checkpoints": [
+        "Reduce in-zone misses against advanced pitching.",
+        "Carry impact production into a larger Triple-A sample."
+      ],
+      "depthNames": [
+        "Jonathan Aranda",
+        "Yandy D\u00edaz",
+        "Richie Palacios",
+        "Ryan Vilade"
+      ]
+    },
+    {
+      "name": "Bryce Mayer",
+      "path": "development",
+      "role": "Strike-throwing test before Houston depth innings",
+      "need": "Houston has added Tatsuya Imai, with Brown, Javier, Burrows, Blanco and other depth alternatives on the current roster.",
+      "opportunity": "The 140 strikeouts create a case for later depth work, but 51 walks in 102 innings make an immediate stable rotation assignment premature.",
+      "checkpoints": [
+        "Lower free passes without losing the swing-and-miss foundation.",
+        "Hold pitch execution and recovery through repeated starts."
+      ],
+      "depthNames": [
+        "Tatsuya Imai",
+        "Hunter Brown",
+        "Cristian Javier",
+        "Mike Burrows",
+        "Ronel Blanco",
+        "Hayden Wesneski"
+      ]
+    },
+    {
+      "name": "Jackson Ferris",
+      "path": "development",
+      "role": "40-man pitching depth behind a deep rotation",
+      "need": "Clay Holmes has joined the Dodgers, alongside Yamamoto, Snell, Glasnow and Sasaki. Sheehan and other optionable arms add depth.",
+      "opportunity": "A roster place makes a call-up administratively easier, but the saved 5.12 ERA and 54 walks in 109 innings require better execution before a sustained role.",
+      "checkpoints": [
+        "Throw more competitive early-count strikes.",
+        "Show repeatable secondary execution through a starter workload."
+      ],
+      "depthNames": [
+        "Yoshinobu Yamamoto",
+        "Blake Snell",
+        "Tyler Glasnow",
+        "Roki Sasaki",
+        "Clay Holmes",
+        "Emmet Sheehan"
+      ]
+    },
+    {
+      "name": "Michael Forret",
+      "path": "rotation",
+      "role": "Optionable rotation or bulk depth",
+      "need": "Baltimore added Freddy Peralta, while Bradish, Baz, Povich and Young remain among the current pitching options. Forret is on the 40-man roster.",
+      "opportunity": "The clear route is injury or workload coverage rather than an assumed rotation vacancy. His late-season activation supports participation, not a medical guarantee.",
+      "checkpoints": [
+        "Sustain health and strikes after the September IL stint.",
+        "Repeat secondary-pitch execution against advanced hitters."
+      ],
+      "depthNames": [
+        "Freddy Peralta",
+        "Kyle Bradish",
+        "Shane Baz",
+        "Cade Povich",
+        "Brandon Young",
+        "Braxton Bragg"
+      ]
+    },
+    {
+      "name": "David Davalillo",
+      "path": "rotation",
+      "role": "40-man starting or bulk depth",
+      "need": "Texas added Shota Imanaga and retains deGrom, Eovaldi, Gore, Leiter and Rocker, making the primary rotation competitive.",
+      "opportunity": "A recall without a game appearance is not an MLB debut. Davalillo remains a possible depth call, with control against Triple-A hitters the key test.",
+      "checkpoints": [
+        "Keep the splitter useful after earning fastball strikes.",
+        "Reduce the walk increase seen at the highest level."
+      ],
+      "depthNames": [
+        "Shota Imanaga",
+        "Jacob deGrom",
+        "Nathan Eovaldi",
+        "MacKenzie Gore",
+        "Jack Leiter",
+        "Kumar Rocker"
+      ]
+    },
+    {
+      "name": "Wei-En Lin",
+      "path": "rotation",
+      "role": "Young Triple-A left-handed depth",
+      "need": "The Athletics have Severino, Lopez, Morales, Hoglund, Jump and Perkins ahead in the current pitching picture; Springs has joined Tampa Bay.",
+      "opportunity": "His low-walk advanced sample offers a depth route, but 53 all-level innings leave a workload test before a lasting rotation assignment.",
+      "checkpoints": [
+        "Build innings without losing strike quality.",
+        "Sustain secondary execution against repeat looks."
+      ],
+      "depthNames": [
+        "Luis Severino",
+        "Jacob Lopez",
+        "Luis Morales",
+        "Gunnar Hoglund",
+        "Gage Jump",
+        "Jack Perkins"
+      ]
+    },
+    {
+      "name": "Jurrangelo Cijntje",
+      "path": "development",
+      "role": "Advanced starting depth with strike-throwing work",
+      "need": "St. Louis retains Liberatore, Pallante and McGreevy, with Canning, Mathews and Fitts among alternatives.",
+      "opportunity": "A 133-inning season supports a workload case, but 67 walks and a 4.87 ERA argue for more execution before a stable MLB role.",
+      "checkpoints": [
+        "Reduce free passes while retaining strikeouts.",
+        "Maintain consistent execution through repeated turns of a lineup."
+      ],
+      "depthNames": [
+        "Matthew Liberatore",
+        "Andre Pallante",
+        "Michael McGreevy",
+        "Griffin Canning",
+        "Quinn Mathews",
+        "Richard Fitts"
+      ]
+    },
+    {
+      "name": "Josue Briceno",
+      "path": "development",
+      "role": "Catching or first-base depth after a short return",
+      "need": "Dingler is Detroit's established catcher; Torkelson occupies first, while Liranzo and other bats overlap. Briceno is on the 40-man roster.",
+      "opportunity": "The 59 Triple-A PA and limited 169-PA season support a development-first watch. A catching opportunity needs receiving readiness, not only power.",
+      "checkpoints": [
+        "Build a sustained healthy catching workload.",
+        "Improve contact and damage at Triple-A before a bat-first fallback."
+      ],
+      "depthNames": [
+        "Dillon Dingler",
+        "Spencer Torkelson",
+        "Thayron Liranzo",
+        "Eduardo Valencia",
+        "Colt Keith"
+      ]
+    },
+    {
+      "name": "Hendry Mendez",
+      "path": "lane",
+      "role": "Outfield reserve after departures",
+      "need": "Larnach and Wallner have left Minnesota, but Jenkins, Buxton, Emmanuel Rodriguez, Roden and Martin remain. A place on the 40-man roster does not itself create starts.",
+      "opportunity": "His Triple-A experience and contact/OBP foundation support a reserve or injury route while stronger projected starters remain ahead.",
+      "checkpoints": [
+        "Keep selective contact productive against better pitching.",
+        "Offer reliable corner coverage and enough impact for a bench role."
+      ],
+      "depthNames": [
+        "Walker Jenkins",
+        "Byron Buxton",
+        "Emmanuel Rodriguez",
+        "Alan Roden",
+        "Austin Martin",
+        "Gabriel Gonzalez"
+      ]
+    },
+    {
+      "name": "Joseph Dzierwa",
+      "path": "rotation",
+      "role": "Double-A lefty with a strike-throwing foundation",
+      "need": "Baltimore's Peralta addition strengthens the rotation, with Bradish, Baz and several upper-level arms also in front. Dzierwa has no automatic roster opening.",
+      "opportunity": "The 131-inning, low-walk season makes an advanced promotion and later depth call plausible; upper-level proof and a roster decision are still needed.",
+      "checkpoints": [
+        "Keep the walk suppression against Triple-A hitters.",
+        "Sustain pitch quality and recovery under a higher-level workload."
+      ],
+      "depthNames": [
+        "Freddy Peralta",
+        "Kyle Bradish",
+        "Shane Baz",
+        "Cade Povich",
+        "Brandon Young",
+        "Michael Forret"
+      ]
+    }
+  ],
+  "healthAndContextSources": [
+    {
+      "name": "Leo De Vries shoulder surgery",
+      "date": "2026-09-14",
+      "url": "https://www.mlb.com/news/leo-de-vries-successful-shoulder-surgery"
+    },
+    {
+      "name": "Aidan Miller Fall League return",
+      "date": "2026-11",
+      "url": "https://www.mlb.com/dodgers/news/2026-arizona-fall-league-fall-stars-by-organization"
+    },
+    {
+      "name": "Jamie Arnold injury",
+      "date": "2026-09-09",
+      "url": "https://www.mlb.com/app-firstpitch/milb/news/athletics-prospects-leo-de-vries-jamie-arnold-injuries?t=mlb-pipeline-coverage"
+    },
+    {
+      "name": "Rays catching competition",
+      "date": "2026-11-18",
+      "url": "https://www.mlb.com/rays/news/rays-catching-picture-after-trading-nick-fortes"
+    }
+  ]
+}
