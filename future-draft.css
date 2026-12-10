@@ -37,3 +37,33 @@
 .future-kit-note p{font-size:.75rem;line-height:1.6;margin:10px 0}
 .future-kit-note a{font-size:.75rem;text-underline-offset:3px}
 .future-jersey use{paint-order:stroke;stroke-linejoin:round}
+
+/* Ranked board: the same player records drive cards and the compact list. */
+.future-board-viewbar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:-3px 0 17px}
+.future-board-viewbar>p{margin:0;color:#6c7c67;font-size:11px;line-height:1.6}
+.future-view-toggle{display:flex;gap:3px;flex-shrink:0;padding:4px;border:1px solid #d6decb;border-radius:8px;background:#e9edde}
+.future-view-toggle button{padding:9px 15px;font-size:11px;font-weight:700;background:transparent;border:0;border-radius:5px;color:#607254;cursor:pointer}
+.future-view-toggle button[aria-pressed=true]{background:#204b3e;color:#fffdf0;box-shadow:0 2px 4px #183e3220}
+.future-rank-chip{background:#e7edda;color:#315237;border:1px solid #c9d4b7;border-radius:4px;padding:2px 5px;letter-spacing:0;font-size:11px}
+.future-tier{display:inline-block;border:1px solid #d5dec7;border-radius:4px;background:#f0f3e9;color:#60764a;padding:2px 7px;font-size:9px;font-weight:700;line-height:1.4}
+.future-player-copy>.future-tier{margin-top:8px}
+.future-list-wrap{border:1px solid #d9dfd0;border-radius:10px;overflow:auto;background:#fffefa}
+.future-list{width:100%;border-collapse:collapse;margin:0;table-layout:auto}
+.future-list th{font-size:9px;letter-spacing:.09em;text-transform:uppercase;color:#687b60;background:#edf0e5;font-weight:700;text-align:left;white-space:nowrap;padding:14px 15px}
+.future-list td{padding:10px 15px;border-top:1px solid #e5e9dd;vertical-align:middle;font-size:11px;line-height:1.5;color:#527052}
+.future-list tr:hover td{background:#f6f8f0}
+.future-list .future-list-rank{font-family:'Barlow Condensed',sans-serif;font-size:25px;font-weight:800;color:#214939;width:58px;white-space:nowrap}
+.future-list-player{display:flex;gap:13px;align-items:center;min-width:180px;color:#1c4135;text-decoration:none}
+.future-list-player:hover b{text-decoration:underline;text-underline-offset:3px}
+.future-list-player b{font-size:13px;font-weight:750}
+.future-list-kit{display:block;width:42px;flex-shrink:0;filter:drop-shadow(0 3px 2px #29402d18)}
+.future-list-school-mobile{display:none}
+.future-list-focus{max-width:190px;color:#718065!important}
+.future-list-container .future-empty{padding:50px 24px}
+.future-profile-rank{display:flex;gap:13px;align-items:center;justify-content:center;border-top:1px solid #e0e6d7;border-bottom:1px solid #e0e6d7;padding:14px 0;margin-bottom:20px}
+.future-profile-rank>b{font-family:'Barlow Condensed',sans-serif;font-size:45px;line-height:1;color:#2f563a}
+.future-profile-rank>span{font-size:9px;letter-spacing:.08em;line-height:1.9;color:#758168}
+.future-specific-scouting{border-top:1px solid #e4e9db;padding-top:7px;margin-top:20px}
+.future-specific-scouting p{line-height:1.8}
+@media(max-width:1000px){.future-list .future-list-focus{display:none}.future-list th,.future-list td{padding-left:12px;padding-right:12px}}
+@media(max-width:650px){.future-board-viewbar{display:block}.future-board-viewbar>p{margin:0 0 12px;max-width:300px}.future-view-toggle{width:max-content}.future-view-toggle button{padding:9px 18px}.future-list .future-list-school{display:none}.future-list-school-mobile{display:block;color:#78866f;font-size:10px;margin-top:3px}.future-list-player{min-width:160px;gap:9px}.future-list-player b{font-size:12px}.future-list-kit{width:34px}.future-list .future-list-rank{font-size:22px;width:40px}.future-list th,.future-list td{padding:10px 8px}.future-list .future-tier{font-size:8px}.future-player-path{flex-wrap:wrap;gap:5px}}

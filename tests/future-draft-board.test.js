@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
-import {futureClassRows,futurePlayerCard,futurePathway,futureJersey} from '../future-draft.js';
+import {futureClassRows,futurePlayerCard,futurePlayerList,futurePathway,futureJersey} from '../future-draft.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/future-draft-research.json',import.meta.url)));
 test('class tabs keep verified research and unresolved identities separate',()=>{
  const before=JSON.stringify(data);assert.equal(futureClassRows(data.players).length,39);assert.equal(futureClassRows(data.players,{year:'2028'}).length,0);
@@ -24,7 +24,7 @@ test('all 39 candidates have distinct sourced profiles, checkpoints and board li
  assert.equal(new Set(research.profiles.map(r=>r.report)).size,39);
  for(const p of data.players){
   const r=research.profiles.find(r=>r.id===p.id);assert.ok(r,p.canonicalName);assert.equal(r.name,p.canonicalName);assert.equal(r.FYPDyear,p.FYPDyear);assert.equal(p.FYPDyear,2028);
-  assert.equal(r.checkpoints.length,2);assert.ok(r.sources.length);assert.ok(r.sources.every(s=>s.url.startsWith('https://')&&s.reviewedAt==='2026-12-09'));
+  assert.equal(r.checkpoints.length,2);assert.ok(r.sources.length);assert.ok(r.sources.every(s=>s.url.startsWith('https://')&&['2026-12-09','2026-12-10'].includes(s.reviewedAt)));
   const html=futureProfileHtml(p,r,futureJersey(p));assert.ok(html.includes('2028 FYPD'));assert.ok(html.includes('development-checkpoint'));assert.ok(html.includes('metricssection'));assert.ok(html.includes('Pipeline interpretation'));assert.ok(html.includes('href="#future-draft"'));assert.ok(!html.includes('gradebar'));assert.ok(!html.includes('Entry into pro baseball'));
   assert.ok(futurePlayerCard(p,r).includes('#future-player/'+p.id));
  }
@@ -36,4 +36,18 @@ import {buildProfileIndex,findProfiles} from '../home-search.js';
 test('all future scouting files are discoverable in global search under their own class',()=>{
  const index=buildProfileIndex({rankings:[]},{rankings:[]},[],undefined,undefined,undefined,undefined,undefined,undefined,data);
  for(const p of data.players){const hit=findProfiles(index,p.canonicalName);assert.equal(hit.length,1);assert.equal(hit[0].route,'#future-player/'+p.id);assert.ok(hit[0].context.includes('2028 FYPD'));}
+});
+
+test('preliminary watchlist ranks are complete, unique and identical across both datasets',()=>{
+ const rows=futureClassRows(data.players);assert.deepEqual(rows.map(p=>p.independentPipelineRank),Array.from({length:39},(_,i)=>i+1));
+ assert.deepEqual(rows.slice(0,5).map(p=>p.canonicalName),['Brendan Lawson','Landon Hairston','Gavin Kelly','Dylan Seward','Tomas Valincius']);
+ for(const p of rows){const r=research.profiles.find(r=>r.id===p.id);assert.equal(r.ranking.rank,p.independentPipelineRank);assert.equal(r.ranking.tier,p.rankingTier);assert.equal(r.scoutingDetails.length,2);assert.ok(r.scoutingDetails.every(n=>n.text.length>90));assert.ok(r.outlook.length>100);assert.equal(p.eligibleForActive2027FYPD,false);}
+ assert.ok(data.rankingMethodology.scope.includes('not the full'));assert.equal(data.rankingMethodology.coveredPlayers,39);
+});
+test('list and cards preserve original ranks under filters and link to the same profiles',()=>{
+ const reports=new Map(research.profiles.map(r=>[r.id,r]));const rows=futureClassRows(data.players,{pathway:'prep',position:'SS'});const html=futurePlayerList(rows,reports);
+ assert.ok(rows.length>1);assert.ok(rows[0].independentPipelineRank>1);assert.equal((html.match(/<tr>/g)||[]).length,rows.length+1);
+ for(const p of rows){assert.ok(html.includes('#'+p.independentPipelineRank+'</td>'));assert.ok(html.includes('#future-player/'+p.id));assert.ok(futurePlayerCard(p,reports.get(p.id)).includes('#'+p.independentPipelineRank+'</b>'));}
+ const alpha=futureClassRows(data.players,{sort:'name'});assert.equal(alpha[0].canonicalName,'Adrian Rodriguez');assert.equal(alpha[0].independentPipelineRank,17);
+ const safe=futurePlayerList([{...rows[0],canonicalName:'<img src=x onerror=alert(1)>'}],reports);assert.ok(!safe.includes('<img'));assert.ok(safe.includes('&lt;img'));
 });
