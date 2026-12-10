@@ -1307,6 +1307,53 @@
       "date": "2026-12-10",
       "retrievedDate": "2026-12-10",
       "context": "User-supplied Romero screenshot (IMG_7551.webp), reviewed December 10: Caracas CF, completed Padres signing, $20,000 bonus, 6-foot-1/170, 6.6-second 60-yard dash and five-tool projection. Date is review/report context, not an independently established contract date. Exact post permalink unavailable."
+    },
+    {
+      "id": "user-braves-six-20261210",
+      "name": "User-supplied six-player Atlanta signing report",
+      "url": "https://www.mlb.com/braves/roster/transactions",
+      "date": "2026-12-10",
+      "context": "User supplied a six-player report December 10. This URL is the official cross-check, not the original report. Five names matched December 8 transactions. Jeremi Raymond completion and SS designation remain supplied-report claims; no matching official record located. Signing venue does not establish nationality."
+    },
+    {
+      "id": "steven-lugo-mlb-20261208",
+      "name": "MLB \u2014 Steven Lugo identity and signing record",
+      "url": "https://www.mlb.com/player/steven-lugo-825440",
+      "date": "2026-12-08",
+      "retrievedDate": "2026-12-10",
+      "context": "Matched official MLB identity fields and December 8 Atlanta transaction; MLBAM 825440. No pitch or tool grades supplied. Identity API: https://statsapi.mlb.com/api/v1/people/825440"
+    },
+    {
+      "id": "roser-reynoso-mlb-20261208",
+      "name": "MLB \u2014 Roser Reynoso identity and signing record",
+      "url": "https://www.mlb.com/player/roser-reynoso-845293",
+      "date": "2026-12-08",
+      "retrievedDate": "2026-12-10",
+      "context": "Matched official MLB identity fields and December 8 Atlanta transaction; MLBAM 845293. No pitch or tool grades supplied. Identity API: https://statsapi.mlb.com/api/v1/people/845293"
+    },
+    {
+      "id": "freilyn-reyes-mlb-20261208",
+      "name": "MLB \u2014 Freilyn Reyes identity and signing record",
+      "url": "https://www.mlb.com/player/freilyn-reyes-832322",
+      "date": "2026-12-08",
+      "retrievedDate": "2026-12-10",
+      "context": "Matched official MLB identity fields and December 8 Atlanta transaction; MLBAM 832322. No pitch or tool grades supplied. Identity API: https://statsapi.mlb.com/api/v1/people/832322"
+    },
+    {
+      "id": "andripher-vizcaino-mlb-20261208",
+      "name": "MLB \u2014 Andripher Vizcaino identity and signing record",
+      "url": "https://www.mlb.com/player/andripher-vizcaino-845295",
+      "date": "2026-12-08",
+      "retrievedDate": "2026-12-10",
+      "context": "Matched official MLB identity fields and December 8 Atlanta transaction; MLBAM 845295. No pitch or tool grades supplied. Identity API: https://statsapi.mlb.com/api/v1/people/845295"
+    },
+    {
+      "id": "enmanuel-lafalaise-mlb-20261208",
+      "name": "MLB \u2014 Enmanuel Lafalaise identity and signing record",
+      "url": "https://www.mlb.com/player/enmanuel-lafalaise-845291",
+      "date": "2026-12-08",
+      "retrievedDate": "2026-12-10",
+      "context": "Matched official MLB identity fields and December 8 Atlanta transaction; MLBAM 845291. No pitch or tool grades supplied. Identity API: https://statsapi.mlb.com/api/v1/people/845291"
     }
   ],
   "players": [
@@ -18571,6 +18618,656 @@
           {
             "label": "Francys Romero \u2014 Samuel Lujano Padres signing report",
             "url": "https://x.com/FrancysRomero"
+          }
+        ],
+        "individualEditorialReview": true
+      }
+    },
+    {
+      "id": "steven-lugo",
+      "name": "Steven Lugo",
+      "aliases": [
+        "Steven Antonio Lugo"
+      ],
+      "mlbamId": 825440,
+      "position": "SS",
+      "type": "H",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "actualSigningPeriod": 2026,
+      "signingClass": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 initial evidence review",
+      "expectedOrganization": "ATL",
+      "officialOrganization": "ATL",
+      "signingDate": "2026-12-08",
+      "signingStatus": "Official signing \u2014 December 8, 2026",
+      "reportedBonusExpectation": null,
+      "reportedSigningBonusUSD": null,
+      "signingBonus": null,
+      "country": "Dominican Republic",
+      "birthCity": "Santo Domingo",
+      "birthDate": "2008-06-03",
+      "bats": "S",
+      "throws": "R",
+      "measurements": {
+        "height": "5' 10\"",
+        "weightLb": 190,
+        "source": "MLB official identity record",
+        "sourceDate": "2026-12-10",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/825440"
+      },
+      "sourceRanks": {},
+      "sourceIds": [
+        "steven-lugo-mlb-20261208",
+        "user-braves-six-20261210"
+      ],
+      "scoutingParagraphs": [
+        "MLB records Atlanta signing Steven Lugo on December 8, 2026. The official identity lists a switch-hitting shortstop who throws right-handed, born June 3, 2008 in Santo Domingo. Its measurements are 5-foot-10 and 190 pounds. The supplied six-player report called him a right-handed pitcher; this profile follows the official shortstop designation and retains the discrepancy.",
+        "Initial development focus: evaluate contact and swing decisions separately from each side of the plate, then establish whether his hands, range and throwing accuracy support shortstop. Switch-hitting is a verified bio detail, not proof of equivalent offensive ability from both sides.",
+        "No sourced contact, power, running or defensive grades were located. Body size alone does not establish game power or a move off shortstop. He remains an unranked international signing until competitive evidence supports a comparative evaluation."
+      ],
+      "profileContext": "Added December 10 after official identity and transaction review. Initial scouting questions are distinct from established player strengths.",
+      "research": {
+        "asOf": "2026-12-10",
+        "coverage": "Official MLB identity/transaction and supplied six-player report",
+        "verifiedContext": "Official Atlanta transaction December 8; MLBAM 825440. Listed biography retained from official identity record.",
+        "limitations": "No verified bonus, tool grades or detailed game scouting located. Development questions are not measured skills."
+      },
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-10",
+        "rationale": "Unranked pending player-specific game scouting and comparative evaluation.",
+        "basis": "Independent evidence review; signing timing and unavailable bonuses do not set talent rank.",
+        "confidence": "Low",
+        "sourceIds": [
+          "steven-lugo-mlb-20261208"
+        ]
+      },
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "actualFypdPick": null,
+      "researchAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-10",
+      "signingEvidence": {
+        "status": "official-signed",
+        "clubRecordVerified": true,
+        "sourceIds": [
+          "steven-lugo-mlb-20261208"
+        ]
+      },
+      "statusAudit": {
+        "asOf": "2026-12-10",
+        "outcome": "Official Atlanta signing dated December 8, separately from December 10 report.",
+        "sourceUrls": [
+          "https://www.mlb.com/player/steven-lugo-825440",
+          "https://statsapi.mlb.com/api/v1/people/825440"
+        ],
+        "method": "Matched MLBAM identity to official Atlanta transaction."
+      },
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "Current 2026-period signing. Fantasy draft year, ownership and availability require separate league confirmation.",
+      "developmentCheckpoint": {
+        "name": "Steven Lugo",
+        "topic": "Initial professional evidence",
+        "question": "Can Lugo produce competitive contact from both sides while handling shortstop?",
+        "baseline": "Separate left/right contact quality and decisions; review full-game shortstop actions.",
+        "positive": "Repeated game evidence supports the skills under review.",
+        "concern": "Game results or identity checks do not support the initial evaluation pathway.",
+        "window": "Official assignment and an initial sustained run of competitive games.",
+        "status": "Baseline pending \u00b7 no measured tool grades",
+        "reviewedAsOf": "2026-12-10",
+        "evidenceDate": "2026-12-10",
+        "sources": [
+          {
+            "label": "Official MLB identity and transaction",
+            "url": "https://www.mlb.com/player/steven-lugo-825440"
+          }
+        ],
+        "individualEditorialReview": true
+      },
+      "positionDiscrepancy": {
+        "suppliedReport": "RHP",
+        "officialRecord": "SS",
+        "note": "Official position retained; no pitching repertoire inferred."
+      }
+    },
+    {
+      "id": "roser-reynoso",
+      "name": "Roser Reynoso",
+      "aliases": [
+        "Roser Elian Reynoso"
+      ],
+      "mlbamId": 845293,
+      "position": "RHP",
+      "type": "P",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "actualSigningPeriod": 2026,
+      "signingClass": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 initial evidence review",
+      "expectedOrganization": "ATL",
+      "officialOrganization": "ATL",
+      "signingDate": "2026-12-08",
+      "signingStatus": "Official signing \u2014 December 8, 2026",
+      "reportedBonusExpectation": null,
+      "reportedSigningBonusUSD": null,
+      "signingBonus": null,
+      "country": "Dominican Republic",
+      "birthCity": "Los Alcarrizos",
+      "birthDate": "2007-02-04",
+      "bats": "R",
+      "throws": "R",
+      "measurements": {
+        "height": "6' 1\"",
+        "weightLb": 165,
+        "source": "MLB official identity record",
+        "sourceDate": "2026-12-10",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/845293"
+      },
+      "sourceRanks": {},
+      "sourceIds": [
+        "roser-reynoso-mlb-20261208",
+        "user-braves-six-20261210"
+      ],
+      "scoutingParagraphs": [
+        "Atlanta signed right-hander Roser Elian Reynoso on December 8, 2026. MLB lists a February 4, 2007 birth date, Los Alcarrizos birthplace, right/right handedness and 6-foot-1, 165-pound dimensions.",
+        "Initial development focus: document the fastball velocity and movement, identify each secondary offering, and assess strike throwing across multiple outings. No reliable repertoire or pitch-quality report was located, so neither a starting role nor a relief role is assigned.",
+        "The listed frame does not establish future velocity gains. Ranking, tool grades and MLB timetable remain open pending actual pitch and workload evidence."
+      ],
+      "profileContext": "Added December 10 after official identity and transaction review. Initial scouting questions are distinct from established player strengths.",
+      "research": {
+        "asOf": "2026-12-10",
+        "coverage": "Official MLB identity/transaction and supplied six-player report",
+        "verifiedContext": "Official Atlanta transaction December 8; MLBAM 845293. Listed biography retained from official identity record.",
+        "limitations": "No verified bonus, tool grades or detailed game scouting located. Development questions are not measured skills."
+      },
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-10",
+        "rationale": "Unranked pending player-specific game scouting and comparative evaluation.",
+        "basis": "Independent evidence review; signing timing and unavailable bonuses do not set talent rank.",
+        "confidence": "Low",
+        "sourceIds": [
+          "roser-reynoso-mlb-20261208"
+        ]
+      },
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "actualFypdPick": null,
+      "researchAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-10",
+      "signingEvidence": {
+        "status": "official-signed",
+        "clubRecordVerified": true,
+        "sourceIds": [
+          "roser-reynoso-mlb-20261208"
+        ]
+      },
+      "statusAudit": {
+        "asOf": "2026-12-10",
+        "outcome": "Official Atlanta signing dated December 8, separately from December 10 report.",
+        "sourceUrls": [
+          "https://www.mlb.com/player/roser-reynoso-845293",
+          "https://statsapi.mlb.com/api/v1/people/845293"
+        ],
+        "method": "Matched MLBAM identity to official Atlanta transaction."
+      },
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "Current 2026-period signing. Fantasy draft year, ownership and availability require separate league confirmation.",
+      "developmentCheckpoint": {
+        "name": "Roser Reynoso",
+        "topic": "Initial professional evidence",
+        "question": "What repertoire and strike-throwing foundation does Reynoso bring to professional games?",
+        "baseline": "Establish game velocity, pitch usage, strike location and recovery between outings.",
+        "positive": "Repeated game evidence supports the skills under review.",
+        "concern": "Game results or identity checks do not support the initial evaluation pathway.",
+        "window": "Official assignment and an initial sustained run of competitive games.",
+        "status": "Baseline pending \u00b7 no measured tool grades",
+        "reviewedAsOf": "2026-12-10",
+        "evidenceDate": "2026-12-10",
+        "sources": [
+          {
+            "label": "Official MLB identity and transaction",
+            "url": "https://www.mlb.com/player/roser-reynoso-845293"
+          }
+        ],
+        "individualEditorialReview": true
+      }
+    },
+    {
+      "id": "freilyn-reyes",
+      "name": "Freilyn Reyes",
+      "aliases": [
+        "Freilyn Reyes"
+      ],
+      "mlbamId": 832322,
+      "position": "SS",
+      "type": "H",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "actualSigningPeriod": 2026,
+      "signingClass": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 initial evidence review",
+      "expectedOrganization": "ATL",
+      "officialOrganization": "ATL",
+      "signingDate": "2026-12-08",
+      "signingStatus": "Official signing \u2014 December 8, 2026",
+      "reportedBonusExpectation": null,
+      "reportedSigningBonusUSD": null,
+      "signingBonus": null,
+      "country": "Dominican Republic",
+      "birthCity": "Hato Mayor",
+      "birthDate": "2008-09-12",
+      "bats": null,
+      "throws": "R",
+      "measurements": {
+        "height": "5' 7\"",
+        "weightLb": 150,
+        "source": "MLB official identity record",
+        "sourceDate": "2026-12-10",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/832322"
+      },
+      "sourceRanks": {},
+      "sourceIds": [
+        "freilyn-reyes-mlb-20261208",
+        "user-braves-six-20261210"
+      ],
+      "scoutingParagraphs": [
+        "MLB records a December 8, 2026 Atlanta signing for shortstop Freilyn Reyes. Its identity file lists a September 12, 2008 birth date, Hato Mayor birthplace, right-handed throwing and 5-foot-7, 150-pound dimensions. The official record does not supply a batting side.",
+        "Initial development focus: establish the bat-to-ball and strike-zone foundation against professional pitching, alongside range, hands and throwing accuracy at shortstop. These are evaluation questions; the current source record does not establish strengths in those areas.",
+        "A same-name academy roster has different dimensions, without enough identity evidence to reconcile it confidently. This profile retains the official measurements and leaves batting side unassigned. No numerical grades or precise ranking are inferred from size, signing timing or the shortstop label."
+      ],
+      "profileContext": "Added December 10 after official identity and transaction review. Initial scouting questions are distinct from established player strengths.",
+      "research": {
+        "asOf": "2026-12-10",
+        "coverage": "Official MLB identity/transaction and supplied six-player report",
+        "verifiedContext": "Official Atlanta transaction December 8; MLBAM 832322. Listed biography retained from official identity record.",
+        "limitations": "No verified bonus, tool grades or detailed game scouting located. Development questions are not measured skills."
+      },
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-10",
+        "rationale": "Unranked pending player-specific game scouting and comparative evaluation.",
+        "basis": "Independent evidence review; signing timing and unavailable bonuses do not set talent rank.",
+        "confidence": "Low",
+        "sourceIds": [
+          "freilyn-reyes-mlb-20261208"
+        ]
+      },
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "actualFypdPick": null,
+      "researchAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-10",
+      "signingEvidence": {
+        "status": "official-signed",
+        "clubRecordVerified": true,
+        "sourceIds": [
+          "freilyn-reyes-mlb-20261208"
+        ]
+      },
+      "statusAudit": {
+        "asOf": "2026-12-10",
+        "outcome": "Official Atlanta signing dated December 8, separately from December 10 report.",
+        "sourceUrls": [
+          "https://www.mlb.com/player/freilyn-reyes-832322",
+          "https://statsapi.mlb.com/api/v1/people/832322"
+        ],
+        "method": "Matched MLBAM identity to official Atlanta transaction."
+      },
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "Current 2026-period signing. Fantasy draft year, ownership and availability require separate league confirmation.",
+      "developmentCheckpoint": {
+        "name": "Freilyn Reyes",
+        "topic": "Initial professional evidence",
+        "question": "Can Reyes establish a usable offensive foundation and remain effective at shortstop?",
+        "baseline": "Review contact against velocity and spin, swing decisions, defensive range and throws.",
+        "positive": "Repeated game evidence supports the skills under review.",
+        "concern": "Game results or identity checks do not support the initial evaluation pathway.",
+        "window": "Official assignment and an initial sustained run of competitive games.",
+        "status": "Baseline pending \u00b7 no measured tool grades",
+        "reviewedAsOf": "2026-12-10",
+        "evidenceDate": "2026-12-10",
+        "sources": [
+          {
+            "label": "Official MLB identity and transaction",
+            "url": "https://www.mlb.com/player/freilyn-reyes-832322"
+          }
+        ],
+        "individualEditorialReview": true
+      }
+    },
+    {
+      "id": "andripher-vizcaino",
+      "name": "Andripher Vizcaino",
+      "aliases": [
+        "Andripher Vizcaino",
+        "Andrifer Vizcaino",
+        "Andrifer Vizca\u00edno",
+        "Andripher Vizca\u00edno"
+      ],
+      "mlbamId": 845295,
+      "position": "OF",
+      "type": "H",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "actualSigningPeriod": 2026,
+      "signingClass": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 initial evidence review",
+      "expectedOrganization": "ATL",
+      "officialOrganization": "ATL",
+      "signingDate": "2026-12-08",
+      "signingStatus": "Official signing \u2014 December 8, 2026",
+      "reportedBonusExpectation": null,
+      "reportedSigningBonusUSD": null,
+      "signingBonus": null,
+      "country": "Dominican Republic",
+      "birthCity": "El Seibo",
+      "birthDate": "2009-01-28",
+      "bats": "L",
+      "throws": "R",
+      "measurements": {
+        "height": null,
+        "weightLb": 182,
+        "source": "MLB official identity record",
+        "sourceDate": "2026-12-10",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/845295"
+      },
+      "sourceRanks": {},
+      "sourceIds": [
+        "andripher-vizcaino-mlb-20261208",
+        "user-braves-six-20261210"
+      ],
+      "scoutingParagraphs": [
+        "Atlanta signed outfielder Andripher Vizcaino on December 8, 2026. MLB lists a January 28, 2009 birth date, El Seibo birthplace, left-handed batting, right-handed throwing and a weight of 182 pounds. A height is not supplied in the retrieved official identity record.",
+        "The official spelling is Andripher; Andrifer Vizcaino is retained as a search alias from the supplied report. The OF designation does not establish center-field capability or a specific corner assignment.",
+        "Initial development focus: document contact quality and decisions from the left side while establishing speed, routes and arm utility in game action. No sourced power, speed or fielding grade was located. Future role and rank remain unassigned rather than inferred from his age or weight."
+      ],
+      "profileContext": "Added December 10 after official identity and transaction review. Initial scouting questions are distinct from established player strengths.",
+      "research": {
+        "asOf": "2026-12-10",
+        "coverage": "Official MLB identity/transaction and supplied six-player report",
+        "verifiedContext": "Official Atlanta transaction December 8; MLBAM 845295. Listed biography retained from official identity record.",
+        "limitations": "No verified bonus, tool grades or detailed game scouting located. Development questions are not measured skills."
+      },
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-10",
+        "rationale": "Unranked pending player-specific game scouting and comparative evaluation.",
+        "basis": "Independent evidence review; signing timing and unavailable bonuses do not set talent rank.",
+        "confidence": "Low",
+        "sourceIds": [
+          "andripher-vizcaino-mlb-20261208"
+        ]
+      },
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "actualFypdPick": null,
+      "researchAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-10",
+      "signingEvidence": {
+        "status": "official-signed",
+        "clubRecordVerified": true,
+        "sourceIds": [
+          "andripher-vizcaino-mlb-20261208"
+        ]
+      },
+      "statusAudit": {
+        "asOf": "2026-12-10",
+        "outcome": "Official Atlanta signing dated December 8, separately from December 10 report.",
+        "sourceUrls": [
+          "https://www.mlb.com/player/andripher-vizcaino-845295",
+          "https://statsapi.mlb.com/api/v1/people/845295"
+        ],
+        "method": "Matched MLBAM identity to official Atlanta transaction."
+      },
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "Current 2026-period signing. Fantasy draft year, ownership and availability require separate league confirmation.",
+      "developmentCheckpoint": {
+        "name": "Andripher Vizcaino",
+        "topic": "Initial professional evidence",
+        "question": "What offensive foundation and outfield role emerge in competitive games?",
+        "baseline": "Track left-handed contact and decisions, actual defensive assignment, routes and baserunning.",
+        "positive": "Repeated game evidence supports the skills under review.",
+        "concern": "Game results or identity checks do not support the initial evaluation pathway.",
+        "window": "Official assignment and an initial sustained run of competitive games.",
+        "status": "Baseline pending \u00b7 no measured tool grades",
+        "reviewedAsOf": "2026-12-10",
+        "evidenceDate": "2026-12-10",
+        "sources": [
+          {
+            "label": "Official MLB identity and transaction",
+            "url": "https://www.mlb.com/player/andripher-vizcaino-845295"
+          }
+        ],
+        "individualEditorialReview": true
+      }
+    },
+    {
+      "id": "enmanuel-lafalaise",
+      "name": "Enmanuel Lafalaise",
+      "aliases": [
+        "Enmanuel Jesus Lafalaise"
+      ],
+      "mlbamId": 845291,
+      "position": "RHP",
+      "type": "P",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "actualSigningPeriod": 2026,
+      "signingClass": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 initial evidence review",
+      "expectedOrganization": "ATL",
+      "officialOrganization": "ATL",
+      "signingDate": "2026-12-08",
+      "signingStatus": "Official signing \u2014 December 8, 2026",
+      "reportedBonusExpectation": null,
+      "reportedSigningBonusUSD": null,
+      "signingBonus": null,
+      "country": "Dominican Republic",
+      "birthCity": "San Francisco De Macoris",
+      "birthDate": "2005-02-04",
+      "bats": "R",
+      "throws": "R",
+      "measurements": {
+        "height": "6' 0\"",
+        "weightLb": 190,
+        "source": "MLB official identity record",
+        "sourceDate": "2026-12-10",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/845291"
+      },
+      "sourceRanks": {},
+      "sourceIds": [
+        "enmanuel-lafalaise-mlb-20261208",
+        "user-braves-six-20261210"
+      ],
+      "scoutingParagraphs": [
+        "MLB records Atlanta signing right-hander Enmanuel Jesus Lafalaise on December 8, 2026 under MLBAM 845291. The record lists a February 4, 2005 birth date, San Francisco de Macoris birthplace, right/right handedness and 6-foot, 190-pound dimensions.",
+        "A separate Rangers record exists for Jesus Enmanuel Lafalaise under MLBAM 821611, with a matching birth date but different name order and dimensions. The relationship between those records is unresolved. This profile does not import the Rangers player\u2019s statistics, assignments or scouting into the Atlanta identity.",
+        "Initial development focus: resolve the identity discrepancy and establish Atlanta\u2019s assignment, repertoire and game workload. No supported pitch grades, starter projection or MLB ETA are assigned. At age 21, age alone supplies neither a ceiling nor evidence of professional readiness."
+      ],
+      "profileContext": "Added December 10 after official identity and transaction review. Initial scouting questions are distinct from established player strengths.",
+      "research": {
+        "asOf": "2026-12-10",
+        "coverage": "Official MLB identity/transaction and supplied six-player report",
+        "verifiedContext": "Official Atlanta transaction December 8; MLBAM 845291. Listed biography retained from official identity record.",
+        "limitations": "No verified bonus, tool grades or detailed game scouting located. Development questions are not measured skills."
+      },
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-10",
+        "rationale": "Unranked pending player-specific game scouting and comparative evaluation.",
+        "basis": "Independent evidence review; signing timing and unavailable bonuses do not set talent rank.",
+        "confidence": "Low",
+        "sourceIds": [
+          "enmanuel-lafalaise-mlb-20261208"
+        ]
+      },
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "actualFypdPick": null,
+      "researchAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-10",
+      "signingEvidence": {
+        "status": "official-signed",
+        "clubRecordVerified": true,
+        "sourceIds": [
+          "enmanuel-lafalaise-mlb-20261208"
+        ]
+      },
+      "statusAudit": {
+        "asOf": "2026-12-10",
+        "outcome": "Official Atlanta signing dated December 8, separately from December 10 report.",
+        "sourceUrls": [
+          "https://www.mlb.com/player/enmanuel-lafalaise-845291",
+          "https://statsapi.mlb.com/api/v1/people/845291"
+        ],
+        "method": "Matched MLBAM identity to official Atlanta transaction."
+      },
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "Current 2026-period signing. Fantasy draft year, ownership and availability require separate league confirmation.",
+      "developmentCheckpoint": {
+        "name": "Enmanuel Lafalaise",
+        "topic": "Initial professional evidence",
+        "question": "Can the official identity and prior playing history be reconciled before evaluating the arm?",
+        "baseline": "Resolve the two MLBAM records, then establish Atlanta assignment, arsenal and competitive workload.",
+        "positive": "Repeated game evidence supports the skills under review.",
+        "concern": "Game results or identity checks do not support the initial evaluation pathway.",
+        "window": "Official assignment and an initial sustained run of competitive games.",
+        "status": "Baseline pending \u00b7 no measured tool grades",
+        "reviewedAsOf": "2026-12-10",
+        "evidenceDate": "2026-12-10",
+        "sources": [
+          {
+            "label": "Official MLB identity and transaction",
+            "url": "https://www.mlb.com/player/enmanuel-lafalaise-845291"
+          }
+        ],
+        "individualEditorialReview": true
+      },
+      "identityReview": {
+        "status": "unresolved-similar-record",
+        "otherMlbamId": 821611,
+        "otherName": "Jesus Enmanuel Lafalaise",
+        "sharedBirthDate": "2005-02-04",
+        "note": "No stats or transaction history merged across IDs pending identity reconciliation."
+      }
+    },
+    {
+      "id": "jeremi-raymond",
+      "name": "Jeremi Raymond",
+      "aliases": [],
+      "mlbamId": null,
+      "position": "SS",
+      "type": "H",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period \u2014 reported",
+      "actualSigningPeriod": 2026,
+      "signingClass": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 identity and scouting verification pending",
+      "expectedOrganization": "ATL",
+      "officialOrganization": null,
+      "signingDate": null,
+      "signingStatus": "Completed Atlanta signing reported \u2014 reviewed December 10, 2026",
+      "reportedBonusExpectation": null,
+      "reportedSigningBonusUSD": null,
+      "signingBonus": null,
+      "country": null,
+      "birthDate": null,
+      "bats": null,
+      "throws": null,
+      "measurements": null,
+      "sourceRanks": {},
+      "sourceIds": [
+        "user-braves-six-20261210"
+      ],
+      "scoutingParagraphs": [
+        "The supplied six-player report identifies shortstop Jeremi Raymond as one of Atlanta\u2019s current-period international signings in the Dominican Republic. A matching official MLB/MiLB identity or Atlanta transaction was not located in this review. The report is retained with its verification status visible.",
+        "The listed SS position is a supplied-report designation, not an established professional defensive assignment. Birth date, nationality, handedness, measurements, bonus and training background remain unverified; the signing venue does not establish nationality.",
+        "The next step is an official identity match and assignment, followed by player-specific contact, approach and defensive evidence. No hitting, power, speed or arm strengths are invented from the position label. He remains unranked and outside any confirmed fantasy draft class."
+      ],
+      "profileContext": "Initial reported signing file added December 10. Official identity, exact signing date and scouting are pending.",
+      "research": {
+        "asOf": "2026-12-10",
+        "coverage": "Supplied six-player signing report; official cross-check incomplete",
+        "verifiedContext": "User-supplied report names Jeremi Raymond, SS, Atlanta.",
+        "limitations": "No matching official identity or transaction located. Biography, bonus, tools and exact contract date remain unverified."
+      },
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-10",
+        "rationale": "Unranked pending official identity confirmation and player-specific scouting.",
+        "basis": "Evidence-limited initial coverage; no inferred talent rank.",
+        "confidence": "Low",
+        "sourceIds": [
+          "user-braves-six-20261210"
+        ]
+      },
+      "toolGrades": null,
+      "projections": null,
+      "researchAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-10",
+      "signingEvidence": {
+        "status": "reported-signed",
+        "clubRecordVerified": false,
+        "reportedAt": "2026-12-10",
+        "sourceIds": [
+          "user-braves-six-20261210"
+        ],
+        "note": "Signing completion is supplied-report information, not independently verified."
+      },
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "Reported 2026 international signing; fantasy draft year and availability remain unconfirmed.",
+      "developmentCheckpoint": {
+        "name": "Jeremi Raymond",
+        "topic": "Identity confirmation and first game evidence",
+        "question": "Can the reported signing be matched to an official player identity and assignment?",
+        "baseline": "Supplied report lists SS and Atlanta; no verified bio or tool evidence.",
+        "positive": "Official identity and transaction corroborate the report, followed by competitive game evidence.",
+        "concern": "Name or identity mismatch prevents reliable linkage to professional evidence.",
+        "window": "Next official transaction, roster or assignment update.",
+        "status": "Identity verification pending",
+        "reviewedAsOf": "2026-12-10",
+        "evidenceDate": "2026-12-10",
+        "sources": [
+          {
+            "label": "Official Atlanta transaction cross-check",
+            "url": "https://www.mlb.com/braves/roster/transactions"
           }
         ],
         "individualEditorialReview": true
