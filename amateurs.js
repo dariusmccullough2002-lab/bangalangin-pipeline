@@ -1230,19 +1230,22 @@ const money=n=>n==null?'—':new Intl.NumberFormat('en-US',{style:'currency',cur
 const sourceList=sources=>sources.map(s=>`<div class="source-entry"><h3>${esc(s.name)}</h3><p class="muted">${esc(s.date??'Original publication date unavailable')} · ${esc(s.context)}</p>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><u>Open source ↗</u></a>`:''}</div>`).join('');
 const intlEntryCard=(p,data)=>{
  const official=!!p.officialOrganization;
+ const reportedSigned=p.signingEvidence?.status==='reported-signed'&&!official;
  const statusRaw=String(p.signingStatus??'').toLowerCase();
  const reported=/reported/.test(statusRaw)||!!p.novemberUpdate;
  const expected=/expected/.test(statusRaw)||(!official&&!!p.expectedOrganization);
  const kind=official?'signed':reported?'reported':expected?'expected':'unsigned';
- const label=official?'Officially signed':reported?'Reported agreement':expected?'Expected agreement':'Unsigned amateur';
+ const label=official?'Officially signed':reportedSigned?'Signed · reported':reported?'Reported agreement':expected?'Expected agreement':'Unsigned amateur';
  const org=p.officialOrganization??p.expectedOrganization??null;
  const main=official
   ?`Signed with ${org??'an MLB organization'}.`
+  :reportedSigned?`Completed signing with ${org??'an MLB organization'} reported; independent club record not yet verified.`
   :org
    ?`Not yet officially signed to an MLB organization.`
    :'Not yet signed to an MLB organization.';
  const detail=official
   ?`${org??'MLB organization'} signing${p.signingDate?' recorded '+p.signingDate:' recorded on this profile'}.`
+  :reportedSigned?`Reporter-confirmed completion${p.signingEvidence.reportedAt?' · reviewed '+p.signingEvidence.reportedAt:''}. Exact contract date remains unverified.`
   :org
    ?`${kind==='reported'?'Reported':'Expected'} ${p.classYear??''} international agreement with ${org}; not an official signing.`
    :`No verified MLB organization or agreement is recorded yet.`;
