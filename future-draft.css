@@ -33,3 +33,7 @@
 .future-scout-checkpoint>.future-profile-kicker,.future-scout-evidence>.future-profile-kicker{margin-top:0}
 .future-profile-sources{margin-top:20px}
 @media(max-width:640px){.future-profile-shirt .future-jersey{width:165px}.future-checkpoint-row{gap:14px}.future-scout-profile .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.future-kit-note summary{font-weight:700;cursor:pointer;color:#58715e}
+.future-kit-note p{font-size:.75rem;line-height:1.6;margin:10px 0}
+.future-kit-note a{font-size:.75rem;text-underline-offset:3px}
+.future-jersey use{paint-order:stroke;stroke-linejoin:round}
