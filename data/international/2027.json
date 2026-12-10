@@ -1,7 +1,7 @@
 {
   "id": "international-2027-october",
   "title": "J15 Candidates",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "status": "Provisional amateur evaluation",
   "methodology": "Independent editorial scouting and dynasty comparison: contact, decisions, usable impact, athleticism, position, pitcher/catcher development and evidence quality. BA bonus rank informs market awareness separately and does not determine talent. Supplied ranks are retained as researchTalentRank/researchDynastyRank; effective ranks incorporate reviewed omitted and mixed-period prospects. All prior profiles and ranks are retained in history.",
   "sources": [
@@ -1283,6 +1283,30 @@
       "date": "2026-12-08",
       "url": "https://www.si.com/mlb/reds/onsi/cincinnati-reds-sign-intriguing-international-pitching-prospect-01m9aydx3bx0",
       "context": "Dated account relaying Romero\u2019s bonus, velocity, height and academy reporting; no numerical secondary-pitch or command grades."
+    },
+    {
+      "id": "mejia-milb-20261208",
+      "name": "MiLB \u2014 Jens Mejia official identity and signing transaction",
+      "url": "https://www.milb.com/player/jens-mejia-843822",
+      "date": "2026-12-08",
+      "retrievedDate": "2026-12-10",
+      "context": "Confirms full name, October 23, 2008 birth date, R/R, 5-foot-11/165 and Tampa Bay signing December 8; no professional statistics listed."
+    },
+    {
+      "id": "romero-mejia-20261210",
+      "name": "Francys Romero \u2014 Jens Emmanuel Mej\u00eda signing and repertoire report",
+      "url": "https://x.com/FrancysRomero",
+      "date": "2026-12-10",
+      "retrievedDate": "2026-12-10",
+      "context": "User-supplied Romero screenshot (IMG_7550.webp), cross-checked against indexed Romero reporting. $10,000 bonus; 94\u201395 mph fastball, high-spin slider, changeup and potential starting role are reported scouting, not verified pitch tracking. Exact post permalink unavailable."
+    },
+    {
+      "id": "romero-lujano-20261210",
+      "name": "Francys Romero \u2014 Samuel Lujano Padres signing report",
+      "url": "https://x.com/FrancysRomero",
+      "date": "2026-12-10",
+      "retrievedDate": "2026-12-10",
+      "context": "User-supplied Romero screenshot (IMG_7551.webp), reviewed December 10: Caracas CF, completed Padres signing, $20,000 bonus, 6-foot-1/170, 6.6-second 60-yard dash and five-tool projection. Date is review/report context, not an independently established contract date. Exact post permalink unavailable."
     }
   ],
   "players": [
@@ -18309,6 +18333,248 @@
       "fypdEligibility": "provisional",
       "leagueEligibilityNote": "Excluded by default pending 2027 league eligibility, current ownership and an independent draft valuation review. Current-period signing is confirmed; fantasy availability is separate.",
       "simulatorResearchOnly": true
+    },
+    {
+      "id": "jens-emmanuel-mejia",
+      "name": "Jens Emmanuel Mej\u00eda",
+      "position": "RHP",
+      "type": "P",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "signingClass": 2026,
+      "actualSigningPeriod": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 initial professional evidence pending",
+      "expectedOrganization": "TB",
+      "officialOrganization": "TB",
+      "reportedBonusExpectation": "$10,000 (Francys Romero; reviewed December 10, 2026)",
+      "reportedSigningBonusUSD": 10000,
+      "signingBonus": null,
+      "sourceRanks": {},
+      "sourceIds": [
+        "mejia-milb-20261208",
+        "romero-mejia-20261210"
+      ],
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "actualFypdPick": null,
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-10",
+        "rationale": "Initial source-backed coverage; no precise cross-player talent placement assigned before professional evidence and a comparative ranking review.",
+        "basis": "Independent scouting review; bonus size does not determine talent rank.",
+        "confidence": "Low",
+        "evidenceDate": "2026-12-10",
+        "sourceIds": [
+          "mejia-milb-20261208",
+          "romero-mejia-20261210"
+        ]
+      },
+      "researchAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-10",
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "2026 international-period signing. Fantasy draft year and current roster availability require separate league confirmation.",
+      "classAudit": {
+        "asOf": "2026-12-10",
+        "category": "recent 2026 international signing",
+        "leagueEligibilitySeparate": true,
+        "note": "Signing period and player coverage do not establish 2027 or 2028 FYPD eligibility."
+      },
+      "aliases": [
+        "Jens Mejia",
+        "Jens Emmanuel Mejia",
+        "Jens Emmanuel Mejia Lara"
+      ],
+      "mlbamId": 843822,
+      "signingDate": "2026-12-08",
+      "signingStatus": "Official signing \u2014 December 8, 2026",
+      "country": "Dominican Republic",
+      "birthDate": "2008-10-23",
+      "bats": "R",
+      "throws": "R",
+      "age": 18,
+      "measurements": {
+        "height": "5' 11\"",
+        "weightLb": 165,
+        "source": "MiLB official player record",
+        "sourceDate": "2026-12-10",
+        "sourceUrl": "https://www.milb.com/player/jens-mejia-843822"
+      },
+      "scoutingParagraphs": [
+        "MiLB confirms that Tampa Bay signed Jens Emmanuel Mej\u00eda on December 8, 2026. Its record identifies the Peravia, Dominican Republic right-hander as born October 23, 2008, with a 5-foot-11, 165-pound frame and right/right handedness. Francys Romero reports a $10,000 bonus; the official transaction does not independently verify that amount.",
+        "Romero describes a fastball at 94\u201395 mph, a slider with substantial spin and a usable changeup. He also reports encouraging pitchability and command. These are attributed scouting observations; no public tracking sample establishes movement, spin rate, strike percentage or individual pitch grades.",
+        "Pipeline interpretation: three reported offerings give Mej\u00eda a plausible starting development path. The changeup is particularly important for handling opposite-handed hitters, while the slider must produce game misses. A starting role remains a projection until he sustains strikes, velocity and recovery across multiple outings.",
+        "Development priorities are locating the fastball without losing its reported velocity, landing and finishing with the slider, and using the changeup in competitive counts. If the third pitch or command stalls, a shorter role becomes a possible alternative. Neither outcome has an assigned probability.",
+        "MiLB currently lists no professional statistics. His initial profile therefore carries no numerical tool grades, MLB ETA or production forecast. Current-period signing status remains separate from league draft eligibility."
+      ],
+      "profileContext": "Added December 10, 2026 after official identity/signing verification and review of Romero-attributed scouting. Initial coverage is unranked pending comparative evaluation.",
+      "research": {
+        "asOf": "2026-12-10",
+        "coverage": "Official MiLB identity/transaction and attributed Romero scouting",
+        "verifiedContext": "MLBAM 843822; Tampa Bay signing December 8, 2008-10-23 DOB, R/R, 5-foot-11/165.",
+        "limitations": "Reported bonus and repertoire are not independently measured. No professional statistics or verified workload, pitch shapes or command grades."
+      },
+      "signingEvidence": {
+        "status": "official-signed",
+        "clubRecordVerified": true,
+        "sourceIds": [
+          "mejia-milb-20261208"
+        ]
+      },
+      "statusAudit": {
+        "asOf": "2026-12-10",
+        "outcome": "Official MiLB record confirms Tampa Bay signing December 8.",
+        "sourceUrls": [
+          "https://www.milb.com/player/jens-mejia-843822"
+        ],
+        "method": "Matched full name, Dominican birthplace, age, throwing hand and club to MLBAM 843822."
+      },
+      "developmentCheckpoint": {
+        "name": "Jens Emmanuel Mej\u00eda",
+        "topic": "Starter repertoire and sustainable strikes",
+        "question": "Can the reported three-pitch mix hold its quality and strike throwing over full starts?",
+        "baseline": "Reported 94\u201395 mph fastball, slider and changeup; no affiliated statistics listed.",
+        "positive": "Repeated competitive starts retain velocity, slider misses and usable changeups with manageable walks.",
+        "concern": "Velocity fades, walks persist or the changeup is avoided against opposite-handed hitters.",
+        "window": "First professional assignment and a sustained run of competitive games.",
+        "status": "Initial scouting baseline \u00b7 professional evidence pending",
+        "evidenceDate": "2026-12-10",
+        "reviewedAsOf": "2026-12-10",
+        "sources": [
+          {
+            "label": "MiLB \u2014 Jens Mejia official identity and signing transaction",
+            "url": "https://www.milb.com/player/jens-mejia-843822"
+          },
+          {
+            "label": "Francys Romero \u2014 Jens Emmanuel Mej\u00eda signing and repertoire report",
+            "url": "https://x.com/FrancysRomero"
+          }
+        ],
+        "individualEditorialReview": true
+      }
+    },
+    {
+      "id": "samuel-lujano",
+      "name": "Samuel Lujano",
+      "position": "CF",
+      "type": "H",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "signingClass": 2026,
+      "actualSigningPeriod": 2026,
+      "pipelineRank": null,
+      "pipelineTalentRank": null,
+      "pipelineDynastyRank": null,
+      "tier": "Unranked \u2014 initial professional evidence pending",
+      "expectedOrganization": "SD",
+      "officialOrganization": null,
+      "reportedBonusExpectation": "$20,000 (Francys Romero; reviewed December 10, 2026)",
+      "reportedSigningBonusUSD": 20000,
+      "signingBonus": null,
+      "sourceRanks": {},
+      "sourceIds": [
+        "romero-lujano-20261210"
+      ],
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "actualFypdPick": null,
+      "riskLevel": "Very high",
+      "ranking": {
+        "asOf": "2026-12-10",
+        "rationale": "Initial source-backed coverage; no precise cross-player talent placement assigned before professional evidence and a comparative ranking review.",
+        "basis": "Independent scouting review; bonus size does not determine talent rank.",
+        "confidence": "Low",
+        "evidenceDate": "2026-12-10",
+        "sourceIds": [
+          "romero-lujano-20261210"
+        ]
+      },
+      "researchAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-10",
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "2026 international-period signing. Fantasy draft year and current roster availability require separate league confirmation.",
+      "classAudit": {
+        "asOf": "2026-12-10",
+        "category": "recent 2026 international signing",
+        "leagueEligibilitySeparate": true,
+        "note": "Signing period and player coverage do not establish 2027 or 2028 FYPD eligibility."
+      },
+      "aliases": [],
+      "mlbamId": null,
+      "signingDate": null,
+      "signingStatus": "Completed Padres signing reported \u2014 reviewed December 10, 2026",
+      "country": "Venezuela",
+      "birthCity": "Caracas",
+      "birthDate": null,
+      "bats": null,
+      "throws": null,
+      "measurements": {
+        "height": "6' 1\"",
+        "weightLb": 170,
+        "source": "Francys Romero \u2014 user-supplied signing report",
+        "sourceDate": "2026-12-10",
+        "sourceUrl": "https://x.com/FrancysRomero"
+      },
+      "scoutingParagraphs": [
+        "Francys Romero reports that Caracas, Venezuela center fielder Samuel Lujano has completed a signing with San Diego for $20,000. The supplied signing photograph shows him wearing a Padres cap while signing documents. A matching official MLB/MiLB identity record and exact contract date were not located in this review; the completion is labeled reporter-confirmed.",
+        "Romero lists Lujano at 6-foot-1 and 170 pounds and reports a 6.6-second 60-yard dash. That is an encouraging athletic marker for a center-field prospect, but the testing conditions are unavailable. It is not an official professional sprint-speed measurement, defensive grade or stolen-base projection.",
+        "Pipeline interpretation: the immediate attraction is a speed-and-center-field development path with room for physical growth. The reported athleticism could help on the bases and in outfield coverage, provided his reads, routes and decisions translate to games. Those skills still require direct competitive evidence.",
+        "Romero describes potential across all five tools. That is an upside projection rather than evidence of five established major-league-caliber tools. Public contact rates, swing decisions, batted-ball quality and arm measurements are not available, so the hit, power and throwing components remain open questions.",
+        "Development priorities are making consistent contact against professional velocity and breaking balls, showing strike-zone discipline, and converting speed into efficient baserunning and center-field defense. Strength gains matter only if usable impact improves while preserving mobility. Exact age, birth date and handedness remain unverified; no numerical grades, MLB ETA or production forecast are assigned."
+      ],
+      "profileContext": "Added December 10, 2026 from the supplied Francys Romero signing report. Reporter-confirmed completion is distinguished from an independently verified club record. Initial coverage remains unranked.",
+      "research": {
+        "asOf": "2026-12-10",
+        "coverage": "User-supplied Francys Romero completed-signing and athleticism report",
+        "verifiedContext": "The supplied report identifies Samuel Lujano as a Caracas center fielder signed by San Diego; $20,000, 6-foot-1/170 and 6.6-second 60 are attributed to Romero.",
+        "limitations": "No matching official identity/transaction record located; exact signing date, age, birth date, handedness and professional performance unverified. Five-tool upside is projection."
+      },
+      "signingEvidence": {
+        "status": "reported-signed",
+        "clubRecordVerified": false,
+        "reportedAt": "2026-12-10",
+        "sourceIds": [
+          "romero-lujano-20261210"
+        ],
+        "note": "Review date is not an established contract date."
+      },
+      "statusAudit": {
+        "asOf": "2026-12-10",
+        "outcome": "Completed Padres signing reported by Romero; official identity/transaction not independently located.",
+        "sourceUrls": [
+          "https://x.com/FrancysRomero",
+          "https://statsapi.mlb.com/api/v1/people/search?names=Samuel%20Lujano"
+        ],
+        "method": "Compared supplied named signing report and photograph with an official name search and Padres December transaction review.",
+        "limitation": "No matching official record does not invalidate the reported signing. No same-name record was substituted."
+      },
+      "developmentCheckpoint": {
+        "name": "Samuel Lujano",
+        "topic": "Contact foundation and center-field translation",
+        "question": "Can reported speed translate into center-field value while a usable professional bat develops?",
+        "baseline": "Reported 6.6-second 60-yard dash and CF designation; game contact, impact and defense unverified.",
+        "positive": "Competitive contact and swing decisions accompany efficient routes and baserunning.",
+        "concern": "Breaking balls expose the bat or reads prevent speed from producing defensive value.",
+        "window": "First professional assignment and a sustained run of competitive games.",
+        "status": "Initial scouting baseline \u00b7 professional evidence pending",
+        "evidenceDate": "2026-12-10",
+        "reviewedAsOf": "2026-12-10",
+        "sources": [
+          {
+            "label": "Francys Romero \u2014 Samuel Lujano Padres signing report",
+            "url": "https://x.com/FrancysRomero"
+          }
+        ],
+        "individualEditorialReview": true
+      }
     }
   ],
   "researchAsOf": "2026-12-01",
