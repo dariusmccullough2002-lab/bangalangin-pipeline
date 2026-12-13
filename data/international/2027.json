@@ -1,7 +1,7 @@
 {
   "id": "international-2027-october",
   "title": "J15 Candidates",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-12",
   "status": "Provisional amateur evaluation",
   "methodology": "Independent editorial scouting and dynasty comparison: contact, decisions, usable impact, athleticism, position, pitcher/catcher development and evidence quality. BA bonus rank informs market awareness separately and does not determine talent. Supplied ranks are retained as researchTalentRank/researchDynastyRank; effective ranks incorporate reviewed omitted and mixed-period prospects. All prior profiles and ranks are retained in history.",
   "sources": [
@@ -1354,6 +1354,27 @@
       "date": "2026-12-08",
       "retrievedDate": "2026-12-10",
       "context": "Matched official MLB identity fields and December 8 Atlanta transaction; MLBAM 845291. No pitch or tool grades supplied. Identity API: https://statsapi.mlb.com/api/v1/people/845291"
+    },
+    {
+      "id": "romero-hechevarria-20261212",
+      "name": "Francys Romero \u2014 Yorlan Hechevarria signing report",
+      "url": "https://x.com/FrancysRomero",
+      "date": "2026-12-12",
+      "context": "User-supplied IMG_7560.webp: completed Saturday signing, $40,000 plus scholarship, Cuban RHP, age 18, Chiqui Mejias Academy in Bonao, 92\u201395 mph fastball, athletic starter projection. Exact post permalink unavailable; no independent MLB transaction found."
+    },
+    {
+      "id": "romero-nunez-20261211",
+      "name": "Francys Romero \u2014 Hector Nu\u00f1ez signing report",
+      "url": "https://x.com/FrancysRomero",
+      "date": "2026-12-11",
+      "context": "User-supplied IMG_7568.webp dated December 11: $25,000, age 18, Mexican LHP, 6-foot-1/170, Toros program, 88\u201391 mph; physical and velocity projection are reported."
+    },
+    {
+      "id": "toros-nunez-20261211",
+      "name": "Toros de Tijuana \u2014 H\u00e9ctor N\u00fa\u00f1ez signing announcement",
+      "url": "https://torosdetijuana.com/index.php/los-campeones-toros-de-tijuana-exportan-a-hector-nunez-a-padres-de-san-diego/2026/12/",
+      "date": "2026-12-11",
+      "context": "Originating club confirms completed Padres signing; full identity, DOB 2008-08-26, Chihuahua, academy path, November 21 showcase and reported repertoire. Club-report readings, not public pitch tracking."
     }
   ],
   "players": [
@@ -1537,6 +1558,13 @@
           "pipelineRank": 1,
           "pipelineTalentRank": 1,
           "pipelineDynastyRank": 1
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 1,
+          "pipelineDynastyRank": 1,
+          "pipelineTalentRank": 1
         }
       ],
       "researchTalentRank": 1,
@@ -1779,6 +1807,13 @@
           "pipelineRank": 2,
           "pipelineTalentRank": 2,
           "pipelineDynastyRank": 2
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 2,
+          "pipelineDynastyRank": 2,
+          "pipelineTalentRank": 2
         }
       ],
       "researchTalentRank": 2,
@@ -2014,6 +2049,13 @@
           "pipelineRank": 3,
           "pipelineTalentRank": 4,
           "pipelineDynastyRank": 3
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 3,
+          "pipelineDynastyRank": 3,
+          "pipelineTalentRank": 4
         }
       ],
       "researchTalentRank": 4,
@@ -2256,6 +2298,13 @@
           "pipelineRank": 4,
           "pipelineTalentRank": 7,
           "pipelineDynastyRank": 4
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 4,
+          "pipelineDynastyRank": 4,
+          "pipelineTalentRank": 7
         }
       ],
       "researchTalentRank": 7,
@@ -2492,6 +2541,13 @@
           "pipelineRank": 5,
           "pipelineTalentRank": 9,
           "pipelineDynastyRank": 5
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 5,
+          "pipelineDynastyRank": 5,
+          "pipelineTalentRank": 9
         }
       ],
       "researchTalentRank": 9,
@@ -2734,6 +2790,13 @@
           "pipelineRank": 6,
           "pipelineTalentRank": 5,
           "pipelineDynastyRank": 6
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 6,
+          "pipelineDynastyRank": 6,
+          "pipelineTalentRank": 5
         }
       ],
       "researchTalentRank": 5,
@@ -3112,6 +3175,13 @@
           "pipelineRank": 7,
           "pipelineTalentRank": 3,
           "pipelineDynastyRank": 7
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 7,
+          "pipelineDynastyRank": 7,
+          "pipelineTalentRank": 3
         }
       ],
       "researchTalentRank": 3,
@@ -3421,6 +3491,13 @@
           "pipelineRank": 8,
           "pipelineTalentRank": 6,
           "pipelineDynastyRank": 8
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 8,
+          "pipelineDynastyRank": 8,
+          "pipelineTalentRank": 6
         }
       ],
       "researchTalentRank": 6,
@@ -3603,6 +3680,13 @@
           "pipelineRank": 9,
           "pipelineTalentRank": 8,
           "pipelineDynastyRank": 9
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 9,
+          "pipelineDynastyRank": 9,
+          "pipelineTalentRank": 8
         }
       ],
       "researchTalentRank": 8,
@@ -3786,6 +3870,13 @@
           "pipelineRank": 10,
           "pipelineTalentRank": 10,
           "pipelineDynastyRank": 10
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 10,
+          "pipelineDynastyRank": 10,
+          "pipelineTalentRank": 10
         }
       ],
       "researchTalentRank": 10,
@@ -4005,6 +4096,13 @@
           "pipelineRank": 11,
           "pipelineTalentRank": 11,
           "pipelineDynastyRank": 11
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 11,
+          "pipelineDynastyRank": 11,
+          "pipelineTalentRank": 11
         }
       ],
       "researchTalentRank": 11,
@@ -4221,6 +4319,13 @@
           "pipelineRank": 12,
           "pipelineTalentRank": 13,
           "pipelineDynastyRank": 12
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 12,
+          "pipelineDynastyRank": 12,
+          "pipelineTalentRank": 13
         }
       ],
       "researchTalentRank": 13,
@@ -4430,6 +4535,13 @@
           "pipelineRank": 13,
           "pipelineTalentRank": 28,
           "pipelineDynastyRank": 13
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 13,
+          "pipelineDynastyRank": 13,
+          "pipelineTalentRank": 28
         }
       ],
       "researchTalentRank": 25,
@@ -4640,6 +4752,13 @@
           "pipelineRank": 14,
           "pipelineTalentRank": 12,
           "pipelineDynastyRank": 14
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 14,
+          "pipelineDynastyRank": 14,
+          "pipelineTalentRank": 12
         }
       ],
       "researchTalentRank": 12,
@@ -4817,6 +4936,13 @@
           "pipelineRank": 15,
           "pipelineTalentRank": 14,
           "pipelineDynastyRank": 15
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 15,
+          "pipelineDynastyRank": 15,
+          "pipelineTalentRank": 14
         }
       ],
       "researchTalentRank": 14,
@@ -4973,6 +5099,13 @@
           "pipelineRank": 16,
           "pipelineTalentRank": 16,
           "pipelineDynastyRank": 16
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 16,
+          "pipelineDynastyRank": 16,
+          "pipelineTalentRank": 16
         }
       ],
       "entryClassLabel": "2027 J15",
@@ -5392,6 +5525,13 @@
           "pipelineRank": 17,
           "pipelineTalentRank": 18,
           "pipelineDynastyRank": 17
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 17,
+          "pipelineDynastyRank": 17,
+          "pipelineTalentRank": 18
         }
       ],
       "researchTalentRank": 16,
@@ -5605,6 +5745,13 @@
           "pipelineRank": 18,
           "pipelineTalentRank": 19,
           "pipelineDynastyRank": 18
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 18,
+          "pipelineDynastyRank": 18,
+          "pipelineTalentRank": 19
         }
       ],
       "researchTalentRank": 17,
@@ -5764,6 +5911,13 @@
           "pipelineRank": 19,
           "pipelineTalentRank": 20,
           "pipelineDynastyRank": 19
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 19,
+          "pipelineDynastyRank": 19,
+          "pipelineTalentRank": 20
         }
       ],
       "researchTalentRank": 18,
@@ -5921,6 +6075,13 @@
           "pipelineRank": 20,
           "pipelineTalentRank": 17,
           "pipelineDynastyRank": 20
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 20,
+          "pipelineDynastyRank": 20,
+          "pipelineTalentRank": 17
         }
       ],
       "researchTalentRank": 15,
@@ -6268,6 +6429,13 @@
           "pipelineRank": 21,
           "pipelineTalentRank": 15,
           "pipelineDynastyRank": 21
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 21,
+          "pipelineDynastyRank": 21,
+          "pipelineTalentRank": 15
         }
       ],
       "pipelineDynastyRank": 21,
@@ -6481,6 +6649,13 @@
           "pipelineRank": 22,
           "pipelineTalentRank": 29,
           "pipelineDynastyRank": 22
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 22,
+          "pipelineDynastyRank": 22,
+          "pipelineTalentRank": 29
         }
       ],
       "researchTalentRank": 26,
@@ -6710,6 +6885,13 @@
           "pipelineRank": 23,
           "pipelineTalentRank": 23,
           "pipelineDynastyRank": 23
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 23,
+          "pipelineDynastyRank": 23,
+          "pipelineTalentRank": 23
         }
       ],
       "researchTalentRank": 21,
@@ -6933,6 +7115,13 @@
           "pipelineRank": 24,
           "pipelineTalentRank": 22,
           "pipelineDynastyRank": 24
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 24,
+          "pipelineDynastyRank": 24,
+          "pipelineTalentRank": 22
         }
       ],
       "researchTalentRank": 20,
@@ -7158,6 +7347,13 @@
           "pipelineRank": 25,
           "pipelineTalentRank": 26,
           "pipelineDynastyRank": 25
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 25,
+          "pipelineDynastyRank": 25,
+          "pipelineTalentRank": 26
         }
       ],
       "researchTalentRank": 23,
@@ -7368,6 +7564,13 @@
           "pipelineRank": 26,
           "pipelineTalentRank": 30,
           "pipelineDynastyRank": 26
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 26,
+          "pipelineDynastyRank": 26,
+          "pipelineTalentRank": 30
         }
       ],
       "researchTalentRank": 27,
@@ -7593,6 +7796,13 @@
           "pipelineRank": 27,
           "pipelineTalentRank": 21,
           "pipelineDynastyRank": 27
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 27,
+          "pipelineDynastyRank": 27,
+          "pipelineTalentRank": 21
         }
       ],
       "researchTalentRank": 19,
@@ -7786,6 +7996,13 @@
           "pipelineRank": 28,
           "pipelineTalentRank": 24,
           "pipelineDynastyRank": 28
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 28,
+          "pipelineDynastyRank": 28,
+          "pipelineTalentRank": 24
         }
       ],
       "researchTalentRank": 22,
@@ -8007,6 +8224,13 @@
           "pipelineRank": 29,
           "pipelineTalentRank": 25,
           "pipelineDynastyRank": 29
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 29,
+          "pipelineDynastyRank": 29,
+          "pipelineTalentRank": 25
         }
       ],
       "pipelineDynastyRank": 29,
@@ -8245,6 +8469,13 @@
           "pipelineRank": 30,
           "pipelineTalentRank": 27,
           "pipelineDynastyRank": 30
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 30,
+          "pipelineDynastyRank": 30,
+          "pipelineTalentRank": 27
         }
       ],
       "researchTalentRank": 24,
@@ -8758,6 +8989,13 @@
           "pipelineRank": 31,
           "pipelineTalentRank": 31,
           "pipelineDynastyRank": 31
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 31,
+          "pipelineDynastyRank": 31,
+          "pipelineTalentRank": 31
         }
       ],
       "pipelineDynastyRank": 31,
@@ -9069,6 +9307,13 @@
           "pipelineRank": 32,
           "pipelineTalentRank": 32,
           "pipelineDynastyRank": 32
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 32,
+          "pipelineDynastyRank": 32,
+          "pipelineTalentRank": 32
         }
       ],
       "researchTalentRank": 28,
@@ -9209,6 +9454,13 @@
           "pipelineRank": 33,
           "pipelineTalentRank": 33,
           "pipelineDynastyRank": 33
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 33,
+          "pipelineDynastyRank": 33,
+          "pipelineTalentRank": 33
         }
       ],
       "researchTalentRank": 29,
@@ -9387,6 +9639,13 @@
           "pipelineRank": 34,
           "pipelineTalentRank": 40,
           "pipelineDynastyRank": 34
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 34,
+          "pipelineDynastyRank": 34,
+          "pipelineTalentRank": 40
         }
       ],
       "pipelineDynastyRank": 34,
@@ -9557,6 +9816,13 @@
           "pipelineRank": 35,
           "pipelineTalentRank": 34,
           "pipelineDynastyRank": 35
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 35,
+          "pipelineDynastyRank": 35,
+          "pipelineTalentRank": 34
         }
       ],
       "researchTalentRank": 30,
@@ -9741,6 +10007,13 @@
           "pipelineRank": 36,
           "pipelineTalentRank": 35,
           "pipelineDynastyRank": 36
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 36,
+          "pipelineDynastyRank": 36,
+          "pipelineTalentRank": 35
         }
       ],
       "pipelineDynastyRank": 36,
@@ -10081,6 +10354,13 @@
           "pipelineRank": 37,
           "pipelineTalentRank": 36,
           "pipelineDynastyRank": 37
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 37,
+          "pipelineDynastyRank": 37,
+          "pipelineTalentRank": 36
         }
       ],
       "pipelineDynastyRank": 37,
@@ -10262,6 +10542,13 @@
           "pipelineRank": 38,
           "pipelineTalentRank": 37,
           "pipelineDynastyRank": 38
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 38,
+          "pipelineDynastyRank": 38,
+          "pipelineTalentRank": 37
         }
       ],
       "researchTalentRank": 31,
@@ -10437,6 +10724,13 @@
           "pipelineRank": 39,
           "pipelineTalentRank": 38,
           "pipelineDynastyRank": 39
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 39,
+          "pipelineDynastyRank": 39,
+          "pipelineTalentRank": 38
         }
       ],
       "researchTalentRank": 32,
@@ -10594,6 +10888,13 @@
           "pipelineRank": 40,
           "pipelineTalentRank": 39,
           "pipelineDynastyRank": 40
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 40,
+          "pipelineDynastyRank": 40,
+          "pipelineTalentRank": 39
         }
       ],
       "researchTalentRank": 33,
@@ -10783,6 +11084,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 41,
+          "pipelineDynastyRank": 41,
+          "pipelineTalentRank": 41
         }
       ],
       "rankingAmongDecemberAdditions": 1
@@ -10974,6 +11282,13 @@
           "pipelineRank": 41,
           "pipelineTalentRank": 41,
           "pipelineDynastyRank": 41
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 42,
+          "pipelineDynastyRank": 42,
+          "pipelineTalentRank": 42
         }
       ],
       "pipelineDynastyRank": 42,
@@ -11179,6 +11494,13 @@
           "pipelineRank": 42,
           "pipelineTalentRank": 42,
           "pipelineDynastyRank": 42
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 43,
+          "pipelineDynastyRank": 43,
+          "pipelineTalentRank": 43
         }
       ],
       "researchTalentRank": 34,
@@ -11366,6 +11688,13 @@
           "pipelineRank": 43,
           "pipelineTalentRank": 44,
           "pipelineDynastyRank": 43
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 44,
+          "pipelineDynastyRank": 44,
+          "pipelineTalentRank": 45
         }
       ],
       "researchTalentRank": 36,
@@ -11544,6 +11873,13 @@
           "pipelineRank": 44,
           "pipelineTalentRank": 43,
           "pipelineDynastyRank": 44
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 45,
+          "pipelineDynastyRank": 45,
+          "pipelineTalentRank": 44
         }
       ],
       "researchTalentRank": 35,
@@ -11722,6 +12058,13 @@
           "pipelineRank": 45,
           "pipelineTalentRank": 49,
           "pipelineDynastyRank": 45
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 46,
+          "pipelineDynastyRank": 46,
+          "pipelineTalentRank": 50
         }
       ],
       "researchTalentRank": 39,
@@ -11897,6 +12240,13 @@
           "pipelineRank": 46,
           "pipelineTalentRank": 45,
           "pipelineDynastyRank": 46
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 47,
+          "pipelineDynastyRank": 47,
+          "pipelineTalentRank": 46
         }
       ],
       "researchTalentRank": 37,
@@ -12073,6 +12423,13 @@
           "pipelineRank": 47,
           "pipelineTalentRank": 46,
           "pipelineDynastyRank": 47
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 48,
+          "pipelineDynastyRank": 48,
+          "pipelineTalentRank": 47
         }
       ],
       "pipelineDynastyRank": 48,
@@ -12222,6 +12579,13 @@
           "pipelineRank": 48,
           "pipelineTalentRank": 52,
           "pipelineDynastyRank": 48
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 49,
+          "pipelineDynastyRank": 49,
+          "pipelineTalentRank": 53
         }
       ],
       "researchTalentRank": 41,
@@ -12438,6 +12802,13 @@
           "pipelineRank": 49,
           "pipelineTalentRank": 47,
           "pipelineDynastyRank": 49
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 50,
+          "pipelineDynastyRank": 50,
+          "pipelineTalentRank": 48
         }
       ],
       "pipelineDynastyRank": 50,
@@ -12579,6 +12950,13 @@
           "pipelineRank": 50,
           "pipelineTalentRank": 48,
           "pipelineDynastyRank": 50
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 51,
+          "pipelineDynastyRank": 51,
+          "pipelineTalentRank": 49
         }
       ],
       "researchTalentRank": 38,
@@ -12785,6 +13163,13 @@
           "pipelineRank": 51,
           "pipelineTalentRank": 50,
           "pipelineDynastyRank": 51
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 52,
+          "pipelineDynastyRank": 52,
+          "pipelineTalentRank": 51
         }
       ],
       "pipelineDynastyRank": 52,
@@ -12926,6 +13311,13 @@
           "pipelineRank": 52,
           "pipelineTalentRank": 51,
           "pipelineDynastyRank": 52
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 53,
+          "pipelineDynastyRank": 53,
+          "pipelineTalentRank": 52
         }
       ],
       "researchTalentRank": 40,
@@ -13120,6 +13512,13 @@
           "pipelineRank": 53,
           "pipelineTalentRank": 53,
           "pipelineDynastyRank": 53
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 54,
+          "pipelineDynastyRank": 54,
+          "pipelineTalentRank": 54
         }
       ],
       "pipelineDynastyRank": 54,
@@ -13257,6 +13656,13 @@
           "pipelineRank": 54,
           "pipelineTalentRank": 54,
           "pipelineDynastyRank": 54
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 55,
+          "pipelineDynastyRank": 55,
+          "pipelineTalentRank": 55
         }
       ],
       "researchTalentRank": 42,
@@ -13293,6 +13699,107 @@
       }
     },
     {
+      "id": "yorlan-hechevarria",
+      "name": "Yorlan Hechevarria",
+      "position": "RHP",
+      "type": "P",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "actualSigningPeriod": 2026,
+      "signingClass": 2026,
+      "expectedOrganization": "SD",
+      "officialOrganization": null,
+      "mlbamId": null,
+      "signingDate": null,
+      "signingStatus": "Completed Padres signing reported",
+      "signingEvidence": {
+        "status": "reported-signed",
+        "clubRecordVerified": false,
+        "reportedAt": "2026-12-12",
+        "sourceIds": [
+          "romero-hechevarria-20261212"
+        ]
+      },
+      "reportedBonusExpectation": "$40,000 plus scholarship (Romero, December 12, 2026)",
+      "reportedSigningBonusUSD": 40000,
+      "signingBonus": null,
+      "country": "Cuba",
+      "bats": null,
+      "throws": "R",
+      "sourceIds": [
+        "romero-hechevarria-20261212"
+      ],
+      "sourceRanks": {},
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "riskLevel": "Very high",
+      "researchAsOf": "2026-12-12",
+      "statusReviewedAsOf": "2026-12-12",
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "Current 2026 international-period signing; league draft class, ownership and availability remain separate and unconfirmed.",
+      "ranking": {
+        "asOf": "2026-12-12",
+        "confidence": "Low",
+        "provisional": true,
+        "basis": "Independent provisional dynasty placement using reported repertoire, athleticism, age and development risk; bonuses do not determine talent.",
+        "sourceIds": [
+          "romero-hechevarria-20261212"
+        ],
+        "rationale": "Provisional placement: below Mej\u00eda, whose reported slider and changeup provide a more defined three-pitch case; just ahead of Edenis Cruz on present velocity upside. Cruz has more competitive and command context, so that close comparison could reverse quickly. Scholarship and bonus size do not drive the rank."
+      },
+      "aliases": [
+        "Yorlan Hechevarr\u00eda"
+      ],
+      "age": 18,
+      "birthDate": null,
+      "measurements": null,
+      "ageEvidence": {
+        "reportedAge": 18,
+        "asOf": "2026-12-12",
+        "source": "Francys Romero signing report",
+        "sourceUrl": "https://x.com/FrancysRomero"
+      },
+      "scoutingParagraphs": [
+        "Francys Romero reports that Cuban right-hander Yorlan Hechevarria completed a Padres signing on Saturday, December 12, for $40,000 plus a scholarship. The reported 18-year-old trained at Chiqui Mejias Academy in Bonao, Dominican Republic. A matching MLB identity and transaction were not located in this review; the signing remains reporter-confirmed.",
+        "The supplied report describes a 92\u201395 mph fastball, good athleticism and a possible starting role. These are attributed observations, not verified pitch-tracking measurements. Secondary pitches, command grades, physical measurements and professional results remain unverified.",
+        "Pipeline interpretation: the present velocity gives him a clearer starting point than arms supported mainly by physical projection. Athleticism may help delivery repeatability, but it does not establish command. A starter outcome requires usable secondary pitches, sustained strikes and recovery across repeated outings.",
+        "Provisional placement: below Mej\u00eda, whose reported slider and changeup provide a more defined three-pitch case; just ahead of Edenis Cruz on present velocity upside. Cruz has more competitive and command context, so that close comparison could reverse quickly. Scholarship and bonus size do not drive the rank."
+      ],
+      "research": {
+        "asOf": "2026-12-12",
+        "coverage": "Supplied Romero signing and scouting report",
+        "verifiedContext": "Source reports Cuban age-18 RHP, Padres completion, Chiqui Mejias Academy and 92\u201395 mph fastball.",
+        "limitations": "No matching MLBAM identity/transaction, exact DOB, measurements, secondary repertoire or professional pitch data verified. Starter role is projection."
+      },
+      "developmentCheckpoint": {
+        "name": "Yorlan Hechevarria",
+        "topic": "Starter repertoire and strike quality",
+        "question": "Can Hechevarria sustain starter strikes and develop effective secondary pitches?",
+        "baseline": "Reported 92\u201395 mph fastball and athletic starting projection; secondaries not documented.",
+        "positive": "Velocity holds over repeated starts; a secondary produces misses and another handles opposite-handed hitters.",
+        "concern": "Walks, velocity fade or absent secondary quality push the profile toward shorter outings.",
+        "window": "First professional assignment and multiple competitive outings.",
+        "status": "Reported amateur baseline \u00b7 professional evidence pending",
+        "reviewedAsOf": "2026-12-12",
+        "evidenceDate": "2026-12-12",
+        "sources": [
+          {
+            "label": "Francys Romero \u2014 Yorlan Hechevarria signing report",
+            "url": "https://x.com/FrancysRomero"
+          }
+        ],
+        "individualEditorialReview": true
+      },
+      "pipelineRank": 56,
+      "pipelineDynastyRank": 56,
+      "pipelineTalentRank": 58,
+      "tier": "Provisional developmental arm \u00b7 low confidence",
+      "profileContext": "Added December 12, 2026; provisional combined international rank #56. Signing period is separate from league eligibility."
+    },
+    {
       "id": "edenis-cruz",
       "name": "Edenis Cruz",
       "position": "RHP",
@@ -13300,7 +13807,7 @@
       "playerType": "Cuban international amateur",
       "classYear": 2026,
       "classLabel": "2025\u20132026 international signing period",
-      "pipelineRank": 56,
+      "pipelineRank": 57,
       "tier": "Highly uncertain development \u00b7 provisional",
       "expectedOrganization": "TEX",
       "officialOrganization": "TEX",
@@ -13467,7 +13974,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 58,
+      "pipelineTalentRank": 59,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -13525,9 +14032,16 @@
           "pipelineRank": 55,
           "pipelineTalentRank": 57,
           "pipelineDynastyRank": 55
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 56,
+          "pipelineDynastyRank": 56,
+          "pipelineTalentRank": 58
         }
       ],
-      "pipelineDynastyRank": 56,
+      "pipelineDynastyRank": 57,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -13619,7 +14133,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 57,
+      "pipelineRank": 58,
       "tier": "C+",
       "expectedOrganization": "TEX",
       "officialOrganization": null,
@@ -13655,7 +14169,7 @@
       "baBonusBoardPublishedAt": "2026-11-25",
       "baBonusVerificationStatus": "verified-indexed-source",
       "baBonusLastVerifiedAt": "2026-11-25",
-      "pipelineTalentRank": 59,
+      "pipelineTalentRank": 60,
       "signingClass": 2027,
       "projectedSigningBonusUSD": null,
       "fypdEligibility": "conditional-2027-planning",
@@ -13716,6 +14230,13 @@
           "pipelineRank": 56,
           "pipelineTalentRank": 58,
           "pipelineDynastyRank": 56
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 57,
+          "pipelineDynastyRank": 57,
+          "pipelineTalentRank": 59
         }
       ],
       "researchTalentRank": 44,
@@ -13731,7 +14252,7 @@
         "tier": "C+",
         "confidence": "High"
       },
-      "pipelineDynastyRank": 57,
+      "pipelineDynastyRank": 58,
       "scoutingConfidence": "High",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -13758,7 +14279,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 58,
+      "pipelineRank": 59,
       "tier": "C+",
       "expectedOrganization": "PIT",
       "officialOrganization": null,
@@ -13794,7 +14315,7 @@
       "baBonusBoardPublishedAt": "2026-11-25",
       "baBonusVerificationStatus": "verified-indexed-source",
       "baBonusLastVerifiedAt": "2026-11-25",
-      "pipelineTalentRank": 60,
+      "pipelineTalentRank": 61,
       "signingClass": 2027,
       "projectedSigningBonusUSD": null,
       "fypdEligibility": "conditional-2027-planning",
@@ -13853,6 +14374,13 @@
           "pipelineRank": 57,
           "pipelineTalentRank": 59,
           "pipelineDynastyRank": 57
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 58,
+          "pipelineDynastyRank": 58,
+          "pipelineTalentRank": 60
         }
       ],
       "researchTalentRank": 45,
@@ -13868,7 +14396,7 @@
         "tier": "C+",
         "confidence": "High"
       },
-      "pipelineDynastyRank": 58,
+      "pipelineDynastyRank": 59,
       "scoutingConfidence": "High",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -13896,7 +14424,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 59,
+      "pipelineRank": 60,
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "SD",
       "officialOrganization": "SD",
@@ -14044,9 +14572,16 @@
           "pipelineRank": 58,
           "pipelineTalentRank": 55,
           "pipelineDynastyRank": 58
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 59,
+          "pipelineDynastyRank": 59,
+          "pipelineTalentRank": 56
         }
       ],
-      "pipelineDynastyRank": 59,
+      "pipelineDynastyRank": 60,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -14084,7 +14619,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 60,
+      "pipelineRank": 61,
       "tier": "C+",
       "expectedOrganization": "WSH",
       "officialOrganization": null,
@@ -14181,6 +14716,13 @@
           "pipelineRank": 59,
           "pipelineTalentRank": 56,
           "pipelineDynastyRank": 59
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 60,
+          "pipelineDynastyRank": 60,
+          "pipelineTalentRank": 57
         }
       ],
       "researchTalentRank": 43,
@@ -14196,7 +14738,7 @@
         "tier": "C+",
         "confidence": "High"
       },
-      "pipelineDynastyRank": 60,
+      "pipelineDynastyRank": 61,
       "scoutingConfidence": "High",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -14223,7 +14765,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 61,
+      "pipelineRank": 62,
       "tier": "C+",
       "expectedOrganization": "CHC",
       "officialOrganization": null,
@@ -14260,7 +14802,7 @@
       "baBonusBoardPublishedAt": "2026-11-25",
       "baBonusVerificationStatus": "verified-indexed-source",
       "baBonusLastVerifiedAt": "2026-11-25",
-      "pipelineTalentRank": 61,
+      "pipelineTalentRank": 62,
       "signingClass": 2027,
       "projectedSigningBonusUSD": null,
       "fypdEligibility": "conditional-2027-planning",
@@ -14321,6 +14863,13 @@
           "pipelineRank": 60,
           "pipelineTalentRank": 60,
           "pipelineDynastyRank": 60
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 61,
+          "pipelineDynastyRank": 61,
+          "pipelineTalentRank": 61
         }
       ],
       "researchTalentRank": 46,
@@ -14336,7 +14885,7 @@
         "tier": "C+",
         "confidence": "High"
       },
-      "pipelineDynastyRank": 61,
+      "pipelineDynastyRank": 62,
       "scoutingConfidence": "High",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -14412,7 +14961,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 62,
+      "pipelineRank": 63,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "CHC",
       "officialOrganization": "CHC",
@@ -14480,7 +15029,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 62,
+      "pipelineTalentRank": 63,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -14533,9 +15082,16 @@
           "pipelineRank": 61,
           "pipelineTalentRank": 61,
           "pipelineDynastyRank": 61
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 62,
+          "pipelineDynastyRank": 62,
+          "pipelineTalentRank": 62
         }
       ],
-      "pipelineDynastyRank": 62,
+      "pipelineDynastyRank": 63,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -14562,7 +15118,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 63,
+      "pipelineRank": 64,
       "tier": "C+",
       "expectedOrganization": "MIA",
       "officialOrganization": null,
@@ -14598,7 +15154,7 @@
       "baBonusBoardPublishedAt": "2026-11-25",
       "baBonusVerificationStatus": "verified-indexed-source",
       "baBonusLastVerifiedAt": "2026-11-25",
-      "pipelineTalentRank": 63,
+      "pipelineTalentRank": 64,
       "signingClass": 2027,
       "projectedSigningBonusUSD": null,
       "fypdEligibility": "conditional-2027-planning",
@@ -14659,6 +15215,13 @@
           "pipelineRank": 62,
           "pipelineTalentRank": 62,
           "pipelineDynastyRank": 62
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 63,
+          "pipelineDynastyRank": 63,
+          "pipelineTalentRank": 63
         }
       ],
       "researchTalentRank": 47,
@@ -14674,7 +15237,7 @@
         "tier": "C+",
         "confidence": "High"
       },
-      "pipelineDynastyRank": 63,
+      "pipelineDynastyRank": 64,
       "scoutingConfidence": "High",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -14704,9 +15267,9 @@
       "classLabel": "2026 current signing period",
       "signingClass": 2026,
       "actualSigningPeriod": 2026,
-      "pipelineRank": 64,
-      "pipelineTalentRank": 64,
-      "pipelineDynastyRank": 64,
+      "pipelineRank": 65,
+      "pipelineTalentRank": 65,
+      "pipelineDynastyRank": 65,
       "tier": "Provisional developmental watch \u00b7 very low confidence",
       "expectedOrganization": "SD",
       "officialOrganization": null,
@@ -14821,6 +15384,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 64,
+          "pipelineDynastyRank": 64,
+          "pipelineTalentRank": 64
         }
       ],
       "rankingAmongDecemberAdditions": 2
@@ -14832,7 +15402,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 65,
+      "pipelineRank": 66,
       "tier": "C+",
       "expectedOrganization": "ATH",
       "officialOrganization": null,
@@ -14868,7 +15438,7 @@
       "baBonusBoardPublishedAt": "2026-11-25",
       "baBonusVerificationStatus": "verified-indexed-source",
       "baBonusLastVerifiedAt": "2026-11-25",
-      "pipelineTalentRank": 65,
+      "pipelineTalentRank": 66,
       "signingClass": 2027,
       "projectedSigningBonusUSD": null,
       "fypdEligibility": "conditional-2027-planning",
@@ -14929,6 +15499,13 @@
           "pipelineRank": 63,
           "pipelineTalentRank": 63,
           "pipelineDynastyRank": 63
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 65,
+          "pipelineDynastyRank": 65,
+          "pipelineTalentRank": 65
         }
       ],
       "researchTalentRank": 48,
@@ -14944,7 +15521,7 @@
         "tier": "C+",
         "confidence": "High"
       },
-      "pipelineDynastyRank": 65,
+      "pipelineDynastyRank": 66,
       "scoutingConfidence": "High",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -14971,7 +15548,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 66,
+      "pipelineRank": 67,
       "tier": "C+",
       "expectedOrganization": "CIN",
       "officialOrganization": null,
@@ -15007,7 +15584,7 @@
       "baBonusBoardPublishedAt": "2026-11-25",
       "baBonusVerificationStatus": "verified-indexed-source",
       "baBonusLastVerifiedAt": "2026-11-25",
-      "pipelineTalentRank": 67,
+      "pipelineTalentRank": 68,
       "signingClass": 2027,
       "projectedSigningBonusUSD": null,
       "fypdEligibility": "conditional-2027-planning",
@@ -15068,6 +15645,13 @@
           "pipelineRank": 64,
           "pipelineTalentRank": 65,
           "pipelineDynastyRank": 64
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 66,
+          "pipelineDynastyRank": 66,
+          "pipelineTalentRank": 67
         }
       ],
       "researchTalentRank": 50,
@@ -15083,7 +15667,7 @@
         "tier": "C+",
         "confidence": "High"
       },
-      "pipelineDynastyRank": 66,
+      "pipelineDynastyRank": 67,
       "scoutingConfidence": "High",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -15104,6 +15688,120 @@
       }
     },
     {
+      "id": "hector-nunez",
+      "name": "H\u00e9ctor N\u00fa\u00f1ez",
+      "position": "LHP",
+      "type": "P",
+      "playerType": "International amateur",
+      "classYear": 2026,
+      "classLabel": "2026 current signing period",
+      "actualSigningPeriod": 2026,
+      "signingClass": 2026,
+      "expectedOrganization": "SD",
+      "officialOrganization": null,
+      "mlbamId": null,
+      "signingDate": null,
+      "signingStatus": "Completed Padres signing reported",
+      "signingEvidence": {
+        "status": "reported-signed",
+        "clubRecordVerified": false,
+        "originatingClubConfirmed": true,
+        "reportedAt": "2026-12-11",
+        "sourceIds": [
+          "toros-nunez-20261211",
+          "romero-nunez-20261211"
+        ],
+        "note": "Toros confirms completion; official Padres/MLB transaction not independently located."
+      },
+      "reportedBonusExpectation": "$25,000 (Romero, December 11, 2026)",
+      "reportedSigningBonusUSD": 25000,
+      "signingBonus": null,
+      "country": "Mexico",
+      "bats": null,
+      "throws": "L",
+      "sourceIds": [
+        "romero-nunez-20261211",
+        "toros-nunez-20261211"
+      ],
+      "sourceRanks": {},
+      "toolGrades": null,
+      "projections": null,
+      "consensusRank": null,
+      "riskLevel": "Very high",
+      "researchAsOf": "2026-12-12",
+      "statusReviewedAsOf": "2026-12-12",
+      "fypdEligibility": "provisional",
+      "simulatorResearchOnly": true,
+      "leagueEligibilityNote": "Current 2026 international-period signing; league draft class, ownership and availability remain separate and unconfirmed.",
+      "ranking": {
+        "asOf": "2026-12-12",
+        "confidence": "Low",
+        "provisional": true,
+        "basis": "Independent provisional dynasty placement using reported repertoire, athleticism, age and development risk; bonuses do not determine talent.",
+        "sourceIds": [
+          "romero-nunez-20261211",
+          "toros-nunez-20261211"
+        ],
+        "rationale": "Provisional placement: ahead of Luis Fiallo on the documented multi-pitch foundation and left-handed pathway; below the better-defined upper-board arms because present fastball velocity and competitive strike quality remain modest or uncertain. Neither the bonus nor a projectable frame supplies a tool grade."
+      },
+      "aliases": [
+        "Hector Nunez",
+        "Hector Nu\u00f1ez",
+        "H\u00e9ctor Armando N\u00fa\u00f1ez Robles",
+        "Hector Armando Nunez Robles"
+      ],
+      "age": 18,
+      "birthDate": "2008-08-26",
+      "birthCity": "Chihuahua",
+      "measurements": {
+        "height": "6' 1\"",
+        "weightLb": 170,
+        "source": "Francys Romero signing report",
+        "sourceDate": "2026-12-11",
+        "sourceUrl": "https://x.com/FrancysRomero"
+      },
+      "scoutingParagraphs": [
+        "Toros de Tijuana announced H\u00e9ctor Armando N\u00fa\u00f1ez Robles\u2019s completed Padres signing on December 11. The club identifies the Chihuahua left-hander as born August 26, 2008. Romero reports a $25,000 bonus and 6-foot-1, 170-pound dimensions. The exact contract execution date and a matching MLBAM record remain unverified.",
+        "Romero reports an 88\u201391 mph fastball. Toros describes a fastball reaching 91, a curveball around 72, slider around 79 and changeup around 80 mph from his November 21 showcase context. These are club-reported readings, not independently measured pitch shapes or quality grades.",
+        "The four named offerings provide a more concrete development plan than an unspecified repertoire, but pitch count alone does not prove starter quality. Future evaluation should test whether the breaking balls are distinct and whether the changeup can handle right-handed hitters. Added velocity is a possibility rather than an established gain.",
+        "Provisional placement: ahead of Luis Fiallo on the documented multi-pitch foundation and left-handed pathway; below the better-defined upper-board arms because present fastball velocity and competitive strike quality remain modest or uncertain. Neither the bonus nor a projectable frame supplies a tool grade."
+      ],
+      "research": {
+        "asOf": "2026-12-12",
+        "coverage": "Originating club signing announcement plus supplied Romero scouting report",
+        "verifiedContext": "Toros confirms Padres acquisition, full identity and DOB; club names four offerings. Romero supplies bonus and measurements.",
+        "limitations": "No independently matched MLBAM or exact contract date. No pitch tracking, professional workload or numerical pitch/command grades."
+      },
+      "developmentCheckpoint": {
+        "name": "H\u00e9ctor N\u00fa\u00f1ez",
+        "topic": "Starter repertoire and strike quality",
+        "question": "Can N\u00fa\u00f1ez turn four reported offerings into reliable strikes and complementary game shapes?",
+        "baseline": "Reported 88\u201391 mph fastball; curve, slider and changeup named by Toros.",
+        "positive": "Breaking balls separate in shape, changeup works against right-handers, and strikes hold through starts.",
+        "concern": "Pitches overlap, fastball lacks usable quality or control prevents effective sequencing.",
+        "window": "First professional assignment and multiple competitive outings.",
+        "status": "Reported amateur baseline \u00b7 professional evidence pending",
+        "reviewedAsOf": "2026-12-12",
+        "evidenceDate": "2026-12-12",
+        "sources": [
+          {
+            "label": "Francys Romero \u2014 Hector Nu\u00f1ez signing report",
+            "url": "https://x.com/FrancysRomero"
+          },
+          {
+            "label": "Toros de Tijuana \u2014 H\u00e9ctor N\u00fa\u00f1ez signing announcement",
+            "url": "https://torosdetijuana.com/index.php/los-campeones-toros-de-tijuana-exportan-a-hector-nunez-a-padres-de-san-diego/2026/12/"
+          }
+        ],
+        "individualEditorialReview": true
+      },
+      "pipelineRank": 68,
+      "pipelineDynastyRank": 68,
+      "pipelineTalentRank": 69,
+      "tier": "Provisional developmental arm \u00b7 low confidence",
+      "profileContext": "Added December 12, 2026; provisional combined international rank #68. Signing period is separate from league eligibility."
+    },
+    {
       "id": "luis-fiallo",
       "name": "Luis Fiallo",
       "position": "RHP",
@@ -15111,7 +15809,7 @@
       "playerType": "International developmental pitching watch",
       "classYear": 2026,
       "classLabel": "2025\u20132026 international signing period",
-      "pipelineRank": 67,
+      "pipelineRank": 69,
       "tier": "Highly uncertain pitching development \u00b7 provisional",
       "expectedOrganization": "ATH",
       "officialOrganization": null,
@@ -15302,7 +16000,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 68,
+      "pipelineTalentRank": 70,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -15357,9 +16055,16 @@
           "pipelineRank": 65,
           "pipelineTalentRank": 66,
           "pipelineDynastyRank": 65
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 67,
+          "pipelineDynastyRank": 67,
+          "pipelineTalentRank": 68
         }
       ],
-      "pipelineDynastyRank": 67,
+      "pipelineDynastyRank": 69,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -15387,7 +16092,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 68,
+      "pipelineRank": 70,
       "tier": "C",
       "expectedOrganization": "BOS",
       "officialOrganization": null,
@@ -15478,7 +16183,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 69,
+      "pipelineTalentRank": 71,
       "projectedSigningBonusUSD": null,
       "signingClass": 2027,
       "fypdEligibility": "existing-policy-preserved",
@@ -15532,6 +16237,13 @@
           "pipelineRank": 66,
           "pipelineTalentRank": 67,
           "pipelineDynastyRank": 66
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 68,
+          "pipelineDynastyRank": 68,
+          "pipelineTalentRank": 69
         }
       ],
       "researchTalentRank": 51,
@@ -15547,7 +16259,7 @@
         "tier": "C",
         "confidence": "Low"
       },
-      "pipelineDynastyRank": 68,
+      "pipelineDynastyRank": 70,
       "scoutingConfidence": "Low",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -15575,7 +16287,7 @@
       "playerType": "2026 international amateur pitcher",
       "classYear": 2026,
       "classLabel": "2026 current signing period",
-      "pipelineRank": 69,
+      "pipelineRank": 71,
       "tier": "Highly uncertain development \u00b7 provisional",
       "expectedOrganization": "STL",
       "officialOrganization": "STL",
@@ -15646,7 +16358,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 70,
+      "pipelineTalentRank": 72,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -15700,9 +16412,16 @@
           "pipelineRank": 67,
           "pipelineTalentRank": 68,
           "pipelineDynastyRank": 67
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 69,
+          "pipelineDynastyRank": 69,
+          "pipelineTalentRank": 70
         }
       ],
-      "pipelineDynastyRank": 69,
+      "pipelineDynastyRank": 71,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -15734,7 +16453,7 @@
       "playerType": "International Amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 70,
+      "pipelineRank": 72,
       "tier": "C",
       "expectedOrganization": null,
       "officialOrganization": null,
@@ -15820,7 +16539,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 71,
+      "pipelineTalentRank": 73,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -15878,6 +16597,13 @@
           "pipelineRank": 68,
           "pipelineTalentRank": 69,
           "pipelineDynastyRank": 68
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 70,
+          "pipelineDynastyRank": 70,
+          "pipelineTalentRank": 71
         }
       ],
       "researchTalentRank": 52,
@@ -15893,7 +16619,7 @@
         "tier": "C",
         "confidence": "Low"
       },
-      "pipelineDynastyRank": 70,
+      "pipelineDynastyRank": 72,
       "scoutingConfidence": "Low",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -15921,7 +16647,7 @@
       "type": "P",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 71,
+      "pipelineRank": 73,
       "tier": "C+",
       "expectedOrganization": "PHI",
       "officialOrganization": null,
@@ -15959,7 +16685,7 @@
       "baBonusBoardPublishedAt": "2026-11-25",
       "baBonusVerificationStatus": "verified-indexed-source",
       "baBonusLastVerifiedAt": "2026-11-25",
-      "pipelineTalentRank": 66,
+      "pipelineTalentRank": 67,
       "signingClass": 2027,
       "projectedSigningBonusUSD": 1300000,
       "fypdEligibility": "conditional-2027-planning",
@@ -16018,6 +16744,13 @@
           "pipelineRank": 69,
           "pipelineTalentRank": 64,
           "pipelineDynastyRank": 69
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 71,
+          "pipelineDynastyRank": 71,
+          "pipelineTalentRank": 66
         }
       ],
       "researchTalentRank": 49,
@@ -16033,7 +16766,7 @@
         "tier": "C+",
         "confidence": "High"
       },
-      "pipelineDynastyRank": 71,
+      "pipelineDynastyRank": 73,
       "scoutingConfidence": "High",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -16080,7 +16813,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 72,
+      "pipelineRank": 74,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "TOR",
       "officialOrganization": "TOR",
@@ -16148,7 +16881,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 72,
+      "pipelineTalentRank": 74,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -16201,9 +16934,16 @@
           "pipelineRank": 70,
           "pipelineTalentRank": 70,
           "pipelineDynastyRank": 70
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 72,
+          "pipelineDynastyRank": 72,
+          "pipelineTalentRank": 72
         }
       ],
-      "pipelineDynastyRank": 72,
+      "pipelineDynastyRank": 74,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -16238,7 +16978,7 @@
       "playerType": "Hungarian international amateur",
       "classYear": 2027,
       "classLabel": "2027 expected international arrival (period disputed in secondary coverage)",
-      "pipelineRank": 73,
+      "pipelineRank": 75,
       "tier": "C",
       "expectedOrganization": "NYY",
       "officialOrganization": null,
@@ -16328,7 +17068,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 73,
+      "pipelineTalentRank": 75,
       "projectedSigningBonusUSD": null,
       "signingClass": 2027,
       "fypdEligibility": "existing-policy-preserved",
@@ -16388,6 +17128,13 @@
           "pipelineRank": 71,
           "pipelineTalentRank": 71,
           "pipelineDynastyRank": 71
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 73,
+          "pipelineDynastyRank": 73,
+          "pipelineTalentRank": 73
         }
       ],
       "researchTalentRank": 53,
@@ -16403,7 +17150,7 @@
         "tier": "C",
         "confidence": "Low"
       },
-      "pipelineDynastyRank": 73,
+      "pipelineDynastyRank": 75,
       "scoutingConfidence": "Low",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -16450,7 +17197,7 @@
       "playerType": "International amateur",
       "classYear": null,
       "classLabel": "2027 candidate \u2014 eligibility route not yet confirmed",
-      "pipelineRank": 74,
+      "pipelineRank": 76,
       "tier": "C-",
       "expectedOrganization": null,
       "officialOrganization": null,
@@ -16549,7 +17296,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 75,
+      "pipelineTalentRank": 77,
       "projectedSigningBonusUSD": null,
       "signingClass": null,
       "fypdEligibility": "existing-policy-preserved",
@@ -16600,6 +17347,13 @@
           "pipelineRank": 72,
           "pipelineTalentRank": 73,
           "pipelineDynastyRank": 72
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 74,
+          "pipelineDynastyRank": 74,
+          "pipelineTalentRank": 75
         }
       ],
       "researchTalentRank": 55,
@@ -16615,7 +17369,7 @@
         "tier": "C-",
         "confidence": "Low"
       },
-      "pipelineDynastyRank": 74,
+      "pipelineDynastyRank": 76,
       "scoutingConfidence": "Low",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -16645,7 +17399,7 @@
       "playerType": "Unsigned international amateur",
       "classYear": null,
       "classLabel": "2027\u20132028 signing eligibility reported; exact class unverified",
-      "pipelineRank": 75,
+      "pipelineRank": 77,
       "tier": "C-",
       "expectedOrganization": null,
       "officialOrganization": null,
@@ -16747,7 +17501,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 74,
+      "pipelineTalentRank": 76,
       "projectedSigningBonusUSD": null,
       "signingClass": null,
       "fypdEligibility": "existing-policy-preserved",
@@ -16798,6 +17552,13 @@
           "pipelineRank": 73,
           "pipelineTalentRank": 72,
           "pipelineDynastyRank": 73
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 75,
+          "pipelineDynastyRank": 75,
+          "pipelineTalentRank": 74
         }
       ],
       "researchTalentRank": 54,
@@ -16813,7 +17574,7 @@
         "tier": "C-",
         "confidence": "Low"
       },
-      "pipelineDynastyRank": 75,
+      "pipelineDynastyRank": 77,
       "scoutingConfidence": "Low",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -16842,7 +17603,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 76,
+      "pipelineRank": 78,
       "tier": "C-",
       "expectedOrganization": "TEX",
       "officialOrganization": null,
@@ -16937,7 +17698,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 78,
+      "pipelineTalentRank": 80,
       "projectedSigningBonusUSD": null,
       "signingClass": 2027,
       "fypdEligibility": "existing-policy-preserved",
@@ -16993,6 +17754,13 @@
           "pipelineRank": 74,
           "pipelineTalentRank": 75,
           "pipelineDynastyRank": 74
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 76,
+          "pipelineDynastyRank": 76,
+          "pipelineTalentRank": 78
         }
       ],
       "researchTalentRank": 57,
@@ -17008,7 +17776,7 @@
         "tier": "C-",
         "confidence": "Low"
       },
-      "pipelineDynastyRank": 76,
+      "pipelineDynastyRank": 78,
       "scoutingConfidence": "Low",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -17042,9 +17810,9 @@
       "classLabel": "2026 current signing period",
       "signingClass": 2026,
       "actualSigningPeriod": 2026,
-      "pipelineRank": 77,
-      "pipelineTalentRank": 76,
-      "pipelineDynastyRank": 77,
+      "pipelineRank": 79,
+      "pipelineTalentRank": 78,
+      "pipelineDynastyRank": 79,
       "tier": "Provisional developmental watch \u00b7 low confidence",
       "expectedOrganization": "CIN",
       "officialOrganization": "CIN",
@@ -17124,6 +17892,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 77,
+          "pipelineDynastyRank": 77,
+          "pipelineTalentRank": 76
         }
       ],
       "rankingAmongDecemberAdditions": 3
@@ -17136,7 +17911,7 @@
       "playerType": "Cuban international amateur / unsigned workout",
       "classYear": null,
       "classLabel": "Unsigned international amateur \u2014 signing period TBD",
-      "pipelineRank": 78,
+      "pipelineRank": 80,
       "tier": "C-",
       "expectedOrganization": null,
       "officialOrganization": null,
@@ -17231,7 +18006,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 77,
+      "pipelineTalentRank": 79,
       "projectedSigningBonusUSD": null,
       "signingClass": null,
       "fypdEligibility": "existing-policy-preserved",
@@ -17283,6 +18058,13 @@
           "pipelineRank": 75,
           "pipelineTalentRank": 74,
           "pipelineDynastyRank": 75
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 78,
+          "pipelineDynastyRank": 78,
+          "pipelineTalentRank": 77
         }
       ],
       "researchTalentRank": 56,
@@ -17298,7 +18080,7 @@
         "tier": "C-",
         "confidence": "Low"
       },
-      "pipelineDynastyRank": 78,
+      "pipelineDynastyRank": 80,
       "scoutingConfidence": "Low",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -17327,7 +18109,7 @@
       "type": "H",
       "playerType": "International Amateur",
       "classYear": 2027,
-      "pipelineRank": 79,
+      "pipelineRank": 81,
       "tier": "C-",
       "expectedOrganization": "SF",
       "officialOrganization": null,
@@ -17419,7 +18201,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 79,
+      "pipelineTalentRank": 81,
       "projectedSigningBonusUSD": null,
       "signingClass": 2027,
       "fypdEligibility": "existing-policy-preserved",
@@ -17473,6 +18255,13 @@
           "pipelineRank": 76,
           "pipelineTalentRank": 76,
           "pipelineDynastyRank": 76
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 79,
+          "pipelineDynastyRank": 79,
+          "pipelineTalentRank": 79
         }
       ],
       "researchTalentRank": 58,
@@ -17488,7 +18277,7 @@
         "tier": "C-",
         "confidence": "Low"
       },
-      "pipelineDynastyRank": 79,
+      "pipelineDynastyRank": 81,
       "scoutingConfidence": "Low",
       "classAudit": {
         "asOf": "2026-11-25",
@@ -17516,7 +18305,7 @@
       "playerType": "International amateur",
       "classYear": 2027,
       "classLabel": "2027 J15",
-      "pipelineRank": 80,
+      "pipelineRank": 82,
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "SD",
       "officialOrganization": "SD",
@@ -17620,7 +18409,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 80,
+      "pipelineTalentRank": 82,
       "projectedSigningBonusUSD": null,
       "fypdEligibility": "pending-league-confirmation",
       "aliases": [
@@ -17678,6 +18467,13 @@
           "pipelineRank": 77,
           "pipelineTalentRank": 77,
           "pipelineDynastyRank": 77
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 80,
+          "pipelineDynastyRank": 80,
+          "pipelineTalentRank": 80
         }
       ],
       "entryClassLabel": "International signing watchlist",
@@ -17688,7 +18484,7 @@
         "source": "User-confirmed 2027 J15 classification",
         "note": "2027 J15/FYPD board classification confirmed by the league participant; documented November 25, 2026 transaction date is retained separately."
       },
-      "pipelineDynastyRank": 80,
+      "pipelineDynastyRank": 82,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "2026 signing / 2027 league-class claim unresolved",
@@ -17770,7 +18566,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 81,
+      "pipelineRank": 83,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "TOR",
       "officialOrganization": "TOR",
@@ -17838,7 +18634,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 81,
+      "pipelineTalentRank": 83,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -17891,9 +18687,16 @@
           "pipelineRank": 78,
           "pipelineTalentRank": 78,
           "pipelineDynastyRank": 78
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 81,
+          "pipelineDynastyRank": 81,
+          "pipelineTalentRank": 81
         }
       ],
-      "pipelineDynastyRank": 81,
+      "pipelineDynastyRank": 83,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -17940,7 +18743,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 82,
+      "pipelineRank": 84,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "CHC",
       "officialOrganization": "CHC",
@@ -18005,7 +18808,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 82,
+      "pipelineTalentRank": 84,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -18056,9 +18859,16 @@
           "pipelineRank": 79,
           "pipelineTalentRank": 79,
           "pipelineDynastyRank": 79
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 82,
+          "pipelineDynastyRank": 82,
+          "pipelineTalentRank": 82
         }
       ],
-      "pipelineDynastyRank": 82,
+      "pipelineDynastyRank": 84,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -18095,9 +18905,9 @@
       "classLabel": "2026 current signing period",
       "actualSigningPeriod": 2026,
       "signingClass": 2026,
-      "pipelineRank": 83,
-      "pipelineTalentRank": 83,
-      "pipelineDynastyRank": 83,
+      "pipelineRank": 85,
+      "pipelineTalentRank": 85,
+      "pipelineDynastyRank": 85,
       "tier": "Provisional developmental watch \u00b7 very low confidence",
       "expectedOrganization": "ATL",
       "officialOrganization": "ATL",
@@ -18201,6 +19011,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 83,
+          "pipelineDynastyRank": 83,
+          "pipelineTalentRank": 83
         }
       ],
       "rankingAmongDecemberAdditions": 4
@@ -18213,7 +19030,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 84,
+      "pipelineRank": 86,
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "SD",
       "officialOrganization": "SD",
@@ -18286,7 +19103,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 84,
+      "pipelineTalentRank": 86,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -18339,9 +19156,16 @@
           "pipelineRank": 80,
           "pipelineTalentRank": 80,
           "pipelineDynastyRank": 80
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 84,
+          "pipelineDynastyRank": 84,
+          "pipelineTalentRank": 84
         }
       ],
-      "pipelineDynastyRank": 84,
+      "pipelineDynastyRank": 86,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -18369,7 +19193,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 85,
+      "pipelineRank": 87,
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "SD",
       "officialOrganization": "SD",
@@ -18442,7 +19266,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 85,
+      "pipelineTalentRank": 87,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -18495,9 +19319,16 @@
           "pipelineRank": 81,
           "pipelineTalentRank": 81,
           "pipelineDynastyRank": 81
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 85,
+          "pipelineDynastyRank": 85,
+          "pipelineTalentRank": 85
         }
       ],
-      "pipelineDynastyRank": 85,
+      "pipelineDynastyRank": 87,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -18525,7 +19356,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 86,
+      "pipelineRank": 88,
       "tier": "Ranked cross-period international board",
       "expectedOrganization": "STL",
       "officialOrganization": "STL",
@@ -18595,7 +19426,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 86,
+      "pipelineTalentRank": 88,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -18647,9 +19478,16 @@
           "pipelineRank": 82,
           "pipelineTalentRank": 82,
           "pipelineDynastyRank": 82
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 86,
+          "pipelineDynastyRank": 86,
+          "pipelineTalentRank": 86
         }
       ],
-      "pipelineDynastyRank": 86,
+      "pipelineDynastyRank": 88,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -18683,9 +19521,9 @@
       "classLabel": "2026 current signing period",
       "actualSigningPeriod": 2026,
       "signingClass": 2026,
-      "pipelineRank": 87,
-      "pipelineTalentRank": 87,
-      "pipelineDynastyRank": 87,
+      "pipelineRank": 89,
+      "pipelineTalentRank": 89,
+      "pipelineDynastyRank": 89,
       "tier": "Provisional developmental watch \u00b7 very low confidence",
       "expectedOrganization": "ATL",
       "officialOrganization": "ATL",
@@ -18794,6 +19632,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 87,
+          "pipelineDynastyRank": 87,
+          "pipelineTalentRank": 87
         }
       ],
       "rankingAmongDecemberAdditions": 5
@@ -18812,9 +19657,9 @@
       "classLabel": "2026 current signing period",
       "actualSigningPeriod": 2026,
       "signingClass": 2026,
-      "pipelineRank": 88,
-      "pipelineTalentRank": 88,
-      "pipelineDynastyRank": 88,
+      "pipelineRank": 90,
+      "pipelineTalentRank": 90,
+      "pipelineDynastyRank": 90,
       "tier": "Provisional developmental watch \u00b7 very low confidence",
       "expectedOrganization": "ATL",
       "officialOrganization": "ATL",
@@ -18918,6 +19763,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 88,
+          "pipelineDynastyRank": 88,
+          "pipelineTalentRank": 88
         }
       ],
       "rankingAmongDecemberAdditions": 6
@@ -18931,7 +19783,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 89,
+      "pipelineRank": 91,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "CHC",
       "officialOrganization": "CHC",
@@ -18996,7 +19848,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 89,
+      "pipelineTalentRank": 91,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -19047,9 +19899,16 @@
           "pipelineRank": 83,
           "pipelineTalentRank": 83,
           "pipelineDynastyRank": 83
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 89,
+          "pipelineDynastyRank": 89,
+          "pipelineTalentRank": 89
         }
       ],
-      "pipelineDynastyRank": 89,
+      "pipelineDynastyRank": 91,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -19083,9 +19942,9 @@
       "classLabel": "2026 current signing period",
       "actualSigningPeriod": 2026,
       "signingClass": 2026,
-      "pipelineRank": 90,
-      "pipelineTalentRank": 90,
-      "pipelineDynastyRank": 90,
+      "pipelineRank": 92,
+      "pipelineTalentRank": 92,
+      "pipelineDynastyRank": 92,
       "tier": "Provisional developmental watch \u00b7 very low confidence",
       "expectedOrganization": "ATL",
       "officialOrganization": "ATL",
@@ -19189,6 +20048,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 90,
+          "pipelineDynastyRank": 90,
+          "pipelineTalentRank": 90
         }
       ],
       "rankingAmongDecemberAdditions": 7
@@ -19202,7 +20068,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 91,
+      "pipelineRank": 93,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "CHC",
       "officialOrganization": "CHC",
@@ -19267,7 +20133,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 91,
+      "pipelineTalentRank": 93,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -19318,9 +20184,16 @@
           "pipelineRank": 84,
           "pipelineTalentRank": 84,
           "pipelineDynastyRank": 84
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 91,
+          "pipelineDynastyRank": 91,
+          "pipelineTalentRank": 91
         }
       ],
-      "pipelineDynastyRank": 91,
+      "pipelineDynastyRank": 93,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -19349,7 +20222,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 92,
+      "pipelineRank": 94,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "CHC",
       "officialOrganization": "CHC",
@@ -19414,7 +20287,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 92,
+      "pipelineTalentRank": 94,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -19465,9 +20338,16 @@
           "pipelineRank": 85,
           "pipelineTalentRank": 85,
           "pipelineDynastyRank": 85
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 92,
+          "pipelineDynastyRank": 92,
+          "pipelineTalentRank": 92
         }
       ],
-      "pipelineDynastyRank": 92,
+      "pipelineDynastyRank": 94,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -19496,7 +20376,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 93,
+      "pipelineRank": 95,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "CHC",
       "officialOrganization": "CHC",
@@ -19561,7 +20441,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 93,
+      "pipelineTalentRank": 95,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -19612,9 +20492,16 @@
           "pipelineRank": 86,
           "pipelineTalentRank": 86,
           "pipelineDynastyRank": 86
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 93,
+          "pipelineDynastyRank": 93,
+          "pipelineTalentRank": 93
         }
       ],
-      "pipelineDynastyRank": 93,
+      "pipelineDynastyRank": 95,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -19643,7 +20530,7 @@
       "playerType": "International amateur",
       "classYear": 2026,
       "classLabel": "2026 current international signing period",
-      "pipelineRank": 94,
+      "pipelineRank": 96,
       "tier": "Provisional cross-period international comparison",
       "expectedOrganization": "TOR",
       "officialOrganization": "TOR",
@@ -19708,7 +20595,7 @@
       "baBonusBoardSource": null,
       "baBonusBoardPublishedAt": null,
       "baBonusVerificationStatus": "not-in-board",
-      "pipelineTalentRank": 94,
+      "pipelineTalentRank": 96,
       "projectedSigningBonusUSD": null,
       "signingClass": 2026,
       "fypdEligibility": "existing-policy-preserved",
@@ -19759,9 +20646,16 @@
           "pipelineRank": 87,
           "pipelineTalentRank": 87,
           "pipelineDynastyRank": 87
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 94,
+          "pipelineDynastyRank": 94,
+          "pipelineTalentRank": 94
         }
       ],
-      "pipelineDynastyRank": 94,
+      "pipelineDynastyRank": 96,
       "classAudit": {
         "asOf": "2026-11-25",
         "category": "recent signing / mixed-period acquisition",
@@ -19795,9 +20689,9 @@
       "classLabel": "2026 current signing period",
       "actualSigningPeriod": 2026,
       "signingClass": 2026,
-      "pipelineRank": 95,
-      "pipelineTalentRank": 95,
-      "pipelineDynastyRank": 95,
+      "pipelineRank": 97,
+      "pipelineTalentRank": 97,
+      "pipelineDynastyRank": 97,
       "tier": "Provisional developmental watch \u00b7 very low confidence",
       "expectedOrganization": "ATL",
       "officialOrganization": "ATL",
@@ -19908,6 +20802,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 95,
+          "pipelineDynastyRank": 95,
+          "pipelineTalentRank": 95
         }
       ],
       "rankingAmongDecemberAdditions": 8
@@ -19924,9 +20825,9 @@
       "classLabel": "2026 current signing period \u2014 reported",
       "actualSigningPeriod": 2026,
       "signingClass": 2026,
-      "pipelineRank": 96,
-      "pipelineTalentRank": 96,
-      "pipelineDynastyRank": 96,
+      "pipelineRank": 98,
+      "pipelineTalentRank": 98,
+      "pipelineDynastyRank": 98,
       "tier": "Provisional developmental watch \u00b7 very low confidence",
       "expectedOrganization": "ATL",
       "officialOrganization": null,
@@ -20012,6 +20913,13 @@
           "pipelineRank": null,
           "pipelineTalentRank": null,
           "pipelineDynastyRank": null
+        },
+        {
+          "asOf": "2026-12-12",
+          "context": "Before two Padres December additions; underlying evaluation unchanged",
+          "pipelineRank": 96,
+          "pipelineDynastyRank": 96,
+          "pipelineTalentRank": 96
         }
       ],
       "rankingAmongDecemberAdditions": 9
