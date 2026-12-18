@@ -1,0 +1,1239 @@
+{
+  "asOf": "2026-12-17",
+  "summary": {
+    "asOf": "2026-12-17",
+    "priorCount": 98,
+    "addedCount": 49,
+    "totalCount": 147,
+    "suppliedBonusCount": 100,
+    "independentScoutingCoverage": "Individual search performed for all 49; 2025/2026 official amateur hitting and pitching feeds screened; 12 compatible exact-name records attached, two positional conflicts withheld.",
+    "rejectedAmateurMatches": [
+      {
+        "name": "Angel Herrera",
+        "reason": "Pitcher record conflicts with listed OF/SS; identity not independently linked."
+      },
+      {
+        "name": "Alexander Guzman",
+        "reason": "Pitcher record conflicts with listed OF/SS; identity not independently linked."
+      }
+    ],
+    "unavailable": "No direct video evaluation; missing scouting grades and bio fields remain unverified. BA transcription is user supplied, not independently verified in full.",
+    "method": "Independent provisional insertions; existing evaluations reconsidered where new evidence exists, notably Liu. No BA-bonus-order talent formula. Proposed ranks adjusted for contact risk, positional demands and evidence uncertainty."
+  },
+  "players": [
+    {
+      "id": "jen-yu-liu",
+      "name": "Jen-Yu Liu",
+      "new": false,
+      "pipelineRank": 12,
+      "overallFypdRank": 37,
+      "baBonusRank": 13,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "liu-romero",
+        "liu-u15",
+        "liu-u18-2025",
+        "liu-velocity",
+        "liu-korea",
+        "liu-japan",
+        "liu-control",
+        "liu-semifinal",
+        "liu-mvp",
+        "liu-height",
+        "liu-roster",
+        "ba-dec16-user-board"
+      ]
+    },
+    {
+      "id": "joan-abad",
+      "name": "Joan Abad",
+      "new": true,
+      "pipelineRank": 18,
+      "overallFypdRank": 76,
+      "baBonusRank": 75,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "bats",
+        "throws",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "cristopher-paniagua",
+      "name": "Cristopher Paniagua",
+      "new": true,
+      "pipelineRank": 24,
+      "overallFypdRank": 88,
+      "baBonusRank": 85,
+      "confidence": "Low",
+      "amateurSeasons": [
+        {
+          "year": 2025,
+          "PA": 16,
+          "ISO": 0.2,
+          "Kpct": 6.25,
+          "BBperK": 6.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2025&playerPool=ALL&limit=2000&hydrate=person"
+        },
+        {
+          "year": 2026,
+          "PA": 4,
+          "ISO": 0.25,
+          "Kpct": 25.0,
+          "BBperK": 0.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-cristopher-paniagua-dec17"
+      ]
+    },
+    {
+      "id": "kaiding-ortiz",
+      "name": "Kaiding Ortiz",
+      "new": true,
+      "pipelineRank": 26,
+      "overallFypdRank": 92,
+      "baBonusRank": 61,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "bats",
+        "throws",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "axel-reyes",
+      "name": "Axel Reyes",
+      "new": true,
+      "pipelineRank": 29,
+      "overallFypdRank": 104,
+      "baBonusRank": 69,
+      "confidence": "Low",
+      "amateurSeasons": [
+        {
+          "year": 2025,
+          "PA": 32,
+          "ISO": 0.32,
+          "Kpct": 18.75,
+          "BBperK": 0.833,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2025&playerPool=ALL&limit=2000&hydrate=person"
+        },
+        {
+          "year": 2026,
+          "PA": 8,
+          "ISO": 0.0,
+          "Kpct": 25.0,
+          "BBperK": 1.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-axel-reyes-dec17"
+      ]
+    },
+    {
+      "id": "isaias-romero",
+      "name": "Isaias Romero",
+      "new": true,
+      "pipelineRank": 32,
+      "overallFypdRank": 112,
+      "baBonusRank": 57,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "argenis-fransua",
+      "name": "Argenis Fransua",
+      "new": true,
+      "pipelineRank": 38,
+      "overallFypdRank": 116,
+      "baBonusRank": 58,
+      "confidence": "Low",
+      "amateurSeasons": [
+        {
+          "year": 2026,
+          "PA": 35,
+          "ISO": 0.25,
+          "Kpct": 25.71,
+          "BBperK": 0.667,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-argenis-fransua-dec17"
+      ]
+    },
+    {
+      "id": "loren-gutierrez",
+      "name": "Loren Gutierrez",
+      "new": true,
+      "pipelineRank": 39,
+      "overallFypdRank": 102,
+      "baBonusRank": 92,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "jehudy-guzman",
+      "name": "Jehudy Guzman",
+      "new": true,
+      "pipelineRank": 42,
+      "overallFypdRank": 125,
+      "baBonusRank": 78,
+      "confidence": "Low",
+      "amateurSeasons": [
+        {
+          "year": 2025,
+          "PA": 32,
+          "ISO": 0.174,
+          "Kpct": 15.62,
+          "BBperK": 1.6,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2025&playerPool=ALL&limit=2000&hydrate=person"
+        },
+        {
+          "year": 2026,
+          "PA": 10,
+          "ISO": 0.8,
+          "Kpct": 0.0,
+          "BBperK": null,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "country",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-jehudy-guzman-dec17"
+      ]
+    },
+    {
+      "id": "leonel-rodriguez",
+      "name": "Leonel Rodriguez",
+      "new": true,
+      "pipelineRank": 43,
+      "overallFypdRank": 111,
+      "baBonusRank": 100,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "wolibel-quezada",
+      "name": "Wolibel Quezada",
+      "new": true,
+      "pipelineRank": 46,
+      "overallFypdRank": 136,
+      "baBonusRank": 86,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "davey-jay-rijke",
+      "name": "Davey-Jay Rijke",
+      "new": true,
+      "pipelineRank": 48,
+      "overallFypdRank": 135,
+      "baBonusRank": 74,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "flenix-ramirez",
+      "name": "Flenix Ramirez",
+      "new": true,
+      "pipelineRank": 50,
+      "overallFypdRank": 144,
+      "baBonusRank": 76,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "franklin-mayora",
+      "name": "Franklin Mayora",
+      "new": true,
+      "pipelineRank": 51,
+      "overallFypdRank": 138,
+      "baBonusRank": 52,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "joriel-acosta",
+      "name": "Joriel Acosta",
+      "new": true,
+      "pipelineRank": 57,
+      "overallFypdRank": 153,
+      "baBonusRank": 63,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "angel-herrera",
+      "name": "Angel Herrera",
+      "new": true,
+      "pipelineRank": 59,
+      "overallFypdRank": 149,
+      "baBonusRank": 91,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "gabriel-valdez",
+      "name": "Gabriel Valdez",
+      "new": true,
+      "pipelineRank": 60,
+      "overallFypdRank": 150,
+      "baBonusRank": 62,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "johelian-boom",
+      "name": "Johelian Boom",
+      "new": true,
+      "pipelineRank": 63,
+      "overallFypdRank": 154,
+      "baBonusRank": 66,
+      "confidence": "Low",
+      "amateurSeasons": [
+        {
+          "year": 2025,
+          "PA": 23,
+          "ISO": 0.166,
+          "Kpct": 21.74,
+          "BBperK": 1.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2025&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "country",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-johelian-boom-dec17"
+      ]
+    },
+    {
+      "id": "jesus-antunez",
+      "name": "Jesus Antunez",
+      "new": true,
+      "pipelineRank": 65,
+      "overallFypdRank": 155,
+      "baBonusRank": 60,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "angel-montero",
+      "name": "Angel Montero",
+      "new": true,
+      "pipelineRank": 66,
+      "overallFypdRank": 168,
+      "baBonusRank": 90,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "starlin-bautista",
+      "name": "Starlin Bautista",
+      "new": true,
+      "pipelineRank": 70,
+      "overallFypdRank": 161,
+      "baBonusRank": 54,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "edwaniel-tavarez",
+      "name": "Edwaniel Tavarez",
+      "new": true,
+      "pipelineRank": 73,
+      "overallFypdRank": 165,
+      "baBonusRank": 56,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "roberto-villa",
+      "name": "Roberto Villa",
+      "new": true,
+      "pipelineRank": 76,
+      "overallFypdRank": 167,
+      "baBonusRank": 53,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "john-cruz",
+      "name": "John Cruz",
+      "new": true,
+      "pipelineRank": 78,
+      "overallFypdRank": 184,
+      "baBonusRank": 99,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "carlos-reyes",
+      "name": "Carlos Reyes",
+      "new": true,
+      "pipelineRank": 79,
+      "overallFypdRank": 170,
+      "baBonusRank": 55,
+      "confidence": "Very low",
+      "amateurSeasons": [
+        {
+          "year": 2026,
+          "PA": 9,
+          "ISO": 0.0,
+          "Kpct": 33.33,
+          "BBperK": 1.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-carlos-reyes-dec17"
+      ]
+    },
+    {
+      "id": "enrique-luis-lopez",
+      "name": "Enrique Luis Lopez",
+      "new": true,
+      "pipelineRank": 82,
+      "overallFypdRank": 174,
+      "baBonusRank": 79,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "alexander-guzman",
+      "name": "Alexander Guzman",
+      "new": true,
+      "pipelineRank": 85,
+      "overallFypdRank": 191,
+      "baBonusRank": 93,
+      "confidence": "Low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "enmanuel-castro",
+      "name": "Enmanuel Castro",
+      "new": true,
+      "pipelineRank": 89,
+      "overallFypdRank": 182,
+      "baBonusRank": 82,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "starlin-de-los-santos",
+      "name": "Starlin De Los Santos",
+      "new": true,
+      "pipelineRank": 94,
+      "overallFypdRank": 186,
+      "baBonusRank": 81,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "bairon-semper",
+      "name": "Bairon Semper",
+      "new": true,
+      "pipelineRank": 96,
+      "overallFypdRank": 188,
+      "baBonusRank": 70,
+      "confidence": "Very low",
+      "amateurSeasons": [
+        {
+          "year": 2026,
+          "PA": 34,
+          "ISO": 0.097,
+          "Kpct": 47.06,
+          "BBperK": 0.188,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "country",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-bairon-semper-dec17"
+      ]
+    },
+    {
+      "id": "nam-hyeonu",
+      "name": "Nam Hyeonu",
+      "new": true,
+      "pipelineRank": 99,
+      "overallFypdRank": 190,
+      "baBonusRank": 88,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "isander-encarnacion",
+      "name": "Isander Encarnacion",
+      "new": true,
+      "pipelineRank": 101,
+      "overallFypdRank": 194,
+      "baBonusRank": 64,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "angel-olivero",
+      "name": "Angel Olivero",
+      "new": true,
+      "pipelineRank": 104,
+      "overallFypdRank": 197,
+      "baBonusRank": 67,
+      "confidence": "Very low",
+      "amateurSeasons": [
+        {
+          "year": 2025,
+          "PA": 13,
+          "ISO": 0.0,
+          "Kpct": 15.38,
+          "BBperK": 1.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2025&playerPool=ALL&limit=2000&hydrate=person"
+        },
+        {
+          "year": 2026,
+          "PA": 13,
+          "ISO": 0.125,
+          "Kpct": 7.69,
+          "BBperK": 5.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-angel-olivero-dec17"
+      ]
+    },
+    {
+      "id": "angel-villar",
+      "name": "Angel Villar",
+      "new": true,
+      "pipelineRank": 108,
+      "overallFypdRank": 202,
+      "baBonusRank": 68,
+      "confidence": "Very low",
+      "amateurSeasons": [
+        {
+          "year": 2026,
+          "PA": 16,
+          "ISO": 0.111,
+          "Kpct": 18.75,
+          "BBperK": 2.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "country",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-angel-villar-dec17"
+      ]
+    },
+    {
+      "id": "josue-asencio",
+      "name": "Josue Asencio",
+      "new": true,
+      "pipelineRank": 110,
+      "overallFypdRank": 203,
+      "baBonusRank": 87,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "fraylen-urena",
+      "name": "Fraylen Ure\u00f1a",
+      "new": true,
+      "pipelineRank": 112,
+      "overallFypdRank": 205,
+      "baBonusRank": 59,
+      "confidence": "Very low",
+      "amateurSeasons": [
+        {
+          "year": 2026,
+          "PA": 13,
+          "ISO": 0.181,
+          "Kpct": 15.38,
+          "BBperK": 1.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "country",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-fraylen-urena-dec17"
+      ]
+    },
+    {
+      "id": "argenis-moreno",
+      "name": "Argenis Moreno",
+      "new": true,
+      "pipelineRank": 115,
+      "overallFypdRank": 209,
+      "baBonusRank": 77,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "santiago-escobar",
+      "name": "Santiago Escobar",
+      "new": true,
+      "pipelineRank": 118,
+      "overallFypdRank": 214,
+      "baBonusRank": 72,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "yosuer-jimenez",
+      "name": "Yosuer Jimenez",
+      "new": true,
+      "pipelineRank": 119,
+      "overallFypdRank": 215,
+      "baBonusRank": 94,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "abdiel-pena",
+      "name": "Abdiel Pe\u00f1a",
+      "new": true,
+      "pipelineRank": 121,
+      "overallFypdRank": 219,
+      "baBonusRank": 71,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "misael-mota",
+      "name": "Misael Mota",
+      "new": true,
+      "pipelineRank": 123,
+      "overallFypdRank": 221,
+      "baBonusRank": 95,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "loren-morel",
+      "name": "Loren Morel",
+      "new": true,
+      "pipelineRank": 124,
+      "overallFypdRank": 222,
+      "baBonusRank": 65,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "josneyber-vera",
+      "name": "Josneyber Vera",
+      "new": true,
+      "pipelineRank": 126,
+      "overallFypdRank": 223,
+      "baBonusRank": 96,
+      "confidence": "Very low",
+      "amateurSeasons": [
+        {
+          "year": 2026,
+          "PA": 11,
+          "ISO": 0.25,
+          "Kpct": 9.09,
+          "BBperK": 3.0,
+          "screenPass": true,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2026&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "country",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-josneyber-vera-dec17"
+      ]
+    },
+    {
+      "id": "adrian-crespo",
+      "name": "Adrian Crespo",
+      "new": true,
+      "pipelineRank": 127,
+      "overallFypdRank": 224,
+      "baBonusRank": 84,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "laionel-tena",
+      "name": "Laionel Tena",
+      "new": true,
+      "pipelineRank": 129,
+      "overallFypdRank": 227,
+      "baBonusRank": 97,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "dante-sepulveda",
+      "name": "Dante Sepulveda",
+      "new": true,
+      "pipelineRank": 130,
+      "overallFypdRank": 228,
+      "baBonusRank": 80,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "andres-triana",
+      "name": "Andres Triana",
+      "new": true,
+      "pipelineRank": 132,
+      "overallFypdRank": 229,
+      "baBonusRank": 98,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "franly-anglero",
+      "name": "Franly Anglero",
+      "new": true,
+      "pipelineRank": 133,
+      "overallFypdRank": 230,
+      "baBonusRank": 83,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "fraylin-peguero",
+      "name": "Fraylin Peguero",
+      "new": true,
+      "pipelineRank": 135,
+      "overallFypdRank": 232,
+      "baBonusRank": 73,
+      "confidence": "Very low",
+      "amateurSeasons": [],
+      "unverifiedFields": [
+        "birthDate",
+        "country",
+        "bats",
+        "throws",
+        "measurements",
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff"
+      ]
+    },
+    {
+      "id": "emil-encarnacion",
+      "name": "Emil Encarnacion",
+      "new": true,
+      "pipelineRank": 137,
+      "overallFypdRank": 234,
+      "baBonusRank": 89,
+      "confidence": "Very low",
+      "amateurSeasons": [
+        {
+          "year": 2025,
+          "PA": 17,
+          "ISO": 0.09,
+          "Kpct": 23.53,
+          "BBperK": 1.0,
+          "screenPass": false,
+          "sourceUrl": "https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&sportIds=6005&season=2025&playerPool=ALL&limit=2000&hydrate=person"
+        }
+      ],
+      "unverifiedFields": [
+        "toolGrades"
+      ],
+      "sourceIds": [
+        "ba-dec16-user-board",
+        "hq-dec17-scouting-handoff",
+        "asl-emil-encarnacion-dec17"
+      ]
+    }
+  ]
+}

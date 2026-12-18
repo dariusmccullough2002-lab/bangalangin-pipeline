@@ -1,0 +1,802 @@
+[
+  {
+    "rank": 1,
+    "name": "Alfredo Sena",
+    "position": "SS",
+    "organization": "ATL",
+    "id": "alfredo-sena",
+    "isNew": false
+  },
+  {
+    "rank": 2,
+    "name": "Miguel Grullon",
+    "position": "OF",
+    "organization": "TEX",
+    "id": "miguel-grullon",
+    "isNew": false
+  },
+  {
+    "rank": 3,
+    "name": "Jesus Arteaga",
+    "position": "C",
+    "organization": "TB",
+    "id": "jesus-arteaga",
+    "isNew": false
+  },
+  {
+    "rank": 4,
+    "name": "Mairon De La Rosa",
+    "position": "SS",
+    "organization": "SEA",
+    "id": "mairon-de-la-rosa",
+    "isNew": false
+  },
+  {
+    "rank": 5,
+    "name": "Eudy Yuten",
+    "position": "SS",
+    "organization": "SEA",
+    "id": "eudi-yuten",
+    "isNew": false
+  },
+  {
+    "rank": 6,
+    "name": "Eddy Hernandez",
+    "position": "SS",
+    "organization": "HOU",
+    "id": "eddy-hernandez",
+    "isNew": false
+  },
+  {
+    "rank": 7,
+    "name": "Junior Fortunato",
+    "position": "OF",
+    "organization": "TOR",
+    "id": "junior-fortunato",
+    "isNew": false
+  },
+  {
+    "rank": 8,
+    "name": "Dylan Rodriguez",
+    "position": "C",
+    "organization": "CIN",
+    "id": "dylan-rodriguez",
+    "isNew": false
+  },
+  {
+    "rank": 9,
+    "name": "Euniel De La Cruz",
+    "position": "SS",
+    "organization": "NYM",
+    "id": "euniel-de-la-cruz",
+    "isNew": false
+  },
+  {
+    "rank": 10,
+    "name": "Nicolas Quintero",
+    "position": "SS",
+    "organization": "SD",
+    "id": "nicolas-quintero",
+    "isNew": false
+  },
+  {
+    "rank": 11,
+    "name": "Antonio Figueroa",
+    "position": "OF",
+    "organization": "BAL",
+    "id": "antonio-figueroa",
+    "isNew": false
+  },
+  {
+    "rank": 12,
+    "name": "Axel Carrasco",
+    "position": "SS",
+    "organization": "CLE",
+    "id": "axel-carrasco",
+    "isNew": false
+  },
+  {
+    "rank": 13,
+    "name": "Jen-Yu Liu",
+    "position": "LHP",
+    "organization": "PIT",
+    "id": "jen-yu-liu",
+    "isNew": false
+  },
+  {
+    "rank": 14,
+    "name": "Michael Prado",
+    "position": "SS",
+    "organization": "CHC",
+    "id": "michael-prado",
+    "isNew": false
+  },
+  {
+    "rank": 15,
+    "name": "Cristian Lias",
+    "position": "OF",
+    "organization": "STL",
+    "id": "cristian-oscar-lias-bieneme",
+    "isNew": false
+  },
+  {
+    "rank": 16,
+    "name": "Loryi Pineda",
+    "position": "OF",
+    "organization": "WSH",
+    "id": "loryi-pineda",
+    "isNew": false
+  },
+  {
+    "rank": 17,
+    "name": "Sebastian Perez",
+    "position": "C",
+    "organization": "NYY",
+    "id": "sebastian-perez-acuna",
+    "isNew": false
+  },
+  {
+    "rank": 18,
+    "name": "Camilo Gutierrez",
+    "position": "OF",
+    "organization": "NYM",
+    "id": "camilo-gutierrez",
+    "isNew": false
+  },
+  {
+    "rank": 19,
+    "name": "Wilson Reyes",
+    "position": "SS",
+    "organization": "COL",
+    "id": "wilson-reyes",
+    "isNew": false
+  },
+  {
+    "rank": 20,
+    "name": "Jose Tarifa",
+    "position": "SS",
+    "organization": "WSH",
+    "id": "jose-tarifa",
+    "isNew": false
+  },
+  {
+    "rank": 21,
+    "name": "Boni Guzman",
+    "position": "SS",
+    "organization": "SF",
+    "id": "boni-guzman",
+    "isNew": false
+  },
+  {
+    "rank": 22,
+    "name": "Snafe Alvarez",
+    "position": "OF",
+    "organization": "KC",
+    "id": "snafe-alvarez",
+    "isNew": false
+  },
+  {
+    "rank": 23,
+    "name": "Markus Rodriguez",
+    "position": "SS",
+    "organization": "CHW",
+    "id": "markus-rodriguez",
+    "isNew": false
+  },
+  {
+    "rank": 24,
+    "name": "William Alejandro Alvarez Landa",
+    "position": "OF",
+    "organization": "ATH",
+    "id": "william-alejandro-alvarez-landa",
+    "isNew": false
+  },
+  {
+    "rank": 25,
+    "name": "Yasleyker Parra",
+    "position": "OF",
+    "organization": "MIL",
+    "id": "yasleyker-parra",
+    "isNew": false
+  },
+  {
+    "rank": 26,
+    "name": "Jeiler Blanco",
+    "position": "SS",
+    "organization": "PHI",
+    "id": "jeiler-blanco",
+    "isNew": false
+  },
+  {
+    "rank": 27,
+    "name": "Snaiker Garcia",
+    "position": "C",
+    "organization": "SF",
+    "id": "snaiker-garcia",
+    "isNew": false
+  },
+  {
+    "rank": 28,
+    "name": "Cesar Montero",
+    "position": "SS",
+    "organization": "DET",
+    "id": "cesar-montero",
+    "isNew": false
+  },
+  {
+    "rank": 29,
+    "name": "Manuel Hernandez",
+    "position": "SS",
+    "organization": "CHC",
+    "id": "manuel-hernandez",
+    "isNew": false
+  },
+  {
+    "rank": 30,
+    "name": "Fernando Marmolejos",
+    "position": "OF",
+    "organization": "LAA",
+    "id": "fernando-marmolejos",
+    "isNew": false
+  },
+  {
+    "rank": 31,
+    "name": "Jose Mu\u00f1iz",
+    "position": "C",
+    "organization": "CHC",
+    "id": "jose-muniz",
+    "isNew": false
+  },
+  {
+    "rank": 32,
+    "name": "Eyder Orasma",
+    "position": "SS",
+    "organization": "LAA",
+    "id": "eyder-orasma",
+    "isNew": false
+  },
+  {
+    "rank": 33,
+    "name": "Amaurys Martinez",
+    "position": "SS",
+    "organization": "PIT",
+    "id": "amaurys-martinez",
+    "isNew": false
+  },
+  {
+    "rank": 34,
+    "name": "Wilver Hernandez",
+    "position": "SS",
+    "organization": "MIA",
+    "id": "wilver-hernandez",
+    "isNew": false
+  },
+  {
+    "rank": 35,
+    "name": "Angel Rojas",
+    "position": "SS",
+    "organization": "MIL",
+    "id": "angel-rojas",
+    "isNew": false
+  },
+  {
+    "rank": 36,
+    "name": "Alexis Liriano",
+    "position": "SS",
+    "organization": "PIT",
+    "id": "alexis-liriano",
+    "isNew": false
+  },
+  {
+    "rank": 37,
+    "name": "Yeferson Sanchez",
+    "position": "RHP",
+    "organization": "PHI",
+    "id": "yeferson-sanchez",
+    "isNew": false
+  },
+  {
+    "rank": 38,
+    "name": "Jhonn Rodriguez",
+    "position": "OF",
+    "organization": "LAA",
+    "id": "jhonn-rodriguez",
+    "isNew": false
+  },
+  {
+    "rank": 39,
+    "name": "Yoel King",
+    "position": "RHP",
+    "organization": "SD",
+    "id": "yoel-king",
+    "isNew": false
+  },
+  {
+    "rank": 40,
+    "name": "Albert Hernandez",
+    "position": "SS",
+    "organization": "LAA",
+    "id": "albert-hernandez",
+    "isNew": false
+  },
+  {
+    "rank": 41,
+    "name": "Yirvel Figuereo",
+    "position": "SS",
+    "organization": "WSH",
+    "id": "yirvel-figuereo",
+    "isNew": false
+  },
+  {
+    "rank": 42,
+    "name": "Eudy Alcantara",
+    "position": "SS",
+    "organization": "TEX",
+    "id": "eudy-alcantara",
+    "isNew": false
+  },
+  {
+    "rank": 43,
+    "name": "Amaurys Dilon",
+    "position": "OF",
+    "organization": "ATH",
+    "id": "amaurys-dilon",
+    "isNew": false
+  },
+  {
+    "rank": 44,
+    "name": "Ashton Hernandez",
+    "position": "SS",
+    "organization": "MIL",
+    "id": "ashton-hernandez",
+    "isNew": false
+  },
+  {
+    "rank": 45,
+    "name": "Salamon Millan",
+    "position": "C",
+    "organization": "MIL",
+    "id": "salamon-millan",
+    "isNew": false
+  },
+  {
+    "rank": 46,
+    "name": "Denyer Ramirez",
+    "position": "OF",
+    "organization": "MIL",
+    "id": "denyer-ramirez",
+    "isNew": false
+  },
+  {
+    "rank": 47,
+    "name": "Breidy Campusano",
+    "position": "SS",
+    "organization": "CHW",
+    "id": "breidy-campusano",
+    "isNew": false
+  },
+  {
+    "rank": 48,
+    "name": "Marlon Polanco",
+    "position": "OF",
+    "organization": "TB",
+    "id": "marlon-polanco",
+    "isNew": false
+  },
+  {
+    "rank": 49,
+    "name": "Leandri Benitez",
+    "position": "SS",
+    "organization": "ARI",
+    "id": "leandri-benitez",
+    "isNew": false
+  },
+  {
+    "rank": 50,
+    "name": "Jendry Gonell",
+    "position": "OF",
+    "organization": "MIA",
+    "id": "jendry-gonell",
+    "isNew": false
+  },
+  {
+    "rank": 51,
+    "name": "Luis Advincola",
+    "position": "SS",
+    "organization": "CIN",
+    "id": "luis-advincola",
+    "isNew": false
+  },
+  {
+    "rank": 52,
+    "name": "Franklin Mayora",
+    "position": "SS",
+    "organization": "MIL",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 53,
+    "name": "Roberto Villa",
+    "position": "OF",
+    "organization": "LAA",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 54,
+    "name": "Starlin Bautista",
+    "position": "OF",
+    "organization": "PIT",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 55,
+    "name": "Carlos Reyes",
+    "position": "OF",
+    "organization": "PHI",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 56,
+    "name": "Edwaniel Tavarez",
+    "position": "SS",
+    "organization": "BOS",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 57,
+    "name": "Isaias Romero",
+    "position": "OF",
+    "organization": "LAD",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 58,
+    "name": "Argenis Fransua",
+    "position": "OF",
+    "organization": "CHW",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 59,
+    "name": "Fraylen Ure\u00f1a",
+    "position": "SS",
+    "organization": "CHW",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 60,
+    "name": "Jesus Antunez",
+    "position": "SS",
+    "organization": "SD",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 61,
+    "name": "Kaiding Ortiz",
+    "position": "SS",
+    "organization": "KC",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 62,
+    "name": "Gabriel Valdez",
+    "position": "RHP",
+    "organization": "COL",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 63,
+    "name": "Joriel Acosta",
+    "position": "OF",
+    "organization": "CHC",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 64,
+    "name": "Isander Encarnacion",
+    "position": "SS",
+    "organization": "COL",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 65,
+    "name": "Loren Morel",
+    "position": "SS",
+    "organization": "KC",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 66,
+    "name": "Johelian Boom",
+    "position": "SS",
+    "organization": "BOS",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 67,
+    "name": "Angel Olivero",
+    "position": "SS",
+    "organization": "KC",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 68,
+    "name": "Angel Villar",
+    "position": "SS",
+    "organization": "CHW",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 69,
+    "name": "Axel Reyes",
+    "position": "OF",
+    "organization": "CLE",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 70,
+    "name": "Bairon Semper",
+    "position": "OF",
+    "organization": "TOR",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 71,
+    "name": "Abdiel Pe\u00f1a",
+    "position": "SS",
+    "organization": "BAL",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 72,
+    "name": "Santiago Escobar",
+    "position": "SS",
+    "organization": "TEX",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 73,
+    "name": "Fraylin Peguero",
+    "position": "SS",
+    "organization": "BOS",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 74,
+    "name": "Davey-Jay Rijke",
+    "position": "SS",
+    "organization": "KC",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 75,
+    "name": "Joan Abad",
+    "position": "SS",
+    "organization": "MIN",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 76,
+    "name": "Flenix Ramirez",
+    "position": "C",
+    "organization": "SEA",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 77,
+    "name": "Argenis Moreno",
+    "position": "C",
+    "organization": "DET",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 78,
+    "name": "Jehudy Guzman",
+    "position": "C",
+    "organization": "MIA",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 79,
+    "name": "Enrique Luis Lopez",
+    "position": "OF",
+    "organization": "BAL",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 80,
+    "name": "Dante Sepulveda",
+    "position": "SS",
+    "organization": "CLE",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 81,
+    "name": "Starlin De Los Santos",
+    "position": "INF",
+    "organization": "CLE",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 82,
+    "name": "Enmanuel Castro",
+    "position": "SS",
+    "organization": "DET",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 83,
+    "name": "Franly Anglero",
+    "position": "SS",
+    "organization": "TB",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 84,
+    "name": "Adrian Crespo",
+    "position": "C",
+    "organization": "BOS",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 85,
+    "name": "Cristopher Paniagua",
+    "position": "OF",
+    "organization": "PIT",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 86,
+    "name": "Wolibel Quezada",
+    "position": "3B",
+    "organization": "COL",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 87,
+    "name": "Josue Asencio",
+    "position": "3B",
+    "organization": "ARI",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 88,
+    "name": "Nam Hyeonu",
+    "position": "SS",
+    "organization": "DET",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 89,
+    "name": "Emil Encarnacion",
+    "position": "OF",
+    "organization": "ATH",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 90,
+    "name": "Angel Montero",
+    "position": "SS",
+    "organization": "TB",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 91,
+    "name": "Angel Herrera",
+    "position": "OF",
+    "organization": "DET",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 92,
+    "name": "Loren Gutierrez",
+    "position": "OF",
+    "organization": "BAL",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 93,
+    "name": "Alexander Guzman",
+    "position": "SS",
+    "organization": "CLE",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 94,
+    "name": "Yosuer Jimenez",
+    "position": "SS",
+    "organization": "BAL",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 95,
+    "name": "Misael Mota",
+    "position": "SS",
+    "organization": "MIA",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 96,
+    "name": "Josneyber Vera",
+    "position": "SS",
+    "organization": "NYY",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 97,
+    "name": "Laionel Tena",
+    "position": "OF",
+    "organization": "CIN",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 98,
+    "name": "Andres Triana",
+    "position": "SS",
+    "organization": "KC",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 99,
+    "name": "John Cruz",
+    "position": "SS",
+    "organization": "CLE",
+    "id": null,
+    "isNew": true
+  },
+  {
+    "rank": 100,
+    "name": "Leonel Rodriguez",
+    "position": "LHP",
+    "organization": "PHI",
+    "id": null,
+    "isNew": true
+  }
+]

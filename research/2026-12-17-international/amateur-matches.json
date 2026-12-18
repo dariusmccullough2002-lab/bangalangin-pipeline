@@ -1,0 +1,2201 @@
+{
+  "Jehudy Guzman": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 3,
+          "groundOuts": 1,
+          "airOuts": 1,
+          "runs": 2,
+          "doubles": 1,
+          "triples": 0,
+          "homeRuns": 1,
+          "strikeOuts": 0,
+          "baseOnBalls": 4,
+          "intentionalWalks": 0,
+          "hits": 4,
+          "hitByPitch": 0,
+          "avg": ".800",
+          "atBats": 5,
+          "obp": ".800",
+          "slg": "1.600",
+          "ops": "2.400",
+          "caughtStealing": 0,
+          "stolenBases": 0,
+          "stolenBasePercentage": ".---",
+          "caughtStealingPercentage": ".---",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 23,
+          "plateAppearances": 10,
+          "totalBases": 8,
+          "rbi": 3,
+          "leftOnBase": 1,
+          "sacBunts": 0,
+          "sacFlies": 1,
+          "babip": ".600",
+          "groundOutsToAirouts": "1.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "5.00"
+        },
+        "team": {
+          "id": 6315,
+          "name": "Orange-Centro",
+          "link": "/api/v1/teams/6315"
+        },
+        "player": {
+          "id": 834366,
+          "fullName": "Jehudy Guzman",
+          "link": "/api/v1/people/834366",
+          "firstName": "Jehudy",
+          "lastName": "Guzman",
+          "birthDate": "2009-10-15",
+          "currentAge": 17,
+          "height": "5' 11\"",
+          "weight": 176,
+          "active": false,
+          "primaryPosition": {
+            "code": "2",
+            "name": "Catcher",
+            "type": "Catcher",
+            "abbreviation": "C"
+          },
+          "useName": "Jehudy",
+          "useLastName": "Guzman",
+          "boxscoreName": "Guzman",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Jehudy Guzman",
+          "nameSlug": "jehudy-guzman-834366",
+          "firstLastName": "Jehudy Guzman",
+          "lastFirstName": "Guzman, Jehudy",
+          "lastInitName": "Guzman, J",
+          "initLastName": "J Guzman",
+          "fullFMLName": "Guzman Jehudy",
+          "fullLFMName": "Jehudy, Guzman",
+          "strikeZoneTop": 3.165,
+          "strikeZoneBottom": 1.598
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 3,
+        "position": {
+          "code": "2",
+          "name": "Catcher",
+          "type": "Catcher",
+          "abbreviation": "C"
+        }
+      }
+    },
+    {
+      "file": "asl-2025-hitting.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 15,
+          "gamesPlayed": 8,
+          "groundOuts": 7,
+          "airOuts": 7,
+          "runs": 9,
+          "doubles": 2,
+          "triples": 1,
+          "homeRuns": 0,
+          "strikeOuts": 5,
+          "baseOnBalls": 8,
+          "intentionalWalks": 0,
+          "hits": 5,
+          "hitByPitch": 0,
+          "avg": ".217",
+          "atBats": 23,
+          "obp": ".406",
+          "slg": ".391",
+          "ops": ".797",
+          "caughtStealing": 0,
+          "stolenBases": 2,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 1,
+          "numberOfPitches": 69,
+          "plateAppearances": 32,
+          "totalBases": 9,
+          "rbi": 7,
+          "leftOnBase": 17,
+          "sacBunts": 0,
+          "sacFlies": 1,
+          "babip": ".263",
+          "groundOutsToAirouts": "1.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6315,
+          "name": "Orange-Centro",
+          "link": "/api/v1/teams/6315"
+        },
+        "player": {
+          "id": 834366,
+          "fullName": "Jehudy Guzman",
+          "link": "/api/v1/people/834366",
+          "firstName": "Jehudy",
+          "lastName": "Guzman",
+          "birthDate": "2009-10-15",
+          "currentAge": 17,
+          "height": "5' 11\"",
+          "weight": 176,
+          "active": false,
+          "primaryPosition": {
+            "code": "2",
+            "name": "Catcher",
+            "type": "Catcher",
+            "abbreviation": "C"
+          },
+          "useName": "Jehudy",
+          "useLastName": "Guzman",
+          "boxscoreName": "Guzman",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Jehudy Guzman",
+          "nameSlug": "jehudy-guzman-834366",
+          "firstLastName": "Jehudy Guzman",
+          "lastFirstName": "Guzman, Jehudy",
+          "lastInitName": "Guzman, J",
+          "initLastName": "J Guzman",
+          "fullFMLName": "Guzman Jehudy",
+          "fullLFMName": "Jehudy, Guzman",
+          "strikeZoneTop": 3.165,
+          "strikeZoneBottom": 1.598
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 157,
+        "position": {
+          "code": "2",
+          "name": "Catcher",
+          "type": "Catcher",
+          "abbreviation": "C"
+        }
+      }
+    }
+  ],
+  "Fraylen Ure\u00f1a": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 4,
+          "groundOuts": 2,
+          "airOuts": 2,
+          "runs": 3,
+          "doubles": 0,
+          "triples": 1,
+          "homeRuns": 0,
+          "strikeOuts": 2,
+          "baseOnBalls": 2,
+          "intentionalWalks": 0,
+          "hits": 5,
+          "hitByPitch": 0,
+          "avg": ".455",
+          "atBats": 11,
+          "obp": ".538",
+          "slg": ".636",
+          "ops": "1.174",
+          "caughtStealing": 0,
+          "stolenBases": 1,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 25,
+          "plateAppearances": 13,
+          "totalBases": 7,
+          "rbi": 6,
+          "leftOnBase": 3,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".556",
+          "groundOutsToAirouts": "1.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6323,
+          "name": "Black-South",
+          "link": "/api/v1/teams/6323"
+        },
+        "player": {
+          "id": 842929,
+          "fullName": "Fraylen Urena",
+          "link": "/api/v1/people/842929",
+          "firstName": "Fraylen",
+          "lastName": "Urena",
+          "birthDate": "2010-04-21",
+          "currentAge": 16,
+          "height": "5' 9\"",
+          "active": false,
+          "primaryPosition": {
+            "code": "4",
+            "name": "Second Base",
+            "type": "Infielder",
+            "abbreviation": "2B"
+          },
+          "useName": "Fraylen",
+          "useLastName": "Urena",
+          "boxscoreName": "Urena",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "L",
+            "description": "Left"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Fraylen Urena",
+          "nameSlug": "fraylen-urena-842929",
+          "firstLastName": "Fraylen Urena",
+          "lastFirstName": "Urena, Fraylen",
+          "lastInitName": "Urena, F",
+          "initLastName": "F Urena",
+          "fullFMLName": "Fraylen Urena",
+          "fullLFMName": "Urena, Fraylen",
+          "strikeZoneTop": 3.076,
+          "strikeZoneBottom": 1.553
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 45,
+        "position": {
+          "code": "5",
+          "name": "Third Base",
+          "type": "Infielder",
+          "abbreviation": "3B"
+        }
+      }
+    }
+  ],
+  "Josneyber Vera": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 4,
+          "groundOuts": 3,
+          "airOuts": 1,
+          "runs": 1,
+          "doubles": 2,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 1,
+          "baseOnBalls": 3,
+          "intentionalWalks": 0,
+          "hits": 3,
+          "hitByPitch": 0,
+          "avg": ".375",
+          "atBats": 8,
+          "obp": ".545",
+          "slg": ".625",
+          "ops": "1.170",
+          "caughtStealing": 0,
+          "stolenBases": 0,
+          "stolenBasePercentage": ".---",
+          "caughtStealingPercentage": ".---",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 22,
+          "plateAppearances": 11,
+          "totalBases": 5,
+          "rbi": 2,
+          "leftOnBase": 4,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".429",
+          "groundOutsToAirouts": "3.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6311,
+          "name": "Purple-Centro",
+          "link": "/api/v1/teams/6311"
+        },
+        "player": {
+          "id": 843998,
+          "fullName": "Josneyber Vera",
+          "link": "/api/v1/people/843998",
+          "firstName": "Josneyber",
+          "lastName": "Vera",
+          "birthDate": "2010-03-27",
+          "currentAge": 16,
+          "height": "5' 11\"",
+          "weight": 168,
+          "active": false,
+          "primaryPosition": {
+            "code": "I",
+            "name": "Infield",
+            "type": "Infielder",
+            "abbreviation": "IF"
+          },
+          "useName": "Josneyber",
+          "useLastName": "Vera",
+          "boxscoreName": "Vera",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Josneyber Vera",
+          "nameSlug": "josneyber-vera-843998",
+          "firstLastName": "Josneyber Vera",
+          "lastFirstName": "Vera, Josneyber",
+          "lastInitName": "Vera, J",
+          "initLastName": "J Vera",
+          "fullFMLName": "Josneyber Vera",
+          "fullLFMName": "Vera, Josneyber ",
+          "strikeZoneTop": 3.165,
+          "strikeZoneBottom": 1.598
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 69,
+        "position": {
+          "code": "4",
+          "name": "Second Base",
+          "type": "Infielder",
+          "abbreviation": "2B"
+        }
+      }
+    }
+  ],
+  "Bairon Semper": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 9,
+          "groundOuts": 3,
+          "airOuts": 3,
+          "runs": 7,
+          "doubles": 3,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 16,
+          "baseOnBalls": 3,
+          "intentionalWalks": 0,
+          "hits": 9,
+          "hitByPitch": 0,
+          "avg": ".290",
+          "atBats": 31,
+          "obp": ".353",
+          "slg": ".387",
+          "ops": ".740",
+          "caughtStealing": 1,
+          "stolenBases": 6,
+          "stolenBasePercentage": ".857",
+          "caughtStealingPercentage": ".143",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 81,
+          "plateAppearances": 34,
+          "totalBases": 12,
+          "rbi": 6,
+          "leftOnBase": 23,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".600",
+          "groundOutsToAirouts": "1.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6306,
+          "name": "Royal-East",
+          "link": "/api/v1/teams/6306"
+        },
+        "player": {
+          "id": 842869,
+          "fullName": "Bairon Semper",
+          "link": "/api/v1/people/842869",
+          "firstName": "Bairon",
+          "lastName": "Semper",
+          "birthDate": "2009-11-01",
+          "currentAge": 17,
+          "height": "6' 0\"",
+          "weight": 150,
+          "active": false,
+          "primaryPosition": {
+            "code": "O",
+            "name": "Outfield",
+            "type": "Outfielder",
+            "abbreviation": "OF"
+          },
+          "useName": "Bairon",
+          "useLastName": "Semper",
+          "boxscoreName": "Semper",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Bairon Semper",
+          "nameSlug": "bairon-semper-842869",
+          "firstLastName": "Bairon Semper",
+          "lastFirstName": "Semper, Bairon",
+          "lastInitName": "Semper, B",
+          "initLastName": "B Semper",
+          "fullFMLName": "Bairon Semper",
+          "fullLFMName": "Semper, Bairon",
+          "strikeZoneTop": 3.21,
+          "strikeZoneBottom": 1.62
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 135,
+        "position": {
+          "code": "7",
+          "name": "Outfielder",
+          "type": "Outfielder",
+          "abbreviation": "LF"
+        }
+      }
+    }
+  ],
+  "Argenis Fransua": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 10,
+          "groundOuts": 6,
+          "airOuts": 5,
+          "runs": 11,
+          "doubles": 1,
+          "triples": 0,
+          "homeRuns": 2,
+          "strikeOuts": 9,
+          "baseOnBalls": 6,
+          "intentionalWalks": 0,
+          "hits": 8,
+          "hitByPitch": 1,
+          "avg": ".286",
+          "atBats": 28,
+          "obp": ".429",
+          "slg": ".536",
+          "ops": ".965",
+          "caughtStealing": 1,
+          "stolenBases": 3,
+          "stolenBasePercentage": ".750",
+          "caughtStealingPercentage": ".250",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 73,
+          "plateAppearances": 35,
+          "totalBases": 15,
+          "rbi": 9,
+          "leftOnBase": 16,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".353",
+          "groundOutsToAirouts": "1.20",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "14.00"
+        },
+        "team": {
+          "id": 6309,
+          "name": "Red-South",
+          "link": "/api/v1/teams/6309"
+        },
+        "player": {
+          "id": 842886,
+          "fullName": "Argenis Fransua",
+          "link": "/api/v1/people/842886",
+          "firstName": "Argenis",
+          "lastName": "Fransua",
+          "birthDate": "2010-01-06",
+          "currentAge": 16,
+          "height": "6' 1\"",
+          "weight": 185,
+          "active": false,
+          "primaryPosition": {
+            "code": "X",
+            "name": "Unknown",
+            "type": "Unknown",
+            "abbreviation": "X"
+          },
+          "useName": "Argenis",
+          "useLastName": "Fransua",
+          "boxscoreName": "Fransua",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "L",
+            "description": "Left"
+          },
+          "pitchHand": {
+            "code": "L",
+            "description": "Left"
+          },
+          "nameFirstLast": "Argenis Fransua",
+          "nameSlug": "argenis-fransua-842886",
+          "firstLastName": "Argenis Fransua",
+          "lastFirstName": "Fransua, Argenis",
+          "lastInitName": "Fransua, A",
+          "initLastName": "A Fransua",
+          "fullFMLName": "Argenis Fransua",
+          "fullLFMName": "Fransua, Argenis",
+          "strikeZoneTop": 3.255,
+          "strikeZoneBottom": 1.643
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 136,
+        "position": {
+          "code": "3",
+          "name": "First Base",
+          "type": "Infielder",
+          "abbreviation": "1B"
+        }
+      }
+    }
+  ],
+  "Angel Olivero": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 4,
+          "groundOuts": 0,
+          "airOuts": 5,
+          "runs": 1,
+          "doubles": 1,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 1,
+          "baseOnBalls": 5,
+          "intentionalWalks": 1,
+          "hits": 2,
+          "hitByPitch": 0,
+          "avg": ".250",
+          "atBats": 8,
+          "obp": ".538",
+          "slg": ".375",
+          "ops": ".913",
+          "caughtStealing": 0,
+          "stolenBases": 0,
+          "stolenBasePercentage": ".---",
+          "caughtStealingPercentage": ".---",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 27,
+          "plateAppearances": 13,
+          "totalBases": 3,
+          "rbi": 2,
+          "leftOnBase": 2,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".286",
+          "groundOutsToAirouts": "0.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6308,
+          "name": "Crimson-North",
+          "link": "/api/v1/teams/6308"
+        },
+        "player": {
+          "id": 833301,
+          "fullName": "Angel Olivero",
+          "link": "/api/v1/people/833301",
+          "firstName": "Angel",
+          "lastName": "Olivero",
+          "birthDate": "2009-10-04",
+          "currentAge": 17,
+          "birthCountry": "Dominican Republic",
+          "height": "5' 11\"",
+          "weight": 168,
+          "active": false,
+          "primaryPosition": {
+            "code": "I",
+            "name": "Infield",
+            "type": "Infielder",
+            "abbreviation": "IF"
+          },
+          "useName": "Angel",
+          "useLastName": "Olivero",
+          "boxscoreName": "Olivero",
+          "gender": "M",
+          "isPlayer": false,
+          "isVerified": false,
+          "batSide": {
+            "code": "L",
+            "description": "Left"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Angel Olivero",
+          "nameSlug": "angel-olivero-833301",
+          "firstLastName": "Angel Olivero",
+          "lastFirstName": "Olivero, Angel",
+          "lastInitName": "Olivero, A",
+          "initLastName": "A Olivero",
+          "fullFMLName": "Angel Olivero",
+          "fullLFMName": "Olivero, Angel ",
+          "strikeZoneTop": 3.165,
+          "strikeZoneBottom": 1.598
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 161,
+        "position": {
+          "code": "5",
+          "name": "Third Base",
+          "type": "Infielder",
+          "abbreviation": "3B"
+        }
+      }
+    },
+    {
+      "file": "asl-2025-hitting.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 15,
+          "gamesPlayed": 4,
+          "groundOuts": 3,
+          "airOuts": 4,
+          "runs": 2,
+          "doubles": 0,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 2,
+          "baseOnBalls": 2,
+          "intentionalWalks": 0,
+          "hits": 2,
+          "hitByPitch": 0,
+          "avg": ".182",
+          "atBats": 11,
+          "obp": ".308",
+          "slg": ".182",
+          "ops": ".490",
+          "caughtStealing": 0,
+          "stolenBases": 2,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 25,
+          "plateAppearances": 13,
+          "totalBases": 2,
+          "rbi": 2,
+          "leftOnBase": 7,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".222",
+          "groundOutsToAirouts": "0.75",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6308,
+          "name": "Red-North",
+          "link": "/api/v1/teams/6308"
+        },
+        "player": {
+          "id": 833301,
+          "fullName": "Angel Olivero",
+          "link": "/api/v1/people/833301",
+          "firstName": "Angel",
+          "lastName": "Olivero",
+          "birthDate": "2009-10-04",
+          "currentAge": 17,
+          "birthCountry": "Dominican Republic",
+          "height": "5' 11\"",
+          "weight": 168,
+          "active": false,
+          "primaryPosition": {
+            "code": "I",
+            "name": "Infield",
+            "type": "Infielder",
+            "abbreviation": "IF"
+          },
+          "useName": "Angel",
+          "useLastName": "Olivero",
+          "boxscoreName": "Olivero",
+          "gender": "M",
+          "isPlayer": false,
+          "isVerified": false,
+          "batSide": {
+            "code": "L",
+            "description": "Left"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Angel Olivero",
+          "nameSlug": "angel-olivero-833301",
+          "firstLastName": "Angel Olivero",
+          "lastFirstName": "Olivero, Angel",
+          "lastInitName": "Olivero, A",
+          "initLastName": "A Olivero",
+          "fullFMLName": "Angel Olivero",
+          "fullLFMName": "Olivero, Angel ",
+          "strikeZoneTop": 3.165,
+          "strikeZoneBottom": 1.598
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 195,
+        "position": {
+          "code": "6",
+          "name": "Shortstop",
+          "type": "Infielder",
+          "abbreviation": "SS"
+        }
+      }
+    }
+  ],
+  "Cristopher Paniagua": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 1,
+          "groundOuts": 0,
+          "airOuts": 2,
+          "runs": 0,
+          "doubles": 1,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 1,
+          "baseOnBalls": 0,
+          "intentionalWalks": 0,
+          "hits": 1,
+          "hitByPitch": 0,
+          "avg": ".250",
+          "atBats": 4,
+          "obp": ".250",
+          "slg": ".500",
+          "ops": ".750",
+          "caughtStealing": 0,
+          "stolenBases": 1,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 8,
+          "plateAppearances": 4,
+          "totalBases": 2,
+          "rbi": 0,
+          "leftOnBase": 3,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".333",
+          "groundOutsToAirouts": "0.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6306,
+          "name": "Royal-East",
+          "link": "/api/v1/teams/6306"
+        },
+        "player": {
+          "id": 834788,
+          "fullName": "Cristopher Paniagua",
+          "link": "/api/v1/people/834788",
+          "firstName": "Cristopher",
+          "lastName": "Paniagua",
+          "birthDate": "2010-02-25",
+          "currentAge": 16,
+          "height": "6' 0\"",
+          "weight": 159,
+          "active": false,
+          "primaryPosition": {
+            "code": "O",
+            "name": "Outfield",
+            "type": "Outfielder",
+            "abbreviation": "OF"
+          },
+          "useName": "Cristopher",
+          "useLastName": "Paniagua",
+          "boxscoreName": "Paniagua",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "L",
+            "description": "Left"
+          },
+          "pitchHand": {
+            "code": "L",
+            "description": "Left"
+          },
+          "nameFirstLast": "Cristopher Paniagua",
+          "nameSlug": "cristopher-paniagua-834788",
+          "firstLastName": "Cristopher Paniagua",
+          "lastFirstName": "Paniagua, Cristopher",
+          "lastInitName": "Paniagua, C",
+          "initLastName": "C Paniagua",
+          "fullFMLName": "Cristopher Paniagua",
+          "fullLFMName": "Paniagua, Cristopher",
+          "strikeZoneTop": 3.21,
+          "strikeZoneBottom": 1.62
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 161,
+        "position": {
+          "code": "8",
+          "name": "Outfielder",
+          "type": "Outfielder",
+          "abbreviation": "CF"
+        }
+      }
+    },
+    {
+      "file": "asl-2025-hitting.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 15,
+          "gamesPlayed": 4,
+          "groundOuts": 0,
+          "airOuts": 8,
+          "runs": 2,
+          "doubles": 0,
+          "triples": 1,
+          "homeRuns": 0,
+          "strikeOuts": 1,
+          "baseOnBalls": 6,
+          "intentionalWalks": 0,
+          "hits": 1,
+          "hitByPitch": 0,
+          "avg": ".100",
+          "atBats": 10,
+          "obp": ".438",
+          "slg": ".300",
+          "ops": ".738",
+          "caughtStealing": 0,
+          "stolenBases": 3,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 37,
+          "plateAppearances": 16,
+          "totalBases": 3,
+          "rbi": 2,
+          "leftOnBase": 5,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".111",
+          "groundOutsToAirouts": "0.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6306,
+          "name": "Royal-East",
+          "link": "/api/v1/teams/6306"
+        },
+        "player": {
+          "id": 834788,
+          "fullName": "Cristopher Paniagua",
+          "link": "/api/v1/people/834788",
+          "firstName": "Cristopher",
+          "lastName": "Paniagua",
+          "birthDate": "2010-02-25",
+          "currentAge": 16,
+          "height": "6' 0\"",
+          "weight": 159,
+          "active": false,
+          "primaryPosition": {
+            "code": "O",
+            "name": "Outfield",
+            "type": "Outfielder",
+            "abbreviation": "OF"
+          },
+          "useName": "Cristopher",
+          "useLastName": "Paniagua",
+          "boxscoreName": "Paniagua",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "L",
+            "description": "Left"
+          },
+          "pitchHand": {
+            "code": "L",
+            "description": "Left"
+          },
+          "nameFirstLast": "Cristopher Paniagua",
+          "nameSlug": "cristopher-paniagua-834788",
+          "firstLastName": "Cristopher Paniagua",
+          "lastFirstName": "Paniagua, Cristopher",
+          "lastInitName": "Paniagua, C",
+          "initLastName": "C Paniagua",
+          "fullFMLName": "Cristopher Paniagua",
+          "fullLFMName": "Paniagua, Cristopher",
+          "strikeZoneTop": 3.21,
+          "strikeZoneBottom": 1.62
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 263,
+        "position": {
+          "code": "8",
+          "name": "Outfielder",
+          "type": "Outfielder",
+          "abbreviation": "CF"
+        }
+      }
+    }
+  ],
+  "Axel Reyes": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 3,
+          "groundOuts": 3,
+          "airOuts": 0,
+          "runs": 1,
+          "doubles": 0,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 2,
+          "baseOnBalls": 2,
+          "intentionalWalks": 0,
+          "hits": 1,
+          "hitByPitch": 0,
+          "avg": ".167",
+          "atBats": 6,
+          "obp": ".375",
+          "slg": ".167",
+          "ops": ".542",
+          "caughtStealing": 0,
+          "stolenBases": 1,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 18,
+          "plateAppearances": 8,
+          "totalBases": 1,
+          "rbi": 0,
+          "leftOnBase": 3,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".250",
+          "groundOutsToAirouts": "3.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6313,
+          "name": "Orange-North",
+          "link": "/api/v1/teams/6313"
+        },
+        "player": {
+          "id": 833337,
+          "fullName": "Axel Reyes",
+          "link": "/api/v1/people/833337",
+          "firstName": "Axel",
+          "lastName": "Reyes",
+          "birthDate": "2010-03-29",
+          "currentAge": 16,
+          "birthCountry": "Dominican Republic",
+          "height": "5' 11\"",
+          "weight": 180,
+          "active": false,
+          "primaryPosition": {
+            "code": "O",
+            "name": "Outfield",
+            "type": "Outfielder",
+            "abbreviation": "OF"
+          },
+          "useName": "Axel",
+          "useLastName": "Reyes",
+          "boxscoreName": "Reyes, A",
+          "gender": "M",
+          "isPlayer": false,
+          "isVerified": false,
+          "batSide": {
+            "code": "L",
+            "description": "Left"
+          },
+          "pitchHand": {
+            "code": "L",
+            "description": "Left"
+          },
+          "nameFirstLast": "Axel Reyes",
+          "nameSlug": "axel-reyes-833337",
+          "firstLastName": "Axel Reyes",
+          "lastFirstName": "Reyes, Axel",
+          "lastInitName": "Reyes, A",
+          "initLastName": "A Reyes",
+          "fullFMLName": "Axel Reyes",
+          "fullLFMName": "Reyes, Axel ",
+          "strikeZoneTop": 3.165,
+          "strikeZoneBottom": 1.598
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 240,
+        "position": {
+          "code": "9",
+          "name": "Outfielder",
+          "type": "Outfielder",
+          "abbreviation": "RF"
+        }
+      }
+    },
+    {
+      "file": "asl-2025-hitting.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 15,
+          "gamesPlayed": 9,
+          "groundOuts": 4,
+          "airOuts": 5,
+          "runs": 8,
+          "doubles": 4,
+          "triples": 2,
+          "homeRuns": 0,
+          "strikeOuts": 6,
+          "baseOnBalls": 5,
+          "intentionalWalks": 2,
+          "hits": 11,
+          "hitByPitch": 1,
+          "avg": ".440",
+          "atBats": 25,
+          "obp": ".531",
+          "slg": ".760",
+          "ops": "1.291",
+          "caughtStealing": 0,
+          "stolenBases": 3,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 59,
+          "plateAppearances": 32,
+          "totalBases": 19,
+          "rbi": 11,
+          "leftOnBase": 9,
+          "sacBunts": 0,
+          "sacFlies": 1,
+          "babip": ".550",
+          "groundOutsToAirouts": "0.80",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6313,
+          "name": "Orange-North",
+          "link": "/api/v1/teams/6313"
+        },
+        "player": {
+          "id": 833337,
+          "fullName": "Axel Reyes",
+          "link": "/api/v1/people/833337",
+          "firstName": "Axel",
+          "lastName": "Reyes",
+          "birthDate": "2010-03-29",
+          "currentAge": 16,
+          "birthCountry": "Dominican Republic",
+          "height": "5' 11\"",
+          "weight": 180,
+          "active": false,
+          "primaryPosition": {
+            "code": "O",
+            "name": "Outfield",
+            "type": "Outfielder",
+            "abbreviation": "OF"
+          },
+          "useName": "Axel",
+          "useLastName": "Reyes",
+          "boxscoreName": "Reyes, A",
+          "gender": "M",
+          "isPlayer": false,
+          "isVerified": false,
+          "batSide": {
+            "code": "L",
+            "description": "Left"
+          },
+          "pitchHand": {
+            "code": "L",
+            "description": "Left"
+          },
+          "nameFirstLast": "Axel Reyes",
+          "nameSlug": "axel-reyes-833337",
+          "firstLastName": "Axel Reyes",
+          "lastFirstName": "Reyes, Axel",
+          "lastInitName": "Reyes, A",
+          "initLastName": "A Reyes",
+          "fullFMLName": "Axel Reyes",
+          "fullLFMName": "Reyes, Axel ",
+          "strikeZoneTop": 3.165,
+          "strikeZoneBottom": 1.598
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 22,
+        "position": {
+          "code": "7",
+          "name": "Outfielder",
+          "type": "Outfielder",
+          "abbreviation": "LF"
+        }
+      }
+    }
+  ],
+  "Angel Villar": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 15,
+          "gamesPlayed": 5,
+          "groundOuts": 1,
+          "airOuts": 5,
+          "runs": 2,
+          "doubles": 1,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 3,
+          "baseOnBalls": 6,
+          "intentionalWalks": 0,
+          "hits": 1,
+          "hitByPitch": 0,
+          "avg": ".111",
+          "atBats": 9,
+          "obp": ".438",
+          "slg": ".222",
+          "ops": ".660",
+          "caughtStealing": 1,
+          "stolenBases": 2,
+          "stolenBasePercentage": ".667",
+          "caughtStealingPercentage": ".333",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 43,
+          "plateAppearances": 16,
+          "totalBases": 2,
+          "rbi": 3,
+          "leftOnBase": 7,
+          "sacBunts": 0,
+          "sacFlies": 1,
+          "babip": ".143",
+          "groundOutsToAirouts": "0.20",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6322,
+          "name": "Green-Centro",
+          "link": "/api/v1/teams/6322"
+        },
+        "player": {
+          "id": 834383,
+          "fullName": "Angel Villar",
+          "link": "/api/v1/people/834383",
+          "firstName": "Angel",
+          "lastName": "Villar",
+          "birthDate": "2010-07-14",
+          "currentAge": 16,
+          "height": "6' 1\"",
+          "weight": 164,
+          "active": false,
+          "primaryPosition": {
+            "code": "X",
+            "name": "Unknown",
+            "type": "Unknown",
+            "abbreviation": "X"
+          },
+          "useName": "Angel",
+          "useLastName": "Villar",
+          "boxscoreName": "Villar",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": true,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Angel Villar",
+          "nameSlug": "angel-villar-834383",
+          "firstLastName": "Angel Villar",
+          "lastFirstName": "Villar, Angel",
+          "lastInitName": "Villar, A",
+          "initLastName": "A Villar",
+          "fullFMLName": "Villar Angel",
+          "fullLFMName": "Angel, Villar",
+          "strikeZoneTop": 3.255,
+          "strikeZoneBottom": 1.643
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 283,
+        "position": {
+          "code": "6",
+          "name": "Shortstop",
+          "type": "Infielder",
+          "abbreviation": "SS"
+        }
+      }
+    }
+  ],
+  "Carlos Reyes": [
+    {
+      "file": "asl-2026-hitting.json",
+      "row": {
+        "season": "2026",
+        "stat": {
+          "age": 16,
+          "gamesPlayed": 3,
+          "groundOuts": 2,
+          "airOuts": 1,
+          "runs": 1,
+          "doubles": 0,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 3,
+          "baseOnBalls": 3,
+          "intentionalWalks": 0,
+          "hits": 0,
+          "hitByPitch": 0,
+          "avg": ".000",
+          "atBats": 6,
+          "obp": ".333",
+          "slg": ".000",
+          "ops": ".333",
+          "caughtStealing": 0,
+          "stolenBases": 0,
+          "stolenBasePercentage": ".---",
+          "caughtStealingPercentage": ".---",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 25,
+          "plateAppearances": 9,
+          "totalBases": 0,
+          "rbi": 1,
+          "leftOnBase": 5,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".000",
+          "groundOutsToAirouts": "2.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6323,
+          "name": "Black-South",
+          "link": "/api/v1/teams/6323"
+        },
+        "player": {
+          "id": 835919,
+          "fullName": "Carlos Reyes",
+          "link": "/api/v1/people/835919",
+          "firstName": "Carlos",
+          "lastName": "Reyes",
+          "birthDate": "2010-02-17",
+          "currentAge": 16,
+          "birthCity": "San Cristobal",
+          "birthCountry": "Dominican Republic",
+          "active": false,
+          "primaryPosition": {
+            "code": "O",
+            "name": "Outfield",
+            "type": "Outfielder",
+            "abbreviation": "OF"
+          },
+          "useName": "Carlos",
+          "useLastName": "Reyes",
+          "boxscoreName": "Reyes",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": false,
+          "batSide": {
+            "code": "S",
+            "description": "Switch"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Carlos Reyes",
+          "nameSlug": "carlos-reyes-835919",
+          "firstLastName": "Carlos Reyes",
+          "lastFirstName": "Reyes, Carlos",
+          "lastInitName": "Reyes, C",
+          "initLastName": "C Reyes",
+          "fullFMLName": "Carlos Reyes",
+          "fullLFMName": "Reyes, Carlos "
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 306,
+        "position": {
+          "code": "9",
+          "name": "Outfielder",
+          "type": "Outfielder",
+          "abbreviation": "RF"
+        }
+      }
+    }
+  ],
+  "Angel Herrera": [
+    {
+      "file": "asl-2025-pitching.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 17,
+          "gamesPlayed": 4,
+          "gamesStarted": 0,
+          "groundOuts": 1,
+          "airOuts": 4,
+          "runs": 4,
+          "doubles": 1,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 7,
+          "baseOnBalls": 7,
+          "intentionalWalks": 0,
+          "hits": 3,
+          "hitByPitch": 0,
+          "avg": ".200",
+          "atBats": 15,
+          "obp": ".455",
+          "slg": ".267",
+          "ops": ".722",
+          "caughtStealing": 0,
+          "stolenBases": 2,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 59,
+          "era": "9.00",
+          "inningsPitched": "4.0",
+          "wins": 0,
+          "losses": 0,
+          "saves": 0,
+          "saveOpportunities": 0,
+          "holds": 0,
+          "blownSaves": 0,
+          "earnedRuns": 4,
+          "whip": "2.50",
+          "battersFaced": 22,
+          "outs": 12,
+          "gamesPitched": 4,
+          "completeGames": 0,
+          "shutouts": 0,
+          "strikes": 29,
+          "strikePercentage": ".490",
+          "hitBatsmen": 0,
+          "balks": 0,
+          "wildPitches": 1,
+          "pickoffs": 0,
+          "totalBases": 4,
+          "groundOutsToAirouts": "0.25",
+          "winPercentage": ".---",
+          "pitchesPerInning": "14.75",
+          "gamesFinished": 1,
+          "strikeoutWalkRatio": "1.00",
+          "strikeoutsPer9Inn": "15.75",
+          "walksPer9Inn": "15.75",
+          "hitsPer9Inn": "6.75",
+          "runsScoredPer9": "9.00",
+          "homeRunsPer9": "0.00",
+          "inheritedRunners": 6,
+          "inheritedRunnersScored": 2,
+          "catchersInterference": 0,
+          "sacBunts": 0,
+          "sacFlies": 0
+        },
+        "team": {
+          "id": 6322,
+          "name": "Green-Centro",
+          "link": "/api/v1/teams/6322"
+        },
+        "player": {
+          "id": 834909,
+          "fullName": "Angel Herrera",
+          "link": "/api/v1/people/834909",
+          "firstName": "Angel",
+          "lastName": "Herrera",
+          "birthDate": "2008-01-09",
+          "currentAge": 18,
+          "active": false,
+          "primaryPosition": {
+            "code": "1",
+            "name": "Pitcher",
+            "type": "Pitcher",
+            "abbreviation": "P"
+          },
+          "useName": "Angel",
+          "useLastName": "Herrera",
+          "boxscoreName": "Herrera, A",
+          "gender": "M",
+          "isPlayer": false,
+          "isVerified": false,
+          "nameFirstLast": "Angel Herrera",
+          "nameSlug": "angel-herrera-834909",
+          "firstLastName": "Angel Herrera",
+          "lastFirstName": "Herrera, Angel",
+          "lastInitName": "Herrera, A",
+          "initLastName": "A Herrera",
+          "fullFMLName": "Angel Herrera",
+          "fullLFMName": "Herrera, Angel "
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 156,
+        "position": {
+          "code": "1",
+          "name": "Pitcher",
+          "type": "Pitcher",
+          "abbreviation": "P"
+        }
+      }
+    },
+    {
+      "file": "asl-2025-hitting.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 17,
+          "gamesPlayed": 4,
+          "groundOuts": 0,
+          "airOuts": 0,
+          "runs": 0,
+          "doubles": 0,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 0,
+          "baseOnBalls": 0,
+          "intentionalWalks": 0,
+          "hits": 0,
+          "hitByPitch": 0,
+          "avg": ".000",
+          "atBats": 0,
+          "obp": ".000",
+          "slg": ".000",
+          "ops": ".000",
+          "caughtStealing": 0,
+          "stolenBases": 0,
+          "stolenBasePercentage": ".---",
+          "caughtStealingPercentage": ".---",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 0,
+          "plateAppearances": 0,
+          "totalBases": 0,
+          "rbi": 0,
+          "leftOnBase": 0,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".---",
+          "groundOutsToAirouts": "-.--",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6322,
+          "name": "Green-Centro",
+          "link": "/api/v1/teams/6322"
+        },
+        "player": {
+          "id": 834909,
+          "fullName": "Angel Herrera",
+          "link": "/api/v1/people/834909",
+          "firstName": "Angel",
+          "lastName": "Herrera",
+          "birthDate": "2008-01-09",
+          "currentAge": 18,
+          "active": false,
+          "primaryPosition": {
+            "code": "1",
+            "name": "Pitcher",
+            "type": "Pitcher",
+            "abbreviation": "P"
+          },
+          "useName": "Angel",
+          "useLastName": "Herrera",
+          "boxscoreName": "Herrera, A",
+          "gender": "M",
+          "isPlayer": false,
+          "isVerified": false,
+          "nameFirstLast": "Angel Herrera",
+          "nameSlug": "angel-herrera-834909",
+          "firstLastName": "Angel Herrera",
+          "lastFirstName": "Herrera, Angel",
+          "lastInitName": "Herrera, A",
+          "initLastName": "A Herrera",
+          "fullFMLName": "Angel Herrera",
+          "fullLFMName": "Herrera, Angel "
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 287,
+        "position": {
+          "code": "1",
+          "name": "Pitcher",
+          "type": "Pitcher",
+          "abbreviation": "P"
+        }
+      }
+    }
+  ],
+  "Alexander Guzman": [
+    {
+      "file": "asl-2025-pitching.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 19,
+          "gamesPlayed": 3,
+          "gamesStarted": 0,
+          "groundOuts": 0,
+          "airOuts": 2,
+          "runs": 6,
+          "doubles": 1,
+          "triples": 0,
+          "homeRuns": 1,
+          "strikeOuts": 3,
+          "baseOnBalls": 7,
+          "intentionalWalks": 0,
+          "hits": 5,
+          "hitByPitch": 0,
+          "avg": ".500",
+          "atBats": 10,
+          "obp": ".706",
+          "slg": ".900",
+          "ops": "1.606",
+          "caughtStealing": 0,
+          "stolenBases": 1,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 44,
+          "era": "21.60",
+          "inningsPitched": "1.2",
+          "wins": 0,
+          "losses": 1,
+          "saves": 0,
+          "saveOpportunities": 1,
+          "holds": 0,
+          "blownSaves": 1,
+          "earnedRuns": 4,
+          "whip": "7.20",
+          "battersFaced": 17,
+          "outs": 5,
+          "gamesPitched": 3,
+          "completeGames": 0,
+          "shutouts": 0,
+          "strikes": 16,
+          "strikePercentage": ".360",
+          "hitBatsmen": 0,
+          "balks": 0,
+          "wildPitches": 4,
+          "pickoffs": 0,
+          "totalBases": 9,
+          "groundOutsToAirouts": "0.00",
+          "winPercentage": ".000",
+          "pitchesPerInning": "26.40",
+          "gamesFinished": 0,
+          "strikeoutWalkRatio": "0.43",
+          "strikeoutsPer9Inn": "16.20",
+          "walksPer9Inn": "37.80",
+          "hitsPer9Inn": "27.00",
+          "runsScoredPer9": "32.40",
+          "homeRunsPer9": "5.40",
+          "inheritedRunners": 9,
+          "inheritedRunnersScored": 9,
+          "catchersInterference": 0,
+          "sacBunts": 0,
+          "sacFlies": 0
+        },
+        "team": {
+          "id": 6323,
+          "name": "Black-South",
+          "link": "/api/v1/teams/6323"
+        },
+        "player": {
+          "id": 833113,
+          "fullName": "Alexander Guzman",
+          "link": "/api/v1/people/833113",
+          "firstName": "Alexander",
+          "lastName": "Guzman",
+          "birthDate": "2006-01-01",
+          "currentAge": 20,
+          "birthCountry": "Dominican Republic",
+          "height": "5' 8\"",
+          "weight": 174,
+          "active": false,
+          "primaryPosition": {
+            "code": "1",
+            "name": "Pitcher",
+            "type": "Pitcher",
+            "abbreviation": "P"
+          },
+          "useName": "Alexander",
+          "useLastName": "Guzman",
+          "boxscoreName": "Guzman",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": false,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Alexander Guzman",
+          "nameSlug": "alexander-guzman-833113",
+          "firstLastName": "Alexander Guzman",
+          "lastFirstName": "Guzman, Alexander",
+          "lastInitName": "Guzman, A",
+          "initLastName": "A Guzman",
+          "fullFMLName": "Alexander Guzman",
+          "fullLFMName": "Guzman, Alexander ",
+          "strikeZoneTop": 3.032,
+          "strikeZoneBottom": 1.53
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 207,
+        "position": {
+          "code": "1",
+          "name": "Pitcher",
+          "type": "Pitcher",
+          "abbreviation": "P"
+        }
+      }
+    },
+    {
+      "file": "asl-2025-hitting.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 19,
+          "gamesPlayed": 5,
+          "groundOuts": 2,
+          "airOuts": 0,
+          "runs": 0,
+          "doubles": 0,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 4,
+          "baseOnBalls": 0,
+          "intentionalWalks": 0,
+          "hits": 0,
+          "hitByPitch": 0,
+          "avg": ".000",
+          "atBats": 6,
+          "obp": ".000",
+          "slg": ".000",
+          "ops": ".000",
+          "caughtStealing": 0,
+          "stolenBases": 0,
+          "stolenBasePercentage": ".---",
+          "caughtStealingPercentage": ".---",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 15,
+          "plateAppearances": 6,
+          "totalBases": 0,
+          "rbi": 1,
+          "leftOnBase": 6,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".000",
+          "groundOutsToAirouts": "2.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6323,
+          "name": "Black-South",
+          "link": "/api/v1/teams/6323"
+        },
+        "player": {
+          "id": 833113,
+          "fullName": "Alexander Guzman",
+          "link": "/api/v1/people/833113",
+          "firstName": "Alexander",
+          "lastName": "Guzman",
+          "birthDate": "2006-01-01",
+          "currentAge": 20,
+          "birthCountry": "Dominican Republic",
+          "height": "5' 8\"",
+          "weight": 174,
+          "active": false,
+          "primaryPosition": {
+            "code": "1",
+            "name": "Pitcher",
+            "type": "Pitcher",
+            "abbreviation": "P"
+          },
+          "useName": "Alexander",
+          "useLastName": "Guzman",
+          "boxscoreName": "Guzman",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": false,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Alexander Guzman",
+          "nameSlug": "alexander-guzman-833113",
+          "firstLastName": "Alexander Guzman",
+          "lastFirstName": "Guzman, Alexander",
+          "lastInitName": "Guzman, A",
+          "initLastName": "A Guzman",
+          "fullFMLName": "Alexander Guzman",
+          "fullLFMName": "Guzman, Alexander ",
+          "strikeZoneTop": 3.032,
+          "strikeZoneBottom": 1.53
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 287,
+        "position": {
+          "code": "1",
+          "name": "Pitcher",
+          "type": "Pitcher",
+          "abbreviation": "P"
+        }
+      }
+    }
+  ],
+  "Emil Encarnacion": [
+    {
+      "file": "asl-2025-hitting.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 15,
+          "gamesPlayed": 5,
+          "groundOuts": 1,
+          "airOuts": 1,
+          "runs": 6,
+          "doubles": 1,
+          "triples": 0,
+          "homeRuns": 0,
+          "strikeOuts": 4,
+          "baseOnBalls": 4,
+          "intentionalWalks": 0,
+          "hits": 5,
+          "hitByPitch": 2,
+          "avg": ".455",
+          "atBats": 11,
+          "obp": ".647",
+          "slg": ".545",
+          "ops": "1.192",
+          "caughtStealing": 1,
+          "stolenBases": 8,
+          "stolenBasePercentage": ".889",
+          "caughtStealingPercentage": ".111",
+          "groundIntoDoublePlay": 0,
+          "numberOfPitches": 41,
+          "plateAppearances": 17,
+          "totalBases": 6,
+          "rbi": 4,
+          "leftOnBase": 6,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".714",
+          "groundOutsToAirouts": "1.00",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "-.--"
+        },
+        "team": {
+          "id": 6321,
+          "name": "Green-South",
+          "link": "/api/v1/teams/6321"
+        },
+        "player": {
+          "id": 833122,
+          "fullName": "Emil Encarnacion",
+          "link": "/api/v1/people/833122",
+          "firstName": "Emil",
+          "lastName": "Encarnacion",
+          "birthDate": "2009-11-06",
+          "currentAge": 17,
+          "birthCountry": "Dominican Republic",
+          "height": "5' 10\"",
+          "weight": 155,
+          "active": false,
+          "primaryPosition": {
+            "code": "O",
+            "name": "Outfield",
+            "type": "Outfielder",
+            "abbreviation": "OF"
+          },
+          "useName": "Emil",
+          "useLastName": "Encarnacion",
+          "boxscoreName": "Encarnacion",
+          "gender": "M",
+          "isPlayer": true,
+          "isVerified": false,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Emil Encarnacion",
+          "nameSlug": "emil-encarnacion-833122",
+          "firstLastName": "Emil Encarnacion",
+          "lastFirstName": "Encarnacion, Emil",
+          "lastInitName": "Encarnacion, E",
+          "initLastName": "E Encarnacion",
+          "fullFMLName": "Emil Encarnacion",
+          "fullLFMName": "Encarnacion, Emil ",
+          "strikeZoneTop": 3.121,
+          "strikeZoneBottom": 1.575
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 18,
+        "position": {
+          "code": "9",
+          "name": "Outfielder",
+          "type": "Outfielder",
+          "abbreviation": "RF"
+        }
+      }
+    }
+  ],
+  "Johelian Boom": [
+    {
+      "file": "asl-2025-hitting.json",
+      "row": {
+        "season": "2025",
+        "stat": {
+          "age": 15,
+          "gamesPlayed": 6,
+          "groundOuts": 3,
+          "airOuts": 5,
+          "runs": 6,
+          "doubles": 0,
+          "triples": 0,
+          "homeRuns": 1,
+          "strikeOuts": 5,
+          "baseOnBalls": 5,
+          "intentionalWalks": 0,
+          "hits": 5,
+          "hitByPitch": 0,
+          "avg": ".278",
+          "atBats": 18,
+          "obp": ".435",
+          "slg": ".444",
+          "ops": ".879",
+          "caughtStealing": 0,
+          "stolenBases": 6,
+          "stolenBasePercentage": "1.000",
+          "caughtStealingPercentage": ".000",
+          "groundIntoDoublePlay": 1,
+          "numberOfPitches": 53,
+          "plateAppearances": 23,
+          "totalBases": 8,
+          "rbi": 1,
+          "leftOnBase": 10,
+          "sacBunts": 0,
+          "sacFlies": 0,
+          "babip": ".333",
+          "groundOutsToAirouts": "0.60",
+          "catchersInterference": 0,
+          "atBatsPerHomeRun": "18.00"
+        },
+        "team": {
+          "id": 6310,
+          "name": "Red-Centro",
+          "link": "/api/v1/teams/6310"
+        },
+        "player": {
+          "id": 834728,
+          "fullName": "Johelian Boom",
+          "link": "/api/v1/people/834728",
+          "firstName": "Johelian",
+          "lastName": "Boom",
+          "birthDate": "2009-09-12",
+          "currentAge": 17,
+          "active": false,
+          "primaryPosition": {
+            "code": "I",
+            "name": "Infield",
+            "type": "Infielder",
+            "abbreviation": "IF"
+          },
+          "useName": "Johelian",
+          "useLastName": "Boom",
+          "boxscoreName": "Boom",
+          "isPlayer": false,
+          "isVerified": false,
+          "batSide": {
+            "code": "R",
+            "description": "Right"
+          },
+          "pitchHand": {
+            "code": "R",
+            "description": "Right"
+          },
+          "nameFirstLast": "Johelian Boom",
+          "nameSlug": "johelian-boom-834728",
+          "firstLastName": "Johelian Boom",
+          "lastFirstName": "Boom, Johelian",
+          "lastInitName": "Boom, J",
+          "initLastName": "J Boom",
+          "fullFMLName": "Johelian Boom",
+          "fullLFMName": "Boom, Johelian "
+        },
+        "league": {
+          "id": 6006,
+          "name": "ASL",
+          "link": "/api/v1/league/6006"
+        },
+        "sport": {
+          "id": 6005,
+          "link": "/api/v1/sports/6005",
+          "abbreviation": "AME"
+        },
+        "numTeams": 1,
+        "rank": 101,
+        "position": {
+          "code": "6",
+          "name": "Shortstop",
+          "type": "Infielder",
+          "abbreviation": "SS"
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 // Only reviewed publication assets are included in a deployment.
 export const publicAssets=[
+ 'docs/international-expansion-2026-12-17.md','reports/international-expansion-2026-12-17.json','reports/international-rank-movement-2026-12-17.csv',
+
  'international-evidence.js','data/research/international-tracking-2026.json',
  'data/coverage-correction-audit.json','data/editions/december-2026-unadjusted.json','data/december-ranking-changes-initial.json',
  'trade-analyzer-beta/draft-capital.js','data/draft-capital-curves.json','data/december-tool-references.json',
@@ -27,7 +29,7 @@ export const publicAssets=[
  'afl-pitcher-oqi.js',
  'afl-season-stats.js',
  'scouting-confidence.js','international-class.js',
- 'international-bonus.js','ba-bonus-board.js','data/international/ba-bonus-2027-2026-11-25.json',
+ 'international-bonus.js','ba-bonus-board.js','data/international/ba-bonus-2027-2026-11-25.json','data/international/ba-bonus-2027-2026-12-16.json',
  'trade-analyzer-beta/trade-workbook.js',
  'home-highlights.js','jerseys.js','data/homepage-jerseys.json',
  'assets/jersey-marks/108.svg',
