@@ -1126,6 +1126,38 @@ input::placeholder,textarea::placeholder{text-transform:capitalize}
  .pipeline-grade-card h2{font-size:22px}
 }
 
+/* International profiles: paired tool grades avoid global table/header styles. */
+.profile aside .pipeline-grade-card--paired{padding:22px 20px;border-radius:16px;min-width:0;margin:24px 0}
+.paired-grade-heading{margin-bottom:20px}
+.pipeline-grade-card--paired .paired-grade-heading h2{color:#fff!important;font:700 25px/1.15 'Barlow Condensed',Impact,sans-serif;letter-spacing:0;text-transform:none;margin:7px 0 0!important;padding:0;border:0}
+.paired-grade-columns,.paired-grade-row{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px;gap:10px;align-items:center}
+.paired-grade-columns{padding-bottom:10px;border-bottom:1px solid #555e58;color:#c6d2cb;font-size:10px;font-weight:600;letter-spacing:.4px}
+.paired-grade-columns span:not(:first-child){text-align:center}
+.paired-grade-row{padding:13px 0;border-bottom:1px solid #ffffff20}
+.paired-grade-label{color:#f2f5f2;font-size:13px;font-weight:500;line-height:1.4;overflow-wrap:anywhere}
+.paired-grade-value{color:#d6ee82;font:700 23px/1.1 'Barlow Condensed',Impact,sans-serif;text-align:center;font-variant-numeric:tabular-nums}
+.paired-grade-value.is-ungraded{color:#a7b5ad;font-size:20px}
+.pipeline-grade-card--paired .paired-grade-legend{color:#c4cec8;font-size:11px;line-height:1.5;margin:15px 0 0}
+.paired-grade-basis{border-top:1px solid #ffffff20;margin-top:15px;padding-top:13px;color:#e6ece8;font-size:12px;line-height:1.6}
+.paired-grade-basis summary{color:#edf4ef;font-weight:600;cursor:pointer;line-height:1.5}
+.paired-grade-basis p{color:#d0d9d3!important;font-size:12px;line-height:1.65!important;margin:10px 0}
+.international-scouting-section,.international-history-section{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.international-section-caption{font-size:12px;line-height:1.6!important;color:#526660;margin:8px 0 18px}
+.international-focus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 26px}
+.international-focus-item{background:#f4f6f2;border:1px solid #dce3da;border-radius:9px;padding:13px 15px;min-width:0}
+.international-focus-item summary{font-size:13px;font-weight:600;line-height:1.5;cursor:pointer;color:#244b42}
+.international-focus-item p{font-size:13px;line-height:1.7!important;margin:12px 0 0}
+.international-outcomes>h3{font:700 23px/1.25 'Barlow Condensed',Impact,sans-serif;margin:0 0 8px}
+.international-outcome-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.international-outcome{padding:16px;background:#f6f7f3;border:1px solid #e0e5dc;border-radius:10px;min-width:0}
+.international-outcome h4{font:600 13px/1.4 Inter,Arial,sans-serif;margin:0 0 9px;color:#245344}
+.international-outcome p{font-size:13px;line-height:1.75!important;margin:0}
+.international-bio-details{padding:15px 0;border-bottom:1px solid var(--line);margin-top:12px}
+.international-bio-details summary{font-size:13px;font-weight:600;cursor:pointer}
+.international-history-section>h3{font-size:20px;margin:22px 0 9px}
+.international-history-section>p{line-height:1.8}
+@media(max-width:700px){.international-focus-grid,.international-outcome-grid{grid-template-columns:1fr}.profile aside .pipeline-grade-card--paired{padding:20px}.paired-grade-columns,.paired-grade-row{grid-template-columns:minmax(0,1fr) 58px 58px}}
+
 /* Compact agreement cards share the profile palette; team accents identify destinations. */
 .professional-agreement{--agreement-accent:#a5c4f0;position:relative;isolation:isolate;margin:0 0 20px;padding:15px 18px 12px;border:1px solid #315551;border-left:3px solid var(--agreement-accent);border-radius:12px;background:linear-gradient(115deg,#183f3d,#102d2e);color:#f6f5ef;box-shadow:0 6px 16px #102b2c10;overflow:hidden}
 .professional-agreement[data-agreement-team="CHC"]{--agreement-accent:#a6c7ff}

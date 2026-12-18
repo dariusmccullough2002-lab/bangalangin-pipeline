@@ -1,5 +1,5 @@
 // Keep editorial caveats available without interrupting the scouting report.
-const keepInPlace='.profile-underlying-data, details, table, .facts, .card, .dsl-card, .pro-card, .farmreports, .player-nameplate-field, .development-checkpoint, .player-nameplate-meta, .profile-tabs, [data-door-profile], [role="status"], [aria-live]';
+const keepInPlace='[data-profile-keep-notes], .pipeline-grade-card, .profile-underlying-data, details, table, .facts, .card, .dsl-card, .pro-card, .farmreports, .player-nameplate-field, .development-checkpoint, .player-nameplate-meta, .profile-tabs, [data-door-profile], [role="status"], [aria-live]';
 export function polishPage(app){
  // Archive tabs retain each view's notices and source notes inside its own panel.
  if(app.querySelector('.archive-page')){app.classList.remove('polished-profile');return;}
