@@ -1139,12 +1139,12 @@ input::placeholder,textarea::placeholder{text-transform:capitalize}
 .paired-grade-value.is-ungraded{color:#a7b5ad;font-size:20px}
 .pipeline-grade-card--paired .paired-grade-legend{color:#c4cec8;font-size:11px;line-height:1.5;margin:15px 0 0}
 .paired-grade-basis{border-top:1px solid #ffffff20;margin-top:15px;padding-top:13px;color:#e6ece8;font-size:12px;line-height:1.6}
-.paired-grade-basis summary{color:#edf4ef;font-weight:600;cursor:pointer;line-height:1.5}
+.profile .pipeline-grade-card--paired .paired-grade-basis summary{color:#edf4ef!important;font-weight:600;cursor:pointer;line-height:1.5}
 .paired-grade-basis p{color:#d0d9d3!important;font-size:12px;line-height:1.65!important;margin:10px 0}
 .international-scouting-section,.international-history-section{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
 .international-section-caption{font-size:12px;line-height:1.6!important;color:#526660;margin:8px 0 18px}
 .international-focus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 26px}
-.international-focus-item{background:#f4f6f2;border:1px solid #dce3da;border-radius:9px;padding:13px 15px;min-width:0}
+.international-focus-item{margin:0!important;background:#f4f6f2;border:1px solid #dce3da;border-radius:9px;padding:13px 15px;min-width:0}
 .international-focus-item summary{font-size:13px;font-weight:600;line-height:1.5;cursor:pointer;color:#244b42}
 .international-focus-item p{font-size:13px;line-height:1.7!important;margin:12px 0 0}
 .international-outcomes>h3{font:700 23px/1.25 'Barlow Condensed',Impact,sans-serif;margin:0 0 8px}
@@ -1206,3 +1206,5 @@ input::placeholder,textarea::placeholder{text-transform:capitalize}
 .compact-profile .profile-disclosure-body table{width:100%;font-size:.9375rem}
 .compact-profile .profile-disclosure-body table th,.compact-profile .profile-disclosure-body table td{padding:8px 12px;text-align:left}
 .compact-profile .profile-disclosure-body table td{font-variant-numeric:tabular-nums}
+
+.profile .pipeline-grade-card--paired .paired-grade-basis summary::marker{color:#c6d2cb}
