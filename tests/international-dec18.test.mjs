@@ -25,7 +25,7 @@ test('identity holds keep namesake biography and results separate',()=>{
 test('shared full profiles display dated evidence, honest tools and actual velocity without undefined fields',()=>{
  for(const p of d.players.filter(p=>p.scoutingUpdate)){
   const app={innerHTML:'',querySelector:()=>null,querySelectorAll:()=>[]};profile(app,d,'international',p.id);
-  for(const text of ['Amateur history & evidence','Present & future tools','2026-12-18','Not yet available','Developmental outcomes'])assert.ok(app.innerHTML.includes(text),p.id+':'+text);
+  for(const text of ['Amateur history & evidence','Pipeline scouting estimates','2026-12-18','Not yet available','Developmental outcomes'])assert.ok(app.innerHTML.includes(text),p.id+':'+text);
   assert.ok(!app.innerHTML.includes('undefined'),p.id);for(const id of p.sourceIds)assert.ok(d.sources.some(s=>s.id===id),id);
  }
  assert.equal(by('loren-gutierrez').editorialToolView.futurePotential.Hit,55);
