@@ -9,7 +9,7 @@ test('class filters partition the board without silently assigning unresolved cl
  assert.equal(groups.flat().length,board.length);
  assert.equal(new Set(groups.flat().map(p=>p.id)).size,board.length);
  assert.ok(board.every(p=>matchesInternationalClass(p,'')));
- assert.equal(internationalClass(board.find(p=>p.id==='shoki-oda')),'2027');
+ assert.equal(internationalClass(board.find(p=>p.id==='shoki-oda')),'other');
  assert.equal(internationalClass(board.find(p=>p.id==='carlos-adrian-hernandez-cuba')),'other');
  assert.equal(internationalClass(board.find(p=>p.id==='alayn-daniel-blanco')),'other');
  assert.equal(internationalClass({classYear:2026,classLabel:'2027 outdated label'}),'2026');

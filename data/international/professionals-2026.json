@@ -1,7 +1,7 @@
 {
   "id": "international-professionals-2026-27",
   "title": "International Professionals",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-30",
   "seasonWindow": "2026\u201327 offseason",
   "methodology": "Independent Pipeline dynasty order within the researched candidate pool. Rankings weigh MLB-translatable skills, current performance, likely role and fantasy upside; arrival status is displayed separately. No BA/Seed Stage composite or external consensus rank is claimed. Reported candidates and contract-end watches are not confirmed postings. The four additional watchlist players are unranked because a near-term departure path is not established. Player nationality does not restrict inclusion. Existing league prospect rankings and ownership data remain separate.",
   "coverage": "Research covers NPB, KBO, CPBL-to-NPB pathways and Spanish-language reporting on Cuban and Venezuelan professionals. Mexican, winter and independent-league routes were checked, but no additional named near-term candidate was supported strongly enough for this edition. This is a researched pool, not an exhaustive list of every overseas professional or a claim that every player will enter MLB.",
@@ -561,6 +561,22 @@
       "sourceDate": null,
       "retrievedDate": "2026-12-06",
       "context": "Signing/status audit; does not establish fantasy eligibility or change talent ranking."
+    },
+    {
+      "id": "jurado-samsung-renewal-20261217",
+      "label": "Samsung Lions \u2014 official 2027 Jurado contract renewal",
+      "url": "https://www.samsunglions.com/m/intro/intro02.asp?act=mview&idx=1017390",
+      "sourceDate": "2026-12-17",
+      "retrievedDate": "2026-12-30",
+      "context": "Club announcement: $1.6 million guaranteed plus $100,000 incentives; maximum $1.7 million."
+    },
+    {
+      "id": "stewart-renewal-talks-20261218",
+      "label": "Nikkan Sports \u2014 SoftBank roster reporting and Stewart renewal plan",
+      "url": "https://www.nikkansports.com/baseball/news/202612180001326.html?mode=all",
+      "sourceDate": "2026-12-18",
+      "retrievedDate": "2026-12-30",
+      "context": "Reports intended Stewart re-signing alongside Whitley announcement; not a separately verified Stewart contract announcement."
     }
   ],
   "players": [
@@ -2685,8 +2701,8 @@
       "country": "United States",
       "position": "RHP",
       "type": "P",
-      "status": "Contract / free-agency watch \u2014 no MLB deal verified",
-      "statusDetail": "Contract-expiry reporting conflicts with other extension accounts. Retain SoftBank as the last club; no completed MLB move or new renewal verified.",
+      "status": "SoftBank renewal planned \u2014 completion unverified",
+      "statusDetail": "December 18 Nikkan Sports reporting says SoftBank intends to re-sign Stewart after his removal from the reserved list. A completed Stewart renewal and its terms have not been independently verified; no MLB agreement is established.",
       "mlbamId": null,
       "officialUrl": "https://npb.jp/bis/eng/players/53755138.html",
       "performance": {
@@ -2725,7 +2741,8 @@
       "sourceIds": [
         "carter-stewart-jr-official",
         "stewart-report",
-        "status-review-carter-stewart-jr"
+        "status-review-carter-stewart-jr",
+        "stewart-renewal-talks-20261218"
       ],
       "jersey": {
         "number": "2",
@@ -2742,17 +2759,22 @@
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
       },
-      "statusReviewedAsOf": "2026-12-06",
+      "statusReviewedAsOf": "2026-12-30",
       "statusAudit": {
-        "asOf": "2026-12-06",
-        "outcome": "Updated overseas availability / contract status",
+        "asOf": "2026-12-30",
+        "outcome": "Newer renewal-plan reporting; completed contract remains unverified",
         "sourceUrls": [
-          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
-          "https://worldbaseballnews.org/news/npb/softbank-hawks-five-foreign-players-free-agents/"
+          "https://www.nikkansports.com/baseball/news/202612180001326.html?mode=all"
         ],
-        "transactionMatches": 0,
-        "note": "No verified MLB deal is not evidence of zero interest. Contract disputes remain unresolved."
-      }
+        "note": "Reported intent is kept separate from an official contract."
+      },
+      "statusHistory": [
+        {
+          "asOf": "2026-12-30",
+          "status": "Contract / free-agency watch \u2014 no MLB deal verified",
+          "statusDetail": "Contract-expiry reporting conflicts with other extension accounts. Retain SoftBank as the last club; no completed MLB move or new renewal verified."
+        }
+      ]
     },
     {
       "id": "won-tae-in",
@@ -2940,8 +2962,8 @@
       "country": "Panama",
       "position": "RHP",
       "type": "P",
-      "status": "Samsung retention talks \u2014 no MLB deal verified",
-      "statusDetail": "Samsung reserved him for 2027 and reported retention talks; a completed renewal or MLB return was not verified.",
+      "status": "Re-signed for 2027 \u2014 Samsung Lions",
+      "statusDetail": "Samsung announced his 2027 renewal on December 17: $1.6 million guaranteed plus $100,000 incentives, up to $1.7 million. He remains in KBO; no MLB agreement is established.",
       "mlbamId": 642558,
       "officialUrl": "https://eng.koreabaseball.com/Teams/PlayerInfoPitcher/Summary.aspx?pcode=53375",
       "performance": {
@@ -2973,14 +2995,17 @@
         },
         {
           "title": "Dynasty outlook \u2014 Pipeline analysis",
-          "text": "Jurado is a depth-oriented return candidate whose value would depend on a reliable rotation opportunity. A bullpen or minor-league depth agreement would make him much less useful outside the deepest formats. He can be tracked without paying a scarcity premium merely because other KBO returnees have succeeded. The relevant next evidence is a concrete MLB opportunity, current stuff and a workload plan.",
-          "sourceIds": []
+          "text": "Jurado is a depth-oriented return candidate whose value would depend on a reliable rotation opportunity. A bullpen or minor-league depth agreement would make him much less useful outside the deepest formats. He can be tracked without paying a scarcity premium merely because other KBO returnees have succeeded. The relevant next evidence is a concrete MLB opportunity, current stuff and a workload plan. Samsung confirmed a return for 2027 on December 17. The earlier discussion of a possible MLB return is conditional future scouting context, not current free-agent availability.",
+          "sourceIds": [
+            "jurado-samsung-renewal-20261217"
+          ]
         }
       ],
       "sourceIds": [
         "ariel-jurado-official",
         "jurado-contract",
-        "status-review-ariel-jurado"
+        "status-review-ariel-jurado",
+        "jurado-samsung-renewal-20261217"
       ],
       "jersey": {
         "number": "75",
@@ -2997,16 +3022,34 @@
         "retrievedDate": "2026-11-15",
         "context": "Club-inspired SVG jersey illustration using club colors and lettering, with verified league/club uniform number; not a photograph or an exact retail replica."
       },
-      "statusReviewedAsOf": "2026-12-06",
+      "statusReviewedAsOf": "2026-12-30",
       "statusAudit": {
-        "asOf": "2026-12-06",
-        "outcome": "Updated overseas availability / contract status",
+        "asOf": "2026-12-30",
+        "outcome": "Official overseas renewal confirmed",
         "sourceUrls": [
-          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026",
-          "https://www.chosun.com/english/sports-en/2026/12/01/NHE6SDEBONCBFOIV2JW43L7PWE/"
+          "https://www.samsunglions.com/m/intro/intro02.asp?act=mview&idx=1017390"
         ],
-        "transactionMatches": 0,
-        "note": "Signing status and talent rank are separate."
+        "note": "Talent rank retained; the contract changes immediate MLB availability."
+      },
+      "statusHistory": [
+        {
+          "asOf": "2026-12-30",
+          "status": "Samsung retention talks \u2014 no MLB deal verified",
+          "statusDetail": "Samsung reserved him for 2027 and reported retention talks; a completed renewal or MLB return was not verified."
+        }
+      ],
+      "overseasContract": {
+        "club": "Samsung Lions",
+        "league": "KBO",
+        "season": 2027,
+        "guaranteedUsd": 1600000,
+        "incentivesUsd": 100000,
+        "maximumUsd": 1700000,
+        "announcementDate": "2026-12-17",
+        "official": true,
+        "sourceIds": [
+          "jurado-samsung-renewal-20261217"
+        ]
       }
     },
     {
@@ -3353,6 +3396,6 @@
     "scope": "Current displayed affiliation and verified birth-date/handedness/measurements check. Dated rankings, draft organizations, fantasy ownership, seasonal results and source-age observations retain their original context.",
     "ageDisplay": "Current display ages use verified DOB; saved analytical age fields retain their publication-date reference."
   },
-  "updateContext": "Signing and availability audit through December 6, 2026. Prior overseas clubs and league statistics remain historical. Talent ranks are unchanged.",
+  "updateContext": "Availability audit reviewed December 30, 2026. Jurado\u2019s Samsung renewal is official; Stewart\u2019s planned SoftBank renewal remains reported. Existing MLB signings retain their original contract dates. Talent ranks and dated native-league statistics are unchanged.",
   "statusAuditAsOf": "2026-12-06"
 }

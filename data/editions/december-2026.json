@@ -48865,7 +48865,7 @@
     {
       "fantraxId": "05jpx",
       "name": "Tink Hence",
-      "mlbOrg": "STL",
+      "mlbOrg": "LAD",
       "position": "RP",
       "rosterPosition": "P",
       "status": "MINORS",
@@ -49048,7 +49048,35 @@
         "fg": "Not observed in verified source coverage; exclusion reason unverified",
         "jb": "Not observed in verified source coverage; exclusion reason unverified",
         "ba": "Not observed in verified source coverage; exclusion reason unverified"
-      }
+      },
+      "affiliationUpdate": {
+        "asOf": "2026-12-30",
+        "previousOrganization": "STL",
+        "currentOrganization": "LAD",
+        "currentTeam": "Oklahoma City Comets",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/transactions?playerId=693311&startDate=2026-10-01&endDate=2026-12-30",
+        "transactions": [
+          {
+            "id": 948799,
+            "date": "2026-11-02",
+            "typeDesc": "Declared Free Agency",
+            "description": "RHP Tink Hence elected free agency."
+          },
+          {
+            "id": 951190,
+            "date": "2026-11-25",
+            "typeDesc": "Signed as Free Agent",
+            "description": "Los Angeles Dodgers signed free agent RHP Tink Hence to a minor league contract."
+          },
+          {
+            "id": 951191,
+            "date": "2026-11-26",
+            "typeDesc": "Assigned",
+            "description": "RHP Tink Hence assigned to Oklahoma City Comets."
+          }
+        ]
+      },
+      "currentOrganization": "LAD"
     },
     {
       "fantraxId": "05ybz",

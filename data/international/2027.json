@@ -1,7 +1,7 @@
 {
   "id": "international-2027-october",
   "title": "J15 Candidates",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-30",
   "status": "Provisional amateur evaluation",
   "methodology": "Independent editorial scouting and dynasty comparison: contact, decisions, usable impact, athleticism, position, pitcher/catcher development and evidence quality. BA bonus rank informs market awareness separately and does not determine talent. Supplied ranks are retained as researchTalentRank/researchDynastyRank; effective ranks incorporate reviewed omitted and mixed-period prospects. All prior profiles and ranks are retained in history.",
   "sources": [
@@ -1558,6 +1558,27 @@
       "url": "https://debate.do/2026/10/12/federacion-dominicana-presenta-roster-oficial-para-premundial-u18/",
       "date": "2026-10-12",
       "context": "Names Paniagua among announced outfielders. Announcement differs from final WBSC roster; no inference of game appearances."
+    },
+    {
+      "id": "oda-yomiuri-contract-20261222",
+      "name": "Nikkan Sports — Oda and Yomiuri signing press conference",
+      "url": "https://www.nikkansports.com/baseball/news/202612220001541.html",
+      "date": "2026-12-22",
+      "context": "Direct press-conference transcript: club executive confirms the formal contract and uniform No. 55. NPB contract; not an MLB signing or a fantasy eligibility ruling."
+    },
+    {
+      "id": "anthony-calderon-official-20261230",
+      "name": "MLB Stats API — Anthony Calderón identity and signing transaction",
+      "url": "https://statsapi.mlb.com/api/v1/transactions?playerId=845395&startDate=2026-12-01&endDate=2026-12-30",
+      "date": "2026-12-09",
+      "context": "Official identity 845395; matched full name, Atlanta/DSL Braves destination and reported catcher/infield role. Nationality and DOB now supplied by the official record. Bonus remains separately reported."
+    },
+    {
+      "id": "jeremi-raymond-official-20261230",
+      "name": "MLB Stats API — Jeremi Raymond identity and signing transaction",
+      "url": "https://statsapi.mlb.com/api/v1/transactions?playerId=834325&startDate=2026-12-01&endDate=2026-12-30",
+      "date": "2026-12-11",
+      "context": "Official identity 834325; matched full name, Atlanta/DSL Braves destination and reported catcher/infield role. Nationality and DOB now supplied by the official record. Bonus remains separately reported."
     }
   ],
   "players": [
@@ -3245,7 +3266,7 @@
       "toolGrades": null,
       "projections": null,
       "tier": "A+",
-      "profileContext": "November 8 research review. Compare with 18-year-old prep pitchers. League eligibility confirmed by the user; actual MLB agreement and organization remain unconfirmed. Internal grades and scenarios below are provisional, not industry consensus.",
+      "profileContext": "Current status reviewed December 30, 2026: formally signed with Yomiuri on December 22. Earlier amateur scouting and recruitment notes below are dated history. Not an active 2027 MLB signing candidate; historical user-confirmed league eligibility remains separate and unchanged.",
       "id": "shoki-oda",
       "name": "Shoki Oda",
       "nativeName": "織田翔希",
@@ -3261,9 +3282,9 @@
       "playerType": "Japanese high-school pitching prospect",
       "classification": "japanese-prep-pitcher",
       "classYear": null,
-      "classLabel": "2027 FYPD eligible · Japanese prep",
+      "classLabel": "NPB development · future MLB watch",
       "expectedOrganization": null,
-      "signingStatus": "Reported decision to join Yomiuri Giants — formal contract not independently verified",
+      "signingStatus": "Signed with Yomiuri Giants (NPB) — December 22, 2026",
       "birthDate": "2008-06-03",
       "bats": "R",
       "throws": "R",
@@ -3300,9 +3321,11 @@
         "oda-fangraphs-first-round-20261106",
         "independent-j15-research-20261125",
         "ba-scouting-handoff-20261130",
-        "oda-yomiuri-20261216"
+        "oda-yomiuri-20261216",
+        "oda-yomiuri-contract-20261222"
       ],
       "scoutingParagraphs": [
+        "Current contract status — December 30 review: Yomiuri formally signed Oda on December 22, and the club confirmed uniform No. 55. His immediate development path is NPB. Earlier recruitment and league-board statements are historical; active 2027 MLB-signing planning remains paused. Talent ranks are retained, separately from arrival status.",
         "Identity and comparison group — An 18-year-old right-hander from Yokohama High School, born June 3, 2008. The official U18 roster lists 186 cm, 81 kg and R/R. Evaluate him against teenage prep pitchers, using age-adjusted stuff, command, starter pathway and attrition. He is not an established Japanese professional.",
         "Reported fastball and repertoire — Peak velocity of 157 km/h (97.6 mph) is supported by Samurai Japan's September 3 report; peaks are not sustained velocity. Scouting coverage identifies slider, cutter, fork/splitter, curve and changeup. Pitch labels vary by evaluator. The breadth supports a starter investigation, but six names do not establish six average-or-better pitches.",
         "Independent scouting observations — The linked Japanese evaluator describes improved summer velocity and separate cutter/slider uses, while questioning how readily hitters time a relatively direct delivery. Fork/change execution and a less prominent curve remain development areas. These are evaluator opinions; no verified movement, spin, extension or release data proves why a fastball is hit.",
@@ -3386,7 +3409,7 @@
       "school": "Yokohama High School, Kanagawa",
       "hometown": "Kitakyushu, Fukuoka Prefecture",
       "nationalTeam": "Japan U18",
-      "eta": "TBD — unsigned amateur",
+      "eta": "MLB arrival TBD — NPB development",
       "riskLevel": "Very high",
       "bioCompleteness": {
         "reviewedAsOf": "2026-11-08",
@@ -3687,15 +3710,14 @@
         "reportedBio": {},
         "sourceContext": "Scouting and biographical information summarized from the supplied November 25 article handoff. Direct article access was unavailable during this import; projected tools and organizations are not official signings or measured professional results."
       },
-      "statusReviewedAsOf": "2026-12-06",
+      "statusReviewedAsOf": "2026-12-30",
       "statusAudit": {
-        "asOf": "2026-12-06",
-        "outcome": "No new official completion located; prior dated status retained",
+        "asOf": "2026-12-30",
+        "outcome": "Formal NPB contract verified in signing press-conference transcript",
         "sourceUrls": [
-          "https://statsapi.mlb.com/api/v1/transactions?startDate=10/01/2026&endDate=12/06/2026"
+          "https://www.nikkansports.com/baseball/news/202612220001541.html"
         ],
-        "method": "ID/nonempty alias screening against all MLB transactions October 1–December 6; targeted source checks for recent agreements. Ambiguous same-name records rejected.",
-        "limitation": "No matching transaction is not proof that an agreement was cancelled or that a player is unsigned."
+        "note": "No MLB organization, MLB signing date or permanent fantasy eligibility change is inferred."
       },
       "eligibilityHistory": [
         {
@@ -3711,7 +3733,7 @@
         }
       ],
       "defaultActive2027Planning": false,
-      "planningStatus": "Yomiuri route reported — future international professional watch",
+      "planningStatus": "Yomiuri contract confirmed — future MLB watch",
       "reportedDestination": "Yomiuri Giants",
       "leagueEligibilityNote": "Historical user-confirmed eligibility is retained; default 2027 planning exclusion follows reported NPB route. Fantrax and league commissioner confirmation required before any permanent eligibility change.",
       "previousPipelineRank": 7,
@@ -3721,7 +3743,28 @@
       "overallFypdRankScope": "Default simulator planning pool; conditional agreements included; Oda excluded pending route/league confirmation.",
       "rankingMovementReason": "No change",
       "previousOverallFypdRank": null,
-      "overallFypdMovement": null
+      "overallFypdMovement": null,
+      "statusHistory": [
+        {
+          "asOf": "2026-12-30",
+          "previousSigningStatus": "Reported decision to join Yomiuri Giants — formal contract not independently verified",
+          "previousClassLabel": "2027 FYPD eligible · Japanese prep",
+          "previousProfileContext": "November 8 research review. Compare with 18-year-old prep pitchers. League eligibility confirmed by the user; actual MLB agreement and organization remain unconfirmed. Internal grades and scenarios below are provisional, not industry consensus."
+        }
+      ],
+      "overseasContract": {
+        "club": "Yomiuri Giants",
+        "league": "NPB",
+        "signedDate": "2026-12-22",
+        "official": true,
+        "uniformNumber": 55,
+        "sourceIds": [
+          "oda-yomiuri-contract-20261222"
+        ],
+        "sourceUrl": "https://www.nikkansports.com/baseball/news/202612220001541.html",
+        "reviewedAsOf": "2026-12-30"
+      },
+      "entryClassLabel": "NPB development · future MLB watch"
     },
     {
       "id": "junior-fortunato",
@@ -10859,7 +10902,7 @@
       "tier": "Wide-range developmental upside · provisional",
       "expectedOrganization": "ATL",
       "officialOrganization": "ATL",
-      "signingStatus": "Official signing reported — December 9, 2026",
+      "signingStatus": "Official signing — 2026-12-09",
       "reportedBonusExpectation": "$350,000 (Romero, December 9, 2026)",
       "age": 17,
       "scoutingParagraphs": [
@@ -10877,7 +10920,8 @@
         "calderon-oct2026-battery",
         "calderon-si-20261030",
         "romero-calderon-20261209",
-        "calderon-swingcompleto-20261209"
+        "calderon-swingcompleto-20261209",
+        "anthony-calderon-official-20261230"
       ],
       "profileContext": "Current 2026 international signing period; completed signing reported December 9. Retained at #29 on the cross-period international talent board. Signing confirmation does not by itself establish 2027 fantasy-league eligibility.",
       "research": {
@@ -10890,11 +10934,13 @@
       "riskLevel": "Very high",
       "country": "Cuba",
       "measurements": {
-        "height": "6' 4\"",
-        "weightLb": null,
-        "source": "Francys Romero May 20, 2026 scouting post, relayed by Battery Power",
-        "sourceDate": "2026-05-20",
-        "sourceUrl": "https://sports.yahoo.com/articles/braves-reportedly-sign-international-free-200729901.html"
+        "height": "6' 3\"",
+        "weightLb": 200,
+        "source": "MLB Stats API — official player identity",
+        "sourceDate": "2026-12-30",
+        "retrievedDate": "2026-12-30",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/845395",
+        "notes": "Earlier 6 ft 4 in media listing is retained in measurement history."
       },
       "ranking": {
         "asOf": "2026-12-18",
@@ -11044,28 +11090,27 @@
         "placementBasis": "Existing detailed scouting retained; recent signees reviewed on contact/impact or repertoire/starter path. Secondary mixed-period placements are provisional."
       },
       "researchAsOf": "2026-11-25",
-      "statusReviewedAsOf": "2026-12-09",
+      "statusReviewedAsOf": "2026-12-30",
       "statusAudit": {
-        "asOf": "2026-12-09",
-        "outcome": "Completed Braves signing reported by Francys Romero; prior physical-pending status superseded.",
+        "asOf": "2026-12-30",
+        "outcome": "Official MLB identity and signing transaction verified",
         "sourceUrls": [
-          "https://x.com/FrancysRomero/status/2130692221867340193",
-          "https://swingcompleto.com/en/mlb/17-year-old-cuban-prospect-signs-with-atlanta-for-a-350000-bonus-20261209-0001.html"
+          "https://statsapi.mlb.com/api/v1/people/845395",
+          "https://statsapi.mlb.com/api/v1/transactions?playerId=845395&startDate=2026-12-01&endDate=2026-12-30"
         ],
-        "method": "Matched full player name, Cuban nationality, catcher position, reported age, Atlanta destination and $350,000 bonus to the existing profile.",
-        "limitation": "Reporter confirmation is identified separately from a club transaction record. No independent scouting reassessment."
+        "note": "Reported bonus and fantasy eligibility remain separate. No new numerical scouting grades assigned."
       },
       "signingDate": "2026-12-09",
       "signingBonus": null,
       "signingEvidence": {
-        "status": "reported-signed",
+        "status": "official-signed",
+        "clubRecordVerified": true,
+        "verifiedAsOf": "2026-12-30",
         "sourceIds": [
-          "romero-calderon-20261209",
-          "calderon-swingcompleto-20261209"
+          "anthony-calderon-official-20261230"
         ],
-        "reportedAt": "2026-12-09",
-        "clubRecordVerified": false,
-        "note": "Completed signing reported by Francys Romero; no separate club transaction record located in this review."
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/transactions?playerId=845395&startDate=2026-12-01&endDate=2026-12-30",
+        "identitySourceUrl": "https://statsapi.mlb.com/api/v1/people/845395"
       },
       "leagueEligibilityNote": "Completed 2026-period signing reported December 9. Excluded by default pending confirmation of 2027 league entry and current ownership; signing completion alone does not settle fantasy eligibility.",
       "reportedSigningBonusUSD": 350000,
@@ -11076,7 +11121,46 @@
       "overallFypdRankScope": "Default simulator planning pool; conditional agreements included; Oda excluded pending route/league confirmation.",
       "rankingMovementReason": "Displacement only; prior relative evaluation retained",
       "previousOverallFypdRank": null,
-      "overallFypdMovement": null
+      "overallFypdMovement": null,
+      "statusHistory": [
+        {
+          "asOf": "2026-12-30",
+          "signingStatus": "Official signing reported — December 9, 2026",
+          "signingEvidence": {
+            "status": "reported-signed",
+            "sourceIds": [
+              "romero-calderon-20261209",
+              "calderon-swingcompleto-20261209"
+            ],
+            "reportedAt": "2026-12-09",
+            "clubRecordVerified": false,
+            "note": "Completed signing reported by Francys Romero; no separate club transaction record located in this review."
+          }
+        }
+      ],
+      "mlbamId": 845395,
+      "birthDate": "2009-01-17",
+      "officialPosition": "C",
+      "officialBio": {
+        "asOf": "2026-12-30",
+        "height": "6' 3\"",
+        "weightLb": 200,
+        "birthCity": "Cacocum",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/845395"
+      },
+      "measurementHistory": [
+        {
+          "asOf": "2026-12-30",
+          "measurements": {
+            "height": "6' 4\"",
+            "weightLb": null,
+            "source": "Francys Romero May 20, 2026 scouting post, relayed by Battery Power",
+            "sourceDate": "2026-05-20",
+            "sourceUrl": "https://sports.yahoo.com/articles/braves-reportedly-sign-international-free-200729901.html"
+          },
+          "reason": "Earlier reported height retained; official MLB identity now lists 6 ft 3 in / 200 lb."
+        }
+      ]
     },
     {
       "id": "flenix-ramirez",
@@ -34094,7 +34178,7 @@
       "id": "jeremi-raymond",
       "name": "Jeremi Raymond",
       "aliases": [],
-      "mlbamId": null,
+      "mlbamId": 834325,
       "position": "SS",
       "type": "H",
       "playerType": "International amateur",
@@ -34107,20 +34191,28 @@
       "pipelineDynastyRank": 147,
       "tier": "Provisional developmental watch · very low confidence",
       "expectedOrganization": "ATL",
-      "officialOrganization": null,
-      "signingDate": null,
-      "signingStatus": "Completed Atlanta signing reported — reviewed December 10, 2026",
+      "officialOrganization": "ATL",
+      "signingDate": "2026-12-11",
+      "signingStatus": "Official signing — 2026-12-11",
       "reportedBonusExpectation": null,
       "reportedSigningBonusUSD": null,
       "signingBonus": null,
-      "country": null,
-      "birthDate": null,
-      "bats": null,
-      "throws": null,
-      "measurements": null,
+      "country": "Dominican Republic",
+      "birthDate": "2008-12-19",
+      "bats": "R",
+      "throws": "R",
+      "measurements": {
+        "height": null,
+        "weightLb": 156,
+        "source": "MLB Stats API",
+        "sourceDate": "2026-12-30",
+        "retrievedDate": "2026-12-30",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/834325"
+      },
       "sourceRanks": {},
       "sourceIds": [
-        "user-braves-six-20261210"
+        "user-braves-six-20261210",
+        "jeremi-raymond-official-20261230"
       ],
       "scoutingParagraphs": [
         "The supplied six-player report identifies shortstop Jeremi Raymond as one of Atlanta’s current-period international signings in the Dominican Republic. A matching official MLB/MiLB identity or Atlanta transaction was not located in this review. The report is retained with its verification status visible.",
@@ -34152,15 +34244,16 @@
       "toolGrades": null,
       "projections": null,
       "researchAsOf": "2026-12-10",
-      "statusReviewedAsOf": "2026-12-10",
+      "statusReviewedAsOf": "2026-12-30",
       "signingEvidence": {
-        "status": "reported-signed",
-        "clubRecordVerified": false,
-        "reportedAt": "2026-12-10",
+        "status": "official-signed",
+        "clubRecordVerified": true,
+        "verifiedAsOf": "2026-12-30",
         "sourceIds": [
-          "user-braves-six-20261210"
+          "jeremi-raymond-official-20261230"
         ],
-        "note": "Signing completion is supplied-report information, not independently verified."
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/transactions?playerId=834325&startDate=2026-12-01&endDate=2026-12-30",
+        "identitySourceUrl": "https://statsapi.mlb.com/api/v1/people/834325"
       },
       "fypdEligibility": "provisional",
       "simulatorResearchOnly": true,
@@ -34221,7 +34314,39 @@
       "overallFypdRankScope": "Default simulator planning pool; conditional agreements included; Oda excluded pending route/league confirmation.",
       "rankingMovementReason": "No change",
       "previousOverallFypdRank": null,
-      "overallFypdMovement": null
+      "overallFypdMovement": null,
+      "statusHistory": [
+        {
+          "asOf": "2026-12-30",
+          "signingStatus": "Completed Atlanta signing reported — reviewed December 10, 2026",
+          "signingEvidence": {
+            "status": "reported-signed",
+            "clubRecordVerified": false,
+            "reportedAt": "2026-12-10",
+            "sourceIds": [
+              "user-braves-six-20261210"
+            ],
+            "note": "Signing completion is supplied-report information, not independently verified."
+          }
+        }
+      ],
+      "statusAudit": {
+        "asOf": "2026-12-30",
+        "outcome": "Official MLB identity and signing transaction verified",
+        "sourceUrls": [
+          "https://statsapi.mlb.com/api/v1/people/834325",
+          "https://statsapi.mlb.com/api/v1/transactions?playerId=834325&startDate=2026-12-01&endDate=2026-12-30"
+        ],
+        "note": "Reported bonus and fantasy eligibility remain separate. No new numerical scouting grades assigned."
+      },
+      "officialPosition": "IF",
+      "officialBio": {
+        "asOf": "2026-12-30",
+        "height": null,
+        "weightLb": 156,
+        "birthCity": "Santo Domingo",
+        "sourceUrl": "https://statsapi.mlb.com/api/v1/people/834325"
+      }
     }
   ],
   "researchAsOf": "2026-12-18",
@@ -34461,5 +34586,12 @@
       "Wolibel Quezada 2008 DOB requires current-identity corroboration"
     ],
     "unavailable": "No new independently completed video evaluation or recent Starlin season sample."
+  },
+  "signingWindow": {
+    "reviewedAsOf": "2026-12-30",
+    "scheduledOpening": "2027-01-15",
+    "status": "postponed-during-lockout",
+    "summary": "The scheduled January 15 opening is postponed during the lockout. Destinations and bonuses remain provisional.",
+    "sourceUrl": "https://www.cbssports.com/mlb/news/mlb-lockout-what-can-still-happen/"
   }
 }
