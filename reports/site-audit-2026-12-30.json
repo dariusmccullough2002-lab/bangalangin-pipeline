@@ -1,0 +1,123 @@
+{
+  "asOf": "2026-12-30",
+  "baseCommit": "dff4c18d5d599beda944a11778403a854ac8ee8f",
+  "sections": {
+    "data/editions/december-2026.json": 260,
+    "data/draft/2026.json": 155,
+    "data/international/2027.json": 147,
+    "data/international/professionals-2026.json": 16,
+    "data/dsl/2026.json": 46,
+    "data/future-draft-profiles.json": 39,
+    "data/knocking-door-2027.json": 45,
+    "data/winter/profiles-2026.json": 229
+  },
+  "officialIdentitiesChecked": 697,
+  "officialRecordsChecked": 779,
+  "newOfficialIdentitiesVerified": 2,
+  "transactionWindow": {
+    "start": "2026-12-09",
+    "end": "2026-12-30",
+    "transactionsChecked": 1081
+  },
+  "unexpectedRankedMlbDebuts": [],
+  "organizationChanges": [
+    {
+      "file": "data/editions/december-2026.json",
+      "name": "Tink Hence",
+      "id": 693311,
+      "old": "STL",
+      "new": "LAD",
+      "currentTeam": "Oklahoma City Comets",
+      "status": true
+    },
+    {
+      "file": "data/draft/2026.json",
+      "name": "Nathan Taylor",
+      "id": 824720,
+      "old": "SEA",
+      "new": "NYY",
+      "currentTeam": "FCL Yankees",
+      "status": true
+    },
+    {
+      "file": "data/draft/2026.json",
+      "name": "Ryan Lynch",
+      "id": 827359,
+      "old": "SD",
+      "new": "BOS",
+      "currentTeam": "FCL Red Sox",
+      "status": true
+    },
+    {
+      "file": "data/draft/2026.json",
+      "name": "Alex Conover",
+      "id": 824558,
+      "old": "SD",
+      "new": "BOS",
+      "currentTeam": "Salem RidgeYaks",
+      "status": true
+    }
+  ],
+  "aliasPolicy": "AZ/ARI and CWS/CHW are equivalent; no false transfers.",
+  "officialSigningCompletions": [
+    {
+      "name": "Anthony Calderón",
+      "mlbamId": 845395,
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Jeremi Raymond",
+      "mlbamId": 834325,
+      "date": "2026-12-11"
+    }
+  ],
+  "overseasUpdates": [
+    "Shoki Oda — Yomiuri formal contract, December 22; NPB status, historical fantasy eligibility retained.",
+    "Ariel Jurado — official Samsung 2027 renewal, December 17.",
+    "Carter Stewart Jr. — reported SoftBank renewal plan; completion unverified."
+  ],
+  "winterCorrections": "reports/winter-corrections-2026-12-30.json",
+  "frozenFileHashes": {
+    "data/editions/august-2026.json": "dd0b682b7464119ac634547f09c0c1b7044c75b5fdaae66acae2e39bdeb1faa4",
+    "data/editions/october-2026.json": "dae8a6d96e8efd98a96bb0f6c10a7a5b4f9b458e1f6e0fa15592bb78fd7d5625",
+    "data/ownership-snapshots/current.json": "02c5ca10611b9ed4fc49745b7f879f58a212908ac74a8f80ad55154d1b994401"
+  },
+  "rankingsChanged": false,
+  "ownershipChanged": false,
+  "limitations": [
+    "697 existing MLBAM identities checked; players without IDs do not acquire identities from name-only matches. Two new identities cross-checked with organization, transactions and biography.",
+    "Official transaction/identity validation is not a new scouting, medical or valuation assessment for every player.",
+    "Independent published ranks and complete external consensus sources were not replaced by partial new lists.",
+    "Full test suite has 45 pre-existing failures at the exact baseline with full Git history; targeted current-contract checks are tracked separately."
+  ],
+  "winterProfileAudit": {
+    "verifiedProspects": 228,
+    "newProfiles": 203,
+    "reusedProfiles": 26,
+    "organizationChanges": [
+      {
+        "name": "Joel Ibarra",
+        "previous": "LAD",
+        "current": "PIT"
+      }
+    ]
+  },
+  "validation": {
+    "focusedTests": {
+      "passed": 33,
+      "failed": 0
+    },
+    "pythonNormalizationTests": {
+      "passed": 14,
+      "failed": 0
+    },
+    "build": "passed",
+    "fullSuiteSummary": [
+      "ℹ tests 409",
+      "ℹ pass 365",
+      "ℹ fail 44"
+    ],
+    "newFailingTestsComparedWithProductionBaseline": []
+  },
+  "additionalResearch": "User screenshot identified Aram Leighton’s December 29 post as Lan-Hong Su; separate scouting review, without changing Pipeline ranks."
+}

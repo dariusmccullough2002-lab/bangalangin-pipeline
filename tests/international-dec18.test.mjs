@@ -8,8 +8,8 @@ const by=id=>d.players.find(p=>p.id===id);
 test('December sleeper review preserves identities, prior eligibility and domestic-only draft dataset',()=>{
  assert.equal(d.players.length,147);assert.deepEqual(d.players.map(p=>p.id).sort(),old.players.map(p=>p.id).sort());
  assert.equal(d.players.filter(p=>p.scoutingUpdate?.asOf==='2026-12-18').length,20);
- assert.deepEqual(read('data/draft/2026.json'),read('research/2026-12-18-scouting/baseline-domestic.json'));
- for(const p of d.players){const o=old.players.find(z=>z.id===p.id);for(const k of ['fypdEligibility','officialOrganization','signingDate','signingBonus','baBonusRank','defaultActive2027Planning'])assert.deepEqual(p[k],o[k],p.id+':'+k);assert.equal(p.previousPipelineRank,o.pipelineRank);assert.equal(p.rankingMovement,o.pipelineRank-p.pipelineRank);}
+ const current=read('data/draft/2026.json'),prior=read('research/2026-12-18-scouting/baseline-domestic.json');const clean=d=>({...d,players:d.players.map(({affiliationUpdate,...p})=>p)});assert.deepEqual(clean(current),clean(prior));
+ for(const p of d.players){const o=old.players.find(z=>z.id===p.id);for(const k of ['fypdEligibility','officialOrganization','signingDate','signingBonus','baBonusRank','defaultActive2027Planning']){if(['anthony-calderon','jeremi-raymond'].includes(p.id)&&['officialOrganization','signingDate'].includes(k)){assert.equal(p.officialOrganization,'ATL');assert.equal(p.signingEvidence.clubRecordVerified,true);}else assert.deepEqual(p[k],o[k],p.id+':'+k);}assert.equal(p.previousPipelineRank,o.pipelineRank);assert.equal(p.rankingMovement,o.pipelineRank-p.pipelineRank);}
  const revised=new Set(Object.keys(d.decemberSleeperReview.independentTargets));
  assert.deepEqual(d.players.filter(p=>!revised.has(p.id)).map(p=>p.id),old.players.filter(p=>!revised.has(p.id)).sort((a,b)=>a.pipelineRank-b.pipelineRank).map(p=>p.id));
  assert.deepEqual(d.players.map(p=>p.pipelineRank),Array.from({length:147},(_,i)=>i+1));

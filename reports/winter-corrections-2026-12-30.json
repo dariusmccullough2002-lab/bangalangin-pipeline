@@ -1,0 +1,94 @@
+[
+  {
+    "league": 131,
+    "group": "hitting",
+    "rows": 213,
+    "regressions": []
+  },
+  {
+    "league": 131,
+    "group": "pitching",
+    "rows": 260,
+    "regressions": []
+  },
+  {
+    "league": 132,
+    "group": "hitting",
+    "rows": 223,
+    "regressions": []
+  },
+  {
+    "league": 132,
+    "group": "pitching",
+    "rows": 269,
+    "regressions": []
+  },
+  {
+    "league": 133,
+    "group": "hitting",
+    "rows": 133,
+    "regressions": []
+  },
+  {
+    "league": 133,
+    "group": "pitching",
+    "rows": 153,
+    "regressions": [
+      {
+        "name": "Mikell Manzano",
+        "id": 692350,
+        "league": 133,
+        "group": "pitching",
+        "previous": {
+          "outs": 9,
+          "battersFaced": 10
+        },
+        "current": {
+          "outs": 8,
+          "battersFaced": 9
+        },
+        "gameLogTotals": {
+          "outs": 8,
+          "battersFaced": 9
+        },
+        "gameLogGames": 3,
+        "verified": true,
+        "gameLogSourceUrl": "https://statsapi.mlb.com/api/v1/people/692350/stats?stats=gameLog&group=pitching&season=2026&sportId=17&leagueId=133&gameType=R"
+      }
+    ]
+  },
+  {
+    "league": 135,
+    "group": "hitting",
+    "rows": 201,
+    "regressions": [
+      {
+        "name": "Luis Lara",
+        "id": 800325,
+        "league": 135,
+        "group": "hitting",
+        "previous": {
+          "plateAppearances": 106,
+          "atBats": 86
+        },
+        "current": {
+          "plateAppearances": 106,
+          "atBats": 85
+        },
+        "gameLogTotals": {
+          "plateAppearances": 106,
+          "atBats": 85
+        },
+        "gameLogGames": 22,
+        "verified": true,
+        "gameLogSourceUrl": "https://statsapi.mlb.com/api/v1/people/800325/stats?stats=gameLog&group=hitting&season=2026&sportId=17&leagueId=135&gameType=R"
+      }
+    ]
+  },
+  {
+    "league": 135,
+    "group": "pitching",
+    "rows": 298,
+    "regressions": []
+  }
+]

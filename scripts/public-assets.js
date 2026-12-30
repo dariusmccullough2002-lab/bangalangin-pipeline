@@ -1,5 +1,6 @@
 // Only reviewed publication assets are included in a deployment.
 export const publicAssets=[
+ 'docs/site-audit-2026-12-30.md','reports/site-audit-2026-12-30.json','reports/winter-corrections-2026-12-30.json',
  'docs/international-sleeper-review-2026-12-18.md','reports/international-sleeper-review-2026-12-18.json','reports/international-rank-movement-2026-12-18.csv',
  'docs/international-expansion-2026-12-17.md','reports/international-expansion-2026-12-17.json','reports/international-rank-movement-2026-12-17.csv',
 
